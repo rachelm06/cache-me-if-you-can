@@ -18,3 +18,5 @@ __pycache__/
 .ipynb_checkpoints/
 *.tmp*
 slurm/logs/
+# regenerated figures
+/figures/

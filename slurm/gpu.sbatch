@@ -9,4 +9,4 @@
 #SBATCH --open-mode=append
 # Usage (from the repo root): sbatch [-J name -o log --time ...] slurm/gpu.sbatch <lkv command> [args...]
 # One GPU type per run (the typed gres is kept on requeue): results across GPU types differ in the last bits.
-exec "${SLURM_SUBMIT_DIR:?}/slurm/job_body.sh" "$@"
+exec "${LKV_REPO:-${SLURM_SUBMIT_DIR:?}}/slurm/job_body.sh" "$@"

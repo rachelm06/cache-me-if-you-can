@@ -16,6 +16,7 @@
 # Prints the job ids; the last line is "EVAL_JOB=<id>".
 set -euo pipefail
 cd "$(dirname "$(readlink -f "$0")")/.."
+export LKV_REPO=$(pwd)
 CONFIG=${1:?config}; shift
 SMOKE=() ; NO_SCORE=0; TASKS=4; THROTTLE=""; NICE=(); AFTER=""; TAG=""; SETS=()
 while [ $# -gt 0 ]; do

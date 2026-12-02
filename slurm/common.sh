@@ -1,7 +1,10 @@
 #!/bin/bash
 # Shared environment for every learned_kv job (sourced by job_body.sh; also usable on a login node).
 # Never sources ~/.bashrc: jobs need no tokens (everything is prefetched; jobs run offline).
-LKV_REPO=${LKV_REPO:-${SLURM_SUBMIT_DIR:-$(cd "$(dirname "${BASH_SOURCE[0]}")/.." && pwd)}}
+# The repo: LKV_REPO (exported by the submit scripts), else this file's folder. Not SLURM_SUBMIT_DIR, which is
+# stale when submitting from inside an interactive allocation.
+LKV_REPO=${LKV_REPO:-$(cd "$(dirname "$(readlink -f "${BASH_SOURCE[0]}")")/.." && pwd)}
+export LKV_REPO
 cd "$LKV_REPO" || exit 1
 LKV_VENV=${LKV_VENV:-/orcd/pool/007/alsalali/venvs/learned_kv-gpu}
 PY="$LKV_VENV/bin/python"

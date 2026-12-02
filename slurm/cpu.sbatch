@@ -6,4 +6,4 @@
 #SBATCH --time=01:00:00
 #SBATCH --open-mode=append
 # Usage (from the repo root): sbatch [-J name -o log] slurm/cpu.sbatch <lkv command> [args...]   (status, report...)
-exec "${SLURM_SUBMIT_DIR:?}/slurm/job_body.sh" "$@"
+exec "${LKV_REPO:-${SLURM_SUBMIT_DIR:?}}/slurm/job_body.sh" "$@"
