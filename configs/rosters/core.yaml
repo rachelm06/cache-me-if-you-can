@@ -1,0 +1,15 @@
+# The v4 "core" roster (make_roster("core")): 33 variants per budget, about a third faster.
+units:
+  - {scorer: [random, recent], alloc: uniform, recipe: [int2]}
+  - {scorer: [snapkv, snapkv_full], alloc: uniform, recipe: [fp16, int4, int2]}
+  - {scorer: [surprisal], alloc: uniform, recipe: [int2]}
+  - {scorer: [expected_attention, kvzip, learned], alloc: uniform, recipe: [fp16, int4, int2]}
+  - {scorer: [oracle], alloc: uniform, recipe: [int4]}
+  - {scorer: [kvzip, expected_attention, snapkv_full], alloc: global, recipe: [fp16, int4]}
+  - {scorer: [snapkv, learned], alloc: pyramid, recipe: [int2]}
+  - {scorer: learned, alloc: head-chosen, recipe: mixed}
+  - {scorer: learned, alloc: head-chosen equal layers, recipe: mixed}
+  - {scorer: learned, alloc: head split, recipe: [int4]}
+  - {scorer: learned, alloc: fixed split, recipe: [int4]}
+  - {scorer: rdkv, alloc: rd, recipe: mixed}
+  - {scorer: kvzip, alloc: rd, recipe: mixed}

@@ -1,0 +1,14 @@
+# The v4 "full" roster (make_roster("full")): 48 method variants per budget. Order matters only for row order.
+# Each entry expands to every (scorer, recipe) pair, scorers outermost.
+# scorer: token scores from lkv.scorers; alloc: builder from lkv.methods; recipe: fp16/int4/int2 or mixed.
+units:
+  - {scorer: [random, recent, snapkv, snapkv_full, surprisal, expected_attention, kvzip, learned, oracle],
+     alloc: uniform, recipe: [fp16, int4, int2]}
+  - {scorer: [kvzip, expected_attention, snapkv_full], alloc: global, recipe: [fp16, int4, int2]}
+  - {scorer: [snapkv, learned], alloc: pyramid, recipe: [int2, int4]}
+  - {scorer: learned, alloc: head-chosen, recipe: mixed}
+  - {scorer: learned, alloc: head-chosen equal layers, recipe: mixed}
+  - {scorer: learned, alloc: head split, recipe: [int2, int4]}
+  - {scorer: learned, alloc: fixed split, recipe: [int2, int4]}
+  - {scorer: rdkv, alloc: rd, recipe: mixed}
+  - {scorer: kvzip, alloc: rd, recipe: mixed}

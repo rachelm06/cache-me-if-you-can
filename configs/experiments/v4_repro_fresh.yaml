@@ -1,0 +1,11 @@
+# Job B2: everything from scratch with the repo and the uploaded heads (answers, all scorers, RD calibration, fixed
+# split, evaluation). Compared against runs/v4_colab by `lkv compare`.
+run_name: v4_repro_fresh
+datasets: [squad, needles, hard_needles]
+tiers: [1]
+roster: full
+reference_run: v4_colab
+set:
+  legacy_cuda_rng: true      # v4's random scorer (still GPU-dependent; excluded from per-question agreement)
+  ask_batch_size: 8
+  spare_docs: 0              # v4 used seeds base+0..39 with no spares

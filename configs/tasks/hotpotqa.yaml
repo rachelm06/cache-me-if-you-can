@@ -1,0 +1,15 @@
+# HotpotQA (distractor) multi-hop questions packed into ~4k-token documents of Wikipedia paragraphs (tasks/multihop.py).
+name: hotpotqa
+label: HotpotQA (multi-hop, OOD)
+seed_base: 110000
+grading: word              # word-boundary match on gold/aliases, or token-F1 >= 0.5
+hf_id: hotpotqa/hotpot_qa
+hf_config: distractor
+test_split: validation
+train_split: train
+max_answer_words: 5
+exclude_yesno: true
+gold_frac_max: 0.6         # supporting paragraphs may fill at most this share of doc_tokens; the rest is distractors
+perm_seed: 0               # one permutation of the question pool, packed into documents in order (no reuse)
+n_test_docs: 80
+spare_docs: 40

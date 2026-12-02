@@ -1,0 +1,68 @@
+[project]
+name = "lkv"
+version = "0.1.0"
+description = "Learned mixed-precision KV cache compression: experiments, baselines and analysis"
+requires-python = ">=3.12,<3.13"
+# torch comes from the `gpu` (CUDA, default) or `cpu` dependency group below; both share one lockfile:
+#   UV_PROJECT_ENVIRONMENT=~/orcd/pool/venvs/learned_kv-gpu uv sync --locked            # CUDA torch (jobs + analysis)
+#   UV_PROJECT_ENVIRONMENT=.venv uv sync --locked --no-default-groups --group cpu --group dev   # CPU-only torch
+dependencies = [
+    # Pinned: the legacy cache API (to/from_legacy_cache), the attention pre-hook kwargs and the KVPress scorers
+    # used here all change in transformers 5. kvpress 0.5.5 needs transformers >=4.56,<5.3.
+    "transformers==4.57.6",
+    "kvpress==0.5.5",
+    "accelerate>=1.0",
+    "datasets>=3.0",
+    "huggingface-hub>=0.34,<1.0",
+    "pandas>=2.2",
+    "numpy>=2",
+    "matplotlib>=3.9",
+    "pyyaml>=6",
+    "peft>=0.20",
+    "cachetools<6",
+    "fire<0.7",
+    "scipy>=1.13",
+]
+
+[project.scripts]
+lkv = "lkv.cli:main"
+
+[dependency-groups]
+dev = ["pytest>=8,<10", "nbstripout>=0.8", "nbconvert>=7", "ipykernel>=6"]
+cpu = ["torch==2.11.0"]
+# CUDA 12.8 wheels cover the L40S, A100, H100, H200 and B200 nodes on mit_preemptable.
+gpu = ["torch==2.11.0"]
+
+[tool.uv]
+default-groups = ["dev", "gpu"]
+conflicts = [[{ group = "cpu" }, { group = "gpu" }]]
+
+[tool.uv.sources]
+torch = [
+    { index = "pytorch-cpu", group = "cpu" },
+    { index = "pytorch-cu128", group = "gpu" },
+]
+
+[[tool.uv.index]]
+name = "pytorch-cpu"
+url = "https://download.pytorch.org/whl/cpu"
+explicit = true
+
+[[tool.uv.index]]
+name = "pytorch-cu128"
+url = "https://download.pytorch.org/whl/cu128"
+explicit = true
+
+[build-system]
+requires = ["setuptools>=77"]
+build-backend = "setuptools.build_meta"
+
+[tool.setuptools.packages.find]
+where = ["src"]
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]
+markers = [
+    "gpu: needs a CUDA GPU and the model (run inside a GPU job)",
+    "data: needs the HF datasets and tokenizer in the local cache (run `lkv prefetch` first)",
+]

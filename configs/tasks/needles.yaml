@@ -1,0 +1,5 @@
+# Templated facts (secret code, home city, favourite colour) hidden in WikiText-103; "color" never seen in training.
+name: needles
+label: Needles (OOD)
+seed_base: 70000
+grading: lenient

@@ -1,0 +1,14 @@
+# MuSiQue-Ans (answerable 2-4 hop questions) packed into ~4k-token documents (tasks/multihop.py).
+name: musique
+label: MuSiQue (multi-hop, OOD)
+seed_base: 120000
+grading: word
+hf_id: bdsaglam/musique
+hf_config: answerable      # the default config (musique_full) includes unanswerable contrast questions
+test_split: validation
+train_split: train
+max_answer_words: 5
+gold_frac_max: 0.6
+perm_seed: 0
+n_test_docs: 160
+spare_docs: 80

@@ -1,0 +1,5 @@
+# Job A: the SQuAD-trained heads and every v4 baseline on multi-hop QA (both tasks are out of distribution).
+run_name: multihop
+datasets: [hotpotqa, musique]
+tiers: [1]
+roster: full

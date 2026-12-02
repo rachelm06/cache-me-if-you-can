@@ -1,0 +1,8 @@
+# 96 facts in ~4k tokens (about 29% of the tokens), only 16 asked; the filler keeps paragraphs with digits.
+name: hard_needles
+label: Hard needles (OOD)
+seed_base: 80000
+grading: lenient
+n_facts: 96
+asked: 16
+digits: true

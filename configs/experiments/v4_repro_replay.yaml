@@ -1,0 +1,13 @@
+# Job B1: reuse v4's saved per-document scores (scores/ symlinked read-only from runs/v4_colab, plus its
+# fixed_split.pt and rd_curves.pt) and rerun only compression + evaluation: tests the ported method code on
+# identical inputs. Needs no trained heads.
+run_name: v4_repro_replay
+datasets: [squad, needles, hard_needles]
+tiers: [1]
+roster: full
+reference_run: v4_colab
+replay_from: v4_colab        # scores/, fixed_split.pt, rd_curves.pt come from this run
+set:
+  legacy_cuda_rng: true
+  ask_batch_size: 8
+  spare_docs: 0

@@ -1,0 +1,6 @@
+# SQuAD: ~4k tokens of Wikipedia paragraphs, one question per sampled paragraph (v4 cell 3, make_squad_doc).
+# Train documents come from SQuAD train, test documents from SQuAD validation (different articles).
+name: squad
+label: SQuAD (in distribution)
+seed_base: 50000
+grading: lenient
