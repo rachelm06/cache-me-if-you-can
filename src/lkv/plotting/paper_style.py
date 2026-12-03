@@ -101,7 +101,10 @@ def main_comparison(curves, datasets, budgets=(0.05, 0.10, 0.15), series=None, t
         ax.set_xlim(min(budgets) - pad, max(budgets) + pad)
         ax.set_ylim(0, 1.02)
     axes[0].set_ylabel(ylabel)
-    axes[len(axes) // 2].set_xlabel(xlabel)
+    if n % 2:
+        axes[n // 2].set_xlabel(xlabel)
+    else:                                                   # even number of panels: centre the label under all
+        fig.supxlabel(xlabel, fontsize=plt.rcParams["axes.labelsize"], color=INK2, y=0.13)
     axes[0].set_yticks(np.linspace(0, 1, 6), [f"{v:.0%}" for v in np.linspace(0, 1, 6)])
     handles = [Line2D([], [], color=col, marker=mk, lw=2.4 if i == 0 else 1.4, ms=5 if i == 0 else 4,
                       mec="white", mew=0.6, label=lab) for i, (_, lab, col, mk) in enumerate(series)]
