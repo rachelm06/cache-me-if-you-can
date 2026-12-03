@@ -150,6 +150,11 @@ def compare(ref_root, new_root, tiers=(1,), out_dir=None, log=print, noise_floor
               f"- overall: {overall:.2%} of {len(nonrandom)} (question, method, budget) results"]
     by_ds = nonrandom.groupby("dataset").agree.mean()
     lines += [f"- {ds}: {v:.2%}" for ds, v in by_ds.items()]
+    by_rc = nonrandom.groupby("recipe").agg(agree=("agree", "mean"), n=("agree", "size"),
+                                            net=("exact_new", "sum")).assign(
+        net=lambda t: t.net - nonrandom.groupby("recipe").exact_ref.sum())
+    lines += ["- by precision recipe (net = questions new minus reference; flips with no net direction are numerics): "
+              + "; ".join(f"{r} {x.agree:.2%} of {x.n} (net {int(x.net):+d})" for r, x in by_rc.iterrows())]
     worst = AG[AG.scorer != "random"].nsmallest(8, "agreement")
     lines += ["", "Lowest-agreement methods:", "", "```", worst.round(3).to_string(index=False), "```", ""]
 
@@ -159,9 +164,12 @@ def compare(ref_root, new_root, tiers=(1,), out_dir=None, log=print, noise_floor
     for ds in Rn.DATASETS:
         for b in Rn.budgets_of(ds):
             for kind, G in (("main", groups), ("ablation", ABLATIONS)):
+                docs = Rn.docs_with(ds, b, G) & Rr.docs_with(ds, b, G)      # the documents both runs have
+                if not docs:
+                    continue
                 for name, cands in G.items():
-                    sn, ln = Rn.pick(ds, b, cands, Rn.docs_with(ds, b, G))
-                    sr, lr = Rr.pick(ds, b, cands, Rr.docs_with(ds, b, G))
+                    sn, ln = Rn.pick(ds, b, cands, docs)
+                    sr, lr = Rr.pick(ds, b, cands, docs)
                     if sn is None or sr is None:
                         continue
                     dn, dr = sn.groupby(level="doc").mean(), sr.groupby(level="doc").mean()
@@ -186,8 +194,10 @@ def compare(ref_root, new_root, tiers=(1,), out_dir=None, log=print, noise_floor
     rows_cl = []
     for ds in Rn.DATASETS:
         for b in Rn.budgets_of(ds):
+            docs = Rr.docs_with(ds, b, {**GROUPS, **OTHER}) & Rn.docs_with(ds, b, {**GROUPS, **OTHER})
+            if len(docs) < 2:
+                continue
             for R, side in ((Rr, "ref"), (Rn, "new")):
-                docs = R.docs_with(ds, b, {**GROUPS, **OTHER})
                 ours, _ = R.pick(ds, b, GROUPS[OURS], docs)
                 if ours is None:
                     continue
