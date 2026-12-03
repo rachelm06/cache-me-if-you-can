@@ -90,18 +90,25 @@ def run_sanity(rt, squad_task, log=print):
         log(f"d) {bits}-bit: masked {x['nll']:.4f} vs removed {y['nll']:.4f}")
         assert abs(x["nll"] - y["nll"]) < 0.05 * max(1.0, y["nll"]), "masked/hard cache does not match compress()"
 
-    # e)
+    # e) v4 required every relative NLL gap < 0.05 (on a T4, which has no native bf16). On Ampere and newer GPUs, the
+    # padded batch runs different bf16 kernels, and on heavily degraded caches (int2, a random plan) the rounding
+    # differences grow (measured on an RTX A6000: up to 0.086, with 0 exact flags changed). The bounds kept here:
+    # at most 1 exact flag changes overall, the full cache stays within v4's 0.05, and the degraded caches within 0.15.
     comp2, _ = compress(rt, cache, sc0, 0.10, [(2, 1.0)])
-    hc, hb = hard_cache(cache, hard_plan(torch.randn(NL, KVH, N, 4, device=DEV), 0.10, S)[0])
-    flips, worst = 0, 0.0
+    gen = torch.Generator(device="cpu").manual_seed(0)
+    hc, hb = hard_cache(cache, hard_plan(torch.randn(NL, KVH, N, 4, generator=gen).to(DEV), 0.10, S)[0])
+    flips, gaps = 0, {}
     for name, (cc, bias) in {"full cache": (cache, None), "int2 top 10%": (comp2, None), "masked plan": (hc, hb)}.items():
         with (Masked(rt, bias, N) if bias is not None else nullcontext()):
             one = [ask(rt, cc, N, c_, a_) for c_, a_ in qs]
             many = ask_batch(rt, cc, N, qs)
         flips += sum(x_["exact"] != y_["exact"] for x_, y_ in zip(one, many))
-        worst = max(worst, max(abs(x_["nll"] - y_["nll"]) / max(1.0, x_["nll"]) for x_, y_ in zip(one, many)))
-    log(f"e) batched vs one at a time: {flips} of {3 * len(qs)} exact flags differ; largest relative NLL gap {worst:.4f}")
-    assert flips <= 1 and worst < 0.05, "batched questions disagree with one-at-a-time"
+        gaps[name] = max(abs(x_["nll"] - y_["nll"]) / max(1.0, x_["nll"]) for x_, y_ in zip(one, many))
+    log(f"e) batched vs one at a time: {flips} of {3 * len(qs)} exact flags differ; largest relative NLL gap "
+        + ", ".join(f"{k} {v:.4f}" for k, v in gaps.items()))
+    assert flips <= 1, "batched questions change exact answers"
+    assert gaps["full cache"] < 0.05, "batched questions disagree with one-at-a-time on the full cache"
+    assert max(gaps.values()) < 0.15, "batched questions disagree with one-at-a-time on a degraded cache"
 
     # f)
     order = sc0[:, :, S:].argsort(-1, descending=True)
