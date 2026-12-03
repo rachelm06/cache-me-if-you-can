@@ -1,0 +1,17 @@
+type,gold,pred,ok,dataset,seed,doc
+squad,cabin depressurization, Cabin depressurization,True,squad,50030,30
+squad,"41,004"," £41,004",True,squad,50030,30
+squad,Kenyan athletes (particularly Kalenjin), Kenya's best-known athletes included the four-time women's Boston,False,squad,50030,30
+squad,50–140 cm, 0.5–1.4 m [50,False,squad,50030,30
+squad,circuit switching, Circuit Switching,True,squad,50030,30
+squad,Commission v France, France was liable for these hindrances to trade because the authorities,False,squad,50030,30
+squad,Han Chinese and Khitans, Han Chinese and Khitans,True,squad,50030,30
+squad,"40,000"," 40,000 people had registered to receive",True,squad,50030,30
+squad,legal system, non-governmental agencies,False,squad,50030,30
+squad,20 minutes, 20 minutes,True,squad,50030,30
+squad,mantle, Mantle,True,squad,50030,30
+squad,"$400,000–$450,000"," $400,000–$45",False,squad,50030,30
+squad,CBS, CBS,True,squad,50030,30
+squad,a product of primes, a product of primes,True,squad,50030,30
+squad,"nearly 60,000"," nearly 60,000 objects",True,squad,50030,30
+squad,self and non-self, self and non-self molecules,True,squad,50030,30

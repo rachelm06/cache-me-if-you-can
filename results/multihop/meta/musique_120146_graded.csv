@@ -1,0 +1,7 @@
+type,gold,pred,ok,dataset,seed,doc
+3hop,for the conclave in Rome, He left Venice for the conclave in Rome.,True,musique,120146,146
+3hop,built in the 15th century, 15th century,True,musique,120146,146
+2hop,Chinese surname, The name of the Chinese capital Kanmu modeled his government after,False,musique,120146,146
+3hop,the country of India, Hinduism,False,musique,120146,146
+2hop,Meg Ryan, Madeline Carroll,False,musique,120146,146
+3hop,Polish state, Poland,False,musique,120146,146

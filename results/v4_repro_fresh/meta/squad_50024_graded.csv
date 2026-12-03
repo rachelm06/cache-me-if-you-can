@@ -1,0 +1,17 @@
+type,gold,pred,ok,dataset,seed,doc
+squad,Pacific, Pacific coast,True,squad,50024,24
+squad,Pittsburgh, Pittsburgh,True,squad,50024,24
+squad,88, 88 private schools existed in New Zealand in April ,True,squad,50024,24
+squad,iTunes, iTunes,True,squad,50024,24
+squad,Shen Kuo, Shen Kuo,True,squad,50024,24
+squad,Africa, United Methodist Church,False,squad,50024,24
+squad,Yinchuan, Yinchuan,True,squad,50024,24
+squad,Deacons, Deacons assist elders in the sacraments of Holy Communion,True,squad,50024,24
+squad,Battle of Jumonville Glen, Battle of Jumonville Glen,True,squad,50024,24
+squad,African-American, African-American students,True,squad,50024,24
+squad,30 to 50 thousand inhabitants, 30 to 50 thousand inhabitants,True,squad,50024,24
+squad,60%, 60%,True,squad,50024,24
+squad,a pair of tentilla-bearing tentacles, oval bodies that are flattened in the oral-aboral direction,False,squad,50024,24
+squad,poorly drafted contracts, Poorly drafted contracts.,True,squad,50024,24
+squad,"October 19, 2005"," On October 19, 2005,",True,squad,50024,24
+squad,other senior pharmacy technicians, The General Pharmaceutical Council (GPhC),False,squad,50024,24

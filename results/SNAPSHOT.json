@@ -1,0 +1,56 @@
+{
+ "figures": {
+  "files": 7,
+  "snapshot_git": "c25c3aa",
+  "time": "2026-12-03T11:26:22"
+ },
+ "multihop": {
+  "files": 1474,
+  "bytes": 23118744,
+  "text_files_with_paths_rewritten": 11,
+  "score_files": 720,
+  "score_bytes": 3826333130,
+  "source": "runs/multihop",
+  "snapshot_git": "c25c3aa",
+  "time": "2026-12-03T11:25:51"
+ },
+ "v3_squad": {
+  "files": 9,
+  "bytes": 24293836,
+  "text_files_with_paths_rewritten": 0,
+  "score_files": 0,
+  "source": "runs/v3_squad",
+  "snapshot_git": "c25c3aa",
+  "time": "2026-12-03T11:25:51"
+ },
+ "v4_colab": {
+  "files": 662,
+  "bytes": 62520225,
+  "text_files_with_paths_rewritten": 0,
+  "score_files": 120,
+  "score_bytes": 1372916768,
+  "source": "runs/v4_colab",
+  "snapshot_git": "c25c3aa",
+  "time": "2026-12-03T11:26:04"
+ },
+ "v4_repro_fresh": {
+  "files": 761,
+  "bytes": 45213171,
+  "text_files_with_paths_rewritten": 11,
+  "score_files": 240,
+  "score_bytes": 1372939663,
+  "source": "runs/v4_repro_fresh",
+  "snapshot_git": "c25c3aa",
+  "time": "2026-12-03T11:26:19"
+ },
+ "v4_repro_replay": {
+  "files": 757,
+  "bytes": 45059258,
+  "text_files_with_paths_rewritten": 7,
+  "score_files": 0,
+  "scores_from": "v4_colab",
+  "source": "runs/v4_repro_replay",
+  "snapshot_git": "c25c3aa",
+  "time": "2026-12-03T11:26:22"
+ }
+}

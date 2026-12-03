@@ -1,0 +1,12 @@
+type,gold,pred,ok,dataset,seed,doc
+bridge,Finland national football team, Dynamo Dresden,False,hotpotqa,110036,36
+bridge,spiritual, Spiritual,True,hotpotqa,110036,36
+bridge,John Morgan, John Morgan,True,hotpotqa,110036,36
+comparison,Hydrangea, Hydrangea,True,hotpotqa,110036,36
+bridge,Spike Jonze," John Cusack, Cameron Diaz, and Catherine Keener",False,hotpotqa,110036,36
+bridge,"April 1, 1949"," Vincent Landay was born on April 1, 1",False,hotpotqa,110036,36
+bridge,"Eve, and Trina"," Diamond, Eve, Trina",True,hotpotqa,110036,36
+bridge,football, football,True,hotpotqa,110036,36
+bridge,Francis McPeake," A Pair of Brown Eyes is based from the song ""Wild",False,hotpotqa,110036,36
+bridge,Syracuse University., Marshall High School,False,hotpotqa,110036,36
+bridge,in the village of Aldenham, Bhaktivedanta Manor,False,hotpotqa,110036,36

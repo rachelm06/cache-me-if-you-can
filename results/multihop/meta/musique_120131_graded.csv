@@ -1,0 +1,8 @@
+type,gold,pred,ok,dataset,seed,doc
+2hop,John D. Loudermilk, John D. Loudermilk,True,musique,120131,131
+2hop,Fair Trade Services, Atlantic,False,musique,120131,131
+4hop,Mario Andretti, Phoenix,False,musique,120131,131
+3hop,1981, 2017 World Series,False,musique,120131,131
+2hop,Liam Thomas Garrigan, Bruce Dawson,False,musique,120131,131
+4hop,1839," Springfield, Illinois",False,musique,120131,131
+2hop,Association for Computing Machinery, Communications of the ACM,True,musique,120131,131

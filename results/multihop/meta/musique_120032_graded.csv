@@ -1,0 +1,9 @@
+type,gold,pred,ok,dataset,seed,doc
+2hop,Kicking Mule Records, Real World Records,True,musique,120032,32
+2hop,Joyce Van Patten, Adam Sandler,False,musique,120032,32
+2hop,International Federation of Association Football, Frontière entre le Canada et les États-Unis,False,musique,120032,32
+3hop,fleur - de-lis, The fleur-de-lis.,True,musique,120032,32
+2hop,Greg Oden, Kevin Durant,False,musique,120032,32
+2hop,Terri Irwin, Jennifer Morrison,False,musique,120032,32
+4hop,Cabarrus County, Rowan County,True,musique,120032,32
+4hop,Cabarrus County, Rowan County,True,musique,120032,32

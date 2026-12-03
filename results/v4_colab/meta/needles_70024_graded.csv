@@ -1,0 +1,17 @@
+type,gold,pred,ok,dataset,seed,doc
+color,crimson, crimson.,True,needles,70024,24
+city,Bergen, Bergen.,True,needles,70024,24
+color,violet, violet.,True,needles,70024,24
+code,54399, 54399.,True,needles,70024,24
+color,ivory, maroon.,False,needles,70024,24
+code,74693, 74693.,True,needles,70024,24
+color,maroon, maroon.,True,needles,70024,24
+city,Ghent, Ghent.,True,needles,70024,24
+color,olive, olive.,True,needles,70024,24
+code,49879, 49879.,True,needles,70024,24
+code,86689, 86689.,True,needles,70024,24
+code,03682, 03682.,True,needles,70024,24
+code,42692, 42692.,True,needles,70024,24
+city,Tunis, Tunis.,True,needles,70024,24
+city,Tunis, Tunis.,True,needles,70024,24
+city,Dublin, Dublin.,True,needles,70024,24

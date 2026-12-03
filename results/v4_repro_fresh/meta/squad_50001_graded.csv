@@ -1,0 +1,17 @@
+type,gold,pred,ok,dataset,seed,doc
+squad,social and political action," The report declared that ""To perform its mission in the society",False,squad,50001,1
+squad,modern cryptographic systems, RSA algorithm,False,squad,50001,1
+squad,Christopher Gist, Christopher Gist,True,squad,50001,1
+squad,Jay Berwanger, Jay Berwanger,True,squad,50001,1
+squad,blazer, compulsory blazer,True,squad,50001,1
+squad,Prudential Insurance Company of America, Prudential Insurance Company of America,True,squad,50001,1
+squad,1097, 1097,True,squad,50001,1
+squad,four, four membranes,True,squad,50001,1
+squad,Skylab, Skylab,True,squad,50001,1
+squad,Tanzania, Tanzania,True,squad,50001,1
+squad,one, fundamental laws,False,squad,50001,1
+squad,the heavens," The Black Death was originally blamed on the heavens, in the",True,squad,50001,1
+squad,derision, a nickname associating the Protestant cause with politics unpopular in France,False,squad,50001,1
+squad,writings in volumes, not in favor of collecting his writings in volumes,True,squad,50001,1
+squad,botany and chemistry, Muhammad ibn Zakarīya Rāzi (Rh,False,squad,50001,1
+squad,gravel, gravel,True,squad,50001,1

@@ -1,0 +1,13 @@
+type,gold,pred,ok,dataset,seed,doc
+bridge,the voice of The Beast," Directed several episodes of the popular sitcom ""Friends"".",False,hotpotqa,110000,0
+comparison,vocalist, Guitarist,False,hotpotqa,110000,0
+bridge,Adam Dawes, Adam Dawes and Retrospec,True,hotpotqa,110000,0
+bridge,film, Black metal,False,hotpotqa,110000,0
+bridge,three, Five missions,False,hotpotqa,110000,0
+bridge,Frederick Alexander," Frederick Lindemann, 1st Viscount Cherwell",False,hotpotqa,110000,0
+bridge,The Late Late Show, Gay Byrne,False,hotpotqa,110000,0
+bridge,Ford Island, Ford Island,True,hotpotqa,110000,0
+bridge,1990, Hobart Paving is a single by a band formed in,False,hotpotqa,110000,0
+bridge,1999, Mountain West Conference,False,hotpotqa,110000,0
+comparison,B. Reeves Eason, Albert S. Rogell,False,hotpotqa,110000,0
+bridge,70 m and 90 m," Ski jumping, 70 m and 90 m",True,hotpotqa,110000,0

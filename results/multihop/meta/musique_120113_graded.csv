@@ -1,0 +1,10 @@
+type,gold,pred,ok,dataset,seed,doc
+2hop,season three, Sanchez,False,musique,120113,113
+3hop,"March 29, 2018", The 2000-01 WPHL,False,musique,120113,113
+2hop,the 2010 election, Republicans regained control of the chamber they had lost in the ,False,musique,120113,113
+2hop,Louis Chedid, Matthieu Chedid,True,musique,120113,113
+2hop,expelled by the Soviet Union, The Curonians were subsequently expelled by the Soviet Union.,True,musique,120113,113
+3hop,22, 25 times,False,musique,120113,113
+2hop,15 February 1942, 13 November 1989,False,musique,120113,113
+2hop,Rohana Wijeweera, Dimuthu Bandara Abayakoon founded the Jan,False,musique,120113,113
+4hop,Rio Linda, Sacramento,False,musique,120113,113

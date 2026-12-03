@@ -1,0 +1,8 @@
+type,gold,pred,ok,dataset,seed,doc
+2hop,Abu Ubaidah, Abu Ubaidah,True,musique,120097,97
+2hop,George Benson, Dave Koz,False,musique,120097,97
+3hop,South Central Coast, Phú Thọ Province,False,musique,120097,97
+4hop,582 feet (177 m), 582 feet (177 m),True,musique,120097,97
+3hop,1 December 2010, 1976,False,musique,120097,97
+3hop,1 December 2010, Ken Faulkner's team beat Notts County in the,False,musique,120097,97
+2hop,Charleston Orange district," Charleston, South Carolina",False,musique,120097,97

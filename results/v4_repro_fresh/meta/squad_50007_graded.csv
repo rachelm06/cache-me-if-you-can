@@ -1,0 +1,17 @@
+type,gold,pred,ok,dataset,seed,doc
+squad,an assembly center, Fresno Fairgrounds was utilized as an assembly center.,True,squad,50007,7
+squad,committee, committee,True,squad,50007,7
+squad,Studs Terkel, Studs Terkel,True,squad,50007,7
+squad,south, near Merthyr Tydfil,False,squad,50007,7
+squad,hold the majority of seats, The party or parties that hold the majority of seats in the,True,squad,50007,7
+squad,Chevrolet Aveo, The license for the production of the Aveo expired in February,False,squad,50007,7
+squad,suburban, suburban communities,True,squad,50007,7
+squad,God, Reason could not lead men to God.,True,squad,50007,7
+squad,SAP Center in San Jose., SAP Center in San Jose.,True,squad,50007,7
+squad,Peanuts, Peanuts television specials,True,squad,50007,7
+squad,"""A Machine to End War"""," ""A Machine to End War""",True,squad,50007,7
+squad,Westinghouse Electric, Westinghouse Electric started branding their complete polyphase phase AC,True,squad,50007,7
+squad,photolysis of ozone, The photolysis of ozone by light of short wavelength.,True,squad,50007,7
+squad,Decision Time," After a general debate on the final form of the bill,",False,squad,50007,7
+squad,Washington and Thomas Gage, Washington and Thomas Gage,True,squad,50007,7
+squad,redistributive taxation," higher levels of redistributive taxation, which is associated with lower",True,squad,50007,7

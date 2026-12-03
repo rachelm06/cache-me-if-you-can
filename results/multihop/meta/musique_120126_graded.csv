@@ -1,0 +1,8 @@
+type,gold,pred,ok,dataset,seed,doc
+2hop,2005, November 2005,True,musique,120126,126
+2hop,Greek Revival, Roman Catholic Archdiocese of Indianapolis,False,musique,120126,126
+2hop,Cordell Walker, Danny O'Brien,False,musique,120126,126
+2hop,1600, The British East India Company,False,musique,120126,126
+3hop,for the conclave in Rome, He left Venice for the conclave in Rome.,True,musique,120126,126
+3hop,for the conclave in Rome, He left Venice for the conclave in Rome.,True,musique,120126,126
+3hop,Medieval Latin, Medieval Latin,True,musique,120126,126

@@ -1,0 +1,17 @@
+type,gold,pred,ok,dataset,seed,doc
+squad,7500 yr ago, Since 7500 yr ago,True,squad,50017,17
+squad,with a rolling circle mechanism," The new cpDNA structures separate, creating daughter cpDNA chromosomes",False,squad,50017,17
+squad,Apollo Program Director, Apollo Program Director,True,squad,50017,17
+squad,20, 20,True,squad,50017,17
+squad,3, 3 Khitan Tumens,True,squad,50017,17
+squad,Abilene, Abilene,True,squad,50017,17
+squad,During the mid-Eocene, Two of Tesla's uncles put together enough money to help,False,squad,50017,17
+squad,Great Dividing Range, Great Dividing Range,True,squad,50017,17
+squad,around 1700, Around 1700,True,squad,50017,17
+squad,trade unions," ATL, NUT or NASUWT",False,squad,50017,17
+squad,Ten, 10 players,False,squad,50017,17
+squad,the Mongol Empire, Mongol Empire,True,squad,50017,17
+squad,1913, 1913,True,squad,50017,17
+squad,$155 million, $155 million,True,squad,50017,17
+squad,dynamic equilibrium," Zero net force, but the object continues to move with a",False,squad,50017,17
+squad,11th, 11th century,True,squad,50017,17

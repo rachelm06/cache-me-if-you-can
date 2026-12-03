@@ -1,0 +1,11 @@
+type,gold,pred,ok,dataset,seed,doc
+bridge,2, Mach number,False,hotpotqa,110076,76
+bridge,Edward Robert Martin Jr., Ed Martin,False,hotpotqa,110076,76
+bridge,William Shakespeare, William Walton,True,hotpotqa,110076,76
+bridge,Kurányi, Kevin Kurányi,True,hotpotqa,110076,76
+bridge,"29,000"," 29,000 people",True,hotpotqa,110076,76
+bridge,Stadio Olimpico," Parken Stadium in Copenhagen, Denmark.",False,hotpotqa,110076,76
+bridge,1926, 1926,True,hotpotqa,110076,76
+bridge,Frank Sinatra, Frank Sinatra,True,hotpotqa,110076,76
+bridge,Shellback, Karl Johan Schuster (Shellback),True,hotpotqa,110076,76
+bridge,2016, Theresa May,False,hotpotqa,110076,76

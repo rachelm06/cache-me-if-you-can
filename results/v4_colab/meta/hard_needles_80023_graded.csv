@@ -1,0 +1,17 @@
+type,gold,pred,ok,dataset,seed,doc
+color,mustard, mustard.,True,hard_needles,80023,23
+color,turquoise, turquoise.,True,hard_needles,80023,23
+color,emerald, emerald.,True,hard_needles,80023,23
+code,94047, 94047.,True,hard_needles,80023,23
+city,Nairobi, Nairobi.,True,hard_needles,80023,23
+code,02514, 01311.,False,hard_needles,80023,23
+color,coral, coral.,True,hard_needles,80023,23
+color,ivory, ivory.,True,hard_needles,80023,23
+color,cobalt, cobalt.,True,hard_needles,80023,23
+color,beige, beige.,True,hard_needles,80023,23
+code,39351, 39351.,True,hard_needles,80023,23
+code,47221, 47221.,True,hard_needles,80023,23
+code,91480, 91480.,True,hard_needles,80023,23
+color,cobalt, cobalt.,True,hard_needles,80023,23
+code,53220, 53220.,True,hard_needles,80023,23
+color,coral, coral.,True,hard_needles,80023,23

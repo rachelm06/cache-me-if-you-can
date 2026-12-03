@@ -1,0 +1,10 @@
+type,gold,pred,ok,dataset,seed,doc
+3hop,"February 7, 2018", CBS,False,musique,120025,25
+2hop,Eastern block, Central Catalan acts as an innovative element.,False,musique,120025,25
+2hop,Keturah, Abraham married Keturah after the death of his first wife,True,musique,120025,25
+2hop,406, 409,False,musique,120025,25
+3hop,Toronto Coach Terminal, Philadelphia Greyhound Terminal,False,musique,120025,25
+2hop,a Western District uniformed officer, Bobby Brown,False,musique,120025,25
+3hop,"Sea, Air, and Land", USS Acme (MSO-508) was,False,musique,120025,25
+3hop,Cleveland Indians, Chicago Cubs,False,musique,120025,25
+3hop,May 1990, 1990,True,musique,120025,25

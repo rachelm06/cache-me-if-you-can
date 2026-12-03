@@ -1,0 +1,13 @@
+type,gold,pred,ok,dataset,seed,doc
+bridge,Manchester," Balloon Street, Manchester",True,hotpotqa,110001,1
+bridge,His son, Tiger Pataudi was Mansoor Ali Khan Pataudi,False,hotpotqa,110001,1
+bridge,Godiva, Godiva Chocolatier,True,hotpotqa,110001,1
+bridge,Army of the Holy Roman, Army of the Holy Roman Empire,True,hotpotqa,110001,1
+bridge,Oklahoma, Oklahoma,True,hotpotqa,110001,1
+bridge,Anita Dobson, Anita Dobson,True,hotpotqa,110001,1
+bridge,"Baltimore, Maryland", T. Rowe Price,False,hotpotqa,110001,1
+comparison,"""Richie"" Furay", Martin Degville,False,hotpotqa,110001,1
+bridge,Russian Ark, Russian Ark,True,hotpotqa,110001,1
+bridge,Miranda Lambert, Miranda Lambert,True,hotpotqa,110001,1
+comparison,Ratatat, Lilys,False,hotpotqa,110001,1
+bridge,110 miles, 8 mi,False,hotpotqa,110001,1

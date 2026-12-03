@@ -1,0 +1,9 @@
+type,gold,pred,ok,dataset,seed,doc
+2hop,Laurence Olivier, Herbert Leigh Holman,False,musique,120062,62
+4hop,third-largest, San Diego,False,musique,120062,62
+2hop,Nissan Altima, Nissan Altima,True,musique,120062,62
+4hop,Kaliningrad Oblast, Poland,False,musique,120062,62
+2hop,physic, popular science,False,musique,120062,62
+3hop,built in the 15th century, 15th century,True,musique,120062,62
+2hop,30% to 65%, 30% to 65%,True,musique,120062,62
+4hop,Cabarrus County, Rowan County,True,musique,120062,62

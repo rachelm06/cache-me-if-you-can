@@ -1,0 +1,9 @@
+type,gold,pred,ok,dataset,seed,doc
+4hop,"August 3, 1769", 1987,False,musique,120154,154
+3hop,"Sea, Air, and Land"," SEAL stands for Sea, Air, and Land.",True,musique,120154,154
+4hop,Sebastian Cabot, Mexico,False,musique,120154,154
+2hop,Tatum O'Neal, Peter Aykroyd,False,musique,120154,154
+3hop,1941, 1942,False,musique,120154,154
+2hop,La Goulette," Signora Enrica is from Santa Monica, California.",False,musique,120154,154
+2hop,323–272 BC," 275 BC, 275 BC",False,musique,120154,154
+4hop,Richland County, Baranya County,True,musique,120154,154

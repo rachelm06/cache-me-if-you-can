@@ -1,0 +1,12 @@
+type,gold,pred,ok,dataset,seed,doc
+bridge,five times, five times,True,hotpotqa,110030,30
+bridge,Athenion, Athenion,True,hotpotqa,110030,30
+comparison,actor, Actor,True,hotpotqa,110030,30
+bridge,Albert Park, Albert Park,True,hotpotqa,110030,30
+bridge,Boise, Albertsons,False,hotpotqa,110030,30
+bridge,Richard Masur, Alan J. Pakula,False,hotpotqa,110030,30
+comparison,My Favorite Martian, Remember the Titans,False,hotpotqa,110030,30
+comparison,board, board game,True,hotpotqa,110030,30
+comparison,"film director, film producer, writer", Film director,True,hotpotqa,110030,30
+bridge,40 million, 40 million,True,hotpotqa,110030,30
+bridge,2014, 2002,False,hotpotqa,110030,30

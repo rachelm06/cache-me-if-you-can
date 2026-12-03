@@ -1,0 +1,10 @@
+type,gold,pred,ok,dataset,seed,doc
+3hop,GDR, East Germany,True,musique,120057,57
+3hop,General Edward Pakenham, Andrew Jackson,False,musique,120057,57
+2hop,Honorable Justice Abiodun Smith, Friday Ossai Osanebi,False,musique,120057,57
+2hop,Minas Gerais, Pedro Leopoldo,False,musique,120057,57
+2hop,Adams County," Hastings, Nebraska",False,musique,120057,57
+2hop,"75,000 to 100,000", 200 clergy,False,musique,120057,57
+3hop,Jiangsu Nangang Basketball Club, Canberra Capitals,False,musique,120057,57
+2hop,Fair Trade Services, Fair Trade Services,True,musique,120057,57
+2hop,ancient Egyptian religion, Osiris,False,musique,120057,57

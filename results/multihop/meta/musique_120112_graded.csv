@@ -1,0 +1,7 @@
+type,gold,pred,ok,dataset,seed,doc
+2hop,Yaroslavl Oblast, Yaroslavl Oblast,True,musique,120112,112
+3hop,"February 7, 2018"," November 7, 2017",False,musique,120112,112
+2hop,Jessie Woodrow Wilson, Jessie Woodrow Wilson Sayre,True,musique,120112,112
+4hop,1932, Saudi Arabia,False,musique,120112,112
+3hop,1970s, New Orleans elected its first black mayor in the 19,False,musique,120112,112
+4hop,two, The Japanese fishing village was located near the Long Wharf while,False,musique,120112,112

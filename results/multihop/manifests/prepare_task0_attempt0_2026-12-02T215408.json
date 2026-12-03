@@ -1,0 +1,16 @@
+{
+ "stage": "prepare",
+ "run": "multihop",
+ "config_hash": "65e6d6b8e53cf55f",
+ "git": "0f1801b",
+ "time": "2026-12-02T21:54:08",
+ "host": "node2300",
+ "gpu": "NVIDIA A100-SXM4-80GB",
+ "slurm_job": "31417147",
+ "array_task": "0",
+ "attempt": "0",
+ "python": "3.12.13",
+ "torch": "2.11.0+cu128",
+ "transformers": "4.57.6",
+ "kvpress": "0.5.5"
+}

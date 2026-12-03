@@ -1,0 +1,17 @@
+type,gold,pred,ok,dataset,seed,doc
+squad,1977, 1977,True,squad,50006,6
+squad,Zagreus," Zagreus featuring Paul McGann, Colin Baker, Sylv",True,squad,50006,6
+squad,Islamist, Islamist regime,True,squad,50006,6
+squad,less civilized, less civilized,True,squad,50006,6
+squad,mid-18th century, The movement that would become The United Methodist Church began in the,False,squad,50006,6
+squad,the Onggirat, Börte of the Onggirat tribe,True,squad,50006,6
+squad,the University of Chicago campus," Hyde Park Day School, a school for students with learning disabilities",False,squad,50006,6
+squad,Oriental Courts, Owen Jones,False,squad,50006,6
+squad,beroids, Beroe,False,squad,50006,6
+squad,6th century, Since the 6th century.,True,squad,50006,6
+squad,Chicago Bears, Chicago Bears,True,squad,50006,6
+squad,Rheinbrech, The cold water flows near the surface and at first doesn't,False,squad,50006,6
+squad,spring reaction force, The spring reaction force,True,squad,50006,6
+squad,Type I, Type I hypersensitivity,True,squad,50006,6
+squad,Home Improvement, Home Improvement,True,squad,50006,6
+squad,lactobacilli, lactobacilli,True,squad,50006,6

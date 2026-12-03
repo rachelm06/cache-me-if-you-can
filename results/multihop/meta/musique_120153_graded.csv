@@ -1,0 +1,8 @@
+type,gold,pred,ok,dataset,seed,doc
+2hop,11 September 1962, Mauro Scocco was born 11 September 1,False,musique,120153,153
+2hop,Lech Wałęsa, Lech Wałęsa,True,musique,120153,153
+2hop,in Northern Florida, Northern Florida,True,musique,120153,153
+2hop,Genesis 3:15, Genesis 3:15,True,musique,120153,153
+2hop,1738, 1918,False,musique,120153,153
+4hop,Presque Isle County, Gilchrist County,False,musique,120153,153
+2hop,June 1982, June 1982,True,musique,120153,153

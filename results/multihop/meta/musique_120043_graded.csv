@@ -1,0 +1,8 @@
+type,gold,pred,ok,dataset,seed,doc
+2hop,Chen Zheng, Wang Chao and Wang Shenzhi,False,musique,120043,43
+3hop,South Central Coast, Vietnam,False,musique,120043,43
+3hop,1905, 1987,False,musique,120043,43
+4hop,Rio Linda, San Francisco,False,musique,120043,43
+2hop,Andrew Scheer, Stephen Harper,False,musique,120043,43
+2hop,Fair Trade Services, Fair Trade Services,True,musique,120043,43
+4hop,third-largest, San Diego,False,musique,120043,43

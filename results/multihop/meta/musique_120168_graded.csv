@@ -1,0 +1,6 @@
+type,gold,pred,ok,dataset,seed,doc
+3hop,about 400 years, 1853,False,musique,120168,168
+4hop,2016, 1994,False,musique,120168,168
+2hop,International Federation of Association Football, Danish Football Association,True,musique,120168,168
+3hop,2013, The Houston Astros.,False,musique,120168,168
+2hop,Katharine Ross, Martin Sheen,False,musique,120168,168

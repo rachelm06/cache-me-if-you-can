@@ -1,0 +1,9 @@
+type,gold,pred,ok,dataset,seed,doc
+2hop,323–272 BC, 323–272 BC,True,musique,120023,23
+4hop,Confederate Gen. John Bell Hood, The Battle of Sablat,False,musique,120023,23
+2hop,Greek mythology, Ancient city Sicyon,False,musique,120023,23
+3hop,Lawrence Hilton - Jacobs, Joe Jackson,False,musique,120023,23
+3hop,built in the 15th century, 15th century,True,musique,120023,23
+2hop,Kicking Mule Records, Telarc record label,False,musique,120023,23
+3hop,January 2015, The Republicans regained the majority of the Senate in the 1,False,musique,120023,23
+3hop,1970s, New Orleans elected its first black mayor in the 19,False,musique,120023,23

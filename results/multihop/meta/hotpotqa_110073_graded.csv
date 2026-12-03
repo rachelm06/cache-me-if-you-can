@@ -1,0 +1,11 @@
+type,gold,pred,ok,dataset,seed,doc
+bridge,Murray Hill," Murray Hill, New Jersey",True,hotpotqa,110073,73
+bridge,Kylie Ann Minogue, Kylie Minogue,True,hotpotqa,110073,73
+bridge,20 assists, 20 assists,True,hotpotqa,110073,73
+bridge,Orson Welles, Orson Welles,True,hotpotqa,110073,73
+bridge,Muslim Magometovich Magomayev, Muslim Magomayev,True,hotpotqa,110073,73
+bridge,1909, 1909,True,hotpotqa,110073,73
+bridge,family law attorney, Cindy Crawford,False,hotpotqa,110073,73
+bridge,"January 30, 1930"," February 12, 2016",False,hotpotqa,110073,73
+bridge,Watford Football Club, BBCU F.C.,False,hotpotqa,110073,73
+bridge,"July 22, 1946", Danny Glover,False,hotpotqa,110073,73

@@ -1,0 +1,10 @@
+type,gold,pred,ok,dataset,seed,doc
+bridge,Boltzmann machine, Boltzmann machine,True,hotpotqa,110004,4
+bridge,country, Country music,True,hotpotqa,110004,4
+bridge,42 members, 42 members,True,hotpotqa,110004,4
+bridge,Empire of Japan, Japan,True,hotpotqa,110004,4
+bridge,University of New York Upstate, Columbia College of Physicians and Surgeons,False,hotpotqa,110004,4
+bridge,Hindi, Indian cinema's first such film series.,False,hotpotqa,110004,4
+bridge,swingman, Jimmy Butler played for the Chicago Bulls and Minnesota Timberwolves,False,hotpotqa,110004,4
+bridge,"""The Marshall Mathers LP 2""", The Marshall Mathers LP 2,True,hotpotqa,110004,4
+bridge,"""Mona Leaves-a""", Mona Leaves-a,True,hotpotqa,110004,4

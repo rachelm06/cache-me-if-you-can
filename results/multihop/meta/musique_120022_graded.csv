@@ -1,0 +1,7 @@
+type,gold,pred,ok,dataset,seed,doc
+3hop,c. 1000 BCE, The city became the capital city of the Hebrews in c,False,musique,120022,22
+4hop,Cabarrus County, Rowan County,True,musique,120022,22
+2hop,Annapolis, United States Naval Institute,False,musique,120022,22
+2hop,Andrew Scheer, Stephen Harper,False,musique,120022,22
+3hop,the Mississippi River Delta, Mamaroneck Harbor and Long Island Sound.,False,musique,120022,22
+2hop,Josh McDowell, Blaise Pascal,False,musique,120022,22

@@ -1,0 +1,10 @@
+type,gold,pred,ok,dataset,seed,doc
+2hop,Nicholas Bacon, Francis Bacon,True,musique,120094,94
+2hop,River Great Ouse, The River Great Ouse,True,musique,120094,94
+2hop,Firefox, Firefox,True,musique,120094,94
+3hop,1964, 1964,True,musique,120094,94
+3hop,1970s, New Orleans elected its first black mayor in the 19,False,musique,120094,94
+3hop,1905, 1905,True,musique,120094,94
+3hop,Pristina, Kosovo,False,musique,120094,94
+3hop,Toronto Coach Terminal, Toronto Coach Terminal,True,musique,120094,94
+2hop,Anthony Ainley, Henry Ainley,True,musique,120094,94

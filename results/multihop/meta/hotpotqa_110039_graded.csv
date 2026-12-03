@@ -1,0 +1,13 @@
+type,gold,pred,ok,dataset,seed,doc
+comparison,Maria Esther Andion Bueno, Maria Bueno,True,hotpotqa,110039,39
+bridge,Vishal Bhardwaj, Vishal Bhardwaj,True,hotpotqa,110039,39
+bridge,1976, The Georgia World Congress Center opened in 1976,True,hotpotqa,110039,39
+bridge,drummer, Mark Gaudet is a Canadian musician from Moncton,False,hotpotqa,110039,39
+bridge,Antonio Hilarión Zea Díaz, Juan Francisco Antonio Hilarión Zea Díaz,True,hotpotqa,110039,39
+comparison,Cake, Semisonic,False,hotpotqa,110039,39
+bridge,Phoenix Television, Phoenix Television,True,hotpotqa,110039,39
+bridge,"1,864"," Richmond, Maine",False,hotpotqa,110039,39
+bridge,on iTunes., The Fader,False,hotpotqa,110039,39
+bridge,Eurasia, Asia,False,hotpotqa,110039,39
+comparison,"University of California, Berkeley"," University of California, Berkeley",True,hotpotqa,110039,39
+bridge,2002 Winter Olympics, Alisa Camplin,False,hotpotqa,110039,39

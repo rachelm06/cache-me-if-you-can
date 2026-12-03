@@ -1,0 +1,8 @@
+type,gold,pred,ok,dataset,seed,doc
+3hop,January 2015, The Republicans regained the majority of the Senate in the 1,False,musique,120148,148
+2hop,ADM Michael S. Rogers, Jane Siberry,False,musique,120148,148
+2hop,University of Glasgow, James Watt worked as an instrument maker at the University of Glasgow,True,musique,120148,148
+3hop,Casa Loma, Florence,False,musique,120148,148
+3hop,Rialto Bridge, The Cincinnati Southern Bridge,False,musique,120148,148
+3hop,Kim Zolciak, Kim Zolciak,True,musique,120148,148
+3hop,South Central Coast," Stockton, California",False,musique,120148,148

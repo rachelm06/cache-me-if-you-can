@@ -1,0 +1,17 @@
+type,gold,pred,ok,dataset,seed,doc
+squad,390, 390 settlers,True,squad,50015,15
+squad,months, months of work,True,squad,50015,15
+squad,Fringe or splinter, Fringe or splinter movements inspired by the final writings of,True,squad,50015,15
+squad,William the Conqueror, William the Conqueror,True,squad,50015,15
+squad,"100,000"," 100,000",True,squad,50015,15
+squad,1961 to 1972, 1969-1972,False,squad,50015,15
+squad,physical experiments, Petrologists can also use fluid inclusion data and perform high,False,squad,50015,15
+squad,Christopher Gist, Christopher Gist,True,squad,50015,15
+squad,local-global principle, Local-global principle underlines the importance of primes to number theory,True,squad,50015,15
+squad,Milton Friedman, Thomas Sowell,False,squad,50015,15
+squad,23 June 2005, On 23 June 2005,True,squad,50015,15
+squad,"firm, clear boundaries"," Firm, clear boundaries define what is appropriate and inappropriate behavior.",True,squad,50015,15
+squad,Milton Friedman Institute, Milton Friedman Institute,True,squad,50015,15
+squad,impact process effects, evidence of impact process effects,True,squad,50015,15
+squad,The Beroida, Beroida,True,squad,50015,15
+squad,BBC, The BBC,True,squad,50015,15

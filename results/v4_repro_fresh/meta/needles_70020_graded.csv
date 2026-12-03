@@ -1,0 +1,17 @@
+type,gold,pred,ok,dataset,seed,doc
+color,ochre, ochre.,True,needles,70020,20
+city,Porto, Porto.,True,needles,70020,20
+color,crimson, crimson.,True,needles,70020,20
+code,27264, 27264.,True,needles,70020,20
+code,14199, 14199.,True,needles,70020,20
+color,amber, amber.,True,needles,70020,20
+code,49730, 49730.,True,needles,70020,20
+color,ochre, ochre.,True,needles,70020,20
+city,Cusco, Cusco.,True,needles,70020,20
+code,27159, 27159.,True,needles,70020,20
+code,47224, 47224.,True,needles,70020,20
+color,indigo, indigo.,True,needles,70020,20
+city,Perth, Perth.,True,needles,70020,20
+city,Nairobi, Nairobi.,True,needles,70020,20
+code,39090, 39090.,True,needles,70020,20
+city,Turin, Turin.,True,needles,70020,20

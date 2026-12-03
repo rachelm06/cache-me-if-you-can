@@ -1,0 +1,91 @@
+dataset,group,budget,score,lo,hi,pick,questions,docs,kind
+squad,head-chosen (ours),0.05,0.4949698189134809,0.4541704671822873,0.5347912524850894,learned / head-chosen / mixed,497,40,allocation ablation
+squad,head's per-document layer split + one precision,0.05,0.36619718309859156,0.32786800743620076,0.40674603174603174,learned / head split / int4,497,40,allocation ablation
+squad,fixed average layer split + one precision,0.05,0.36217303822937624,0.3187206817889731,0.40698933345541105,learned / fixed split / int4,497,40,allocation ablation
+squad,"head-chosen, equal memory per layer",0.05,0.29979879275653926,0.2635979054241769,0.33531805794606995,learned / head-chosen equal layers / mixed,497,40,allocation ablation
+squad,PyramidKV-style layer budgets,0.05,0.15090543259557343,0.12071644150617994,0.18017178362573094,learned / pyramid / int2,497,40,allocation ablation
+squad,learned ranking + one precision,0.05,0.22736418511066397,0.19153010232573417,0.26518935812585354,learned / uniform / int2,497,40,allocation ablation
+squad,head-chosen (ours),0.1,0.7505030181086519,0.7157889277134746,0.7826107859531772,learned / head-chosen / mixed,497,40,allocation ablation
+squad,head's per-document layer split + one precision,0.1,0.6639839034205232,0.6242535393069557,0.7006209755395091,learned / head split / int4,497,40,allocation ablation
+squad,fixed average layer split + one precision,0.1,0.6639839034205232,0.6229467937775774,0.7021761133603239,learned / fixed split / int4,497,40,allocation ablation
+squad,"head-chosen, equal memory per layer",0.1,0.45875251509054327,0.4188318497460036,0.503068437297565,learned / head-chosen equal layers / mixed,497,40,allocation ablation
+squad,PyramidKV-style layer budgets,0.1,0.2454728370221328,0.21104536489151873,0.28074117464567955,learned / pyramid / int4,497,40,allocation ablation
+squad,learned ranking + one precision,0.1,0.4124748490945674,0.36893305396897513,0.4575045743192336,learned / uniform / int2,497,40,allocation ablation
+squad,head-chosen (ours),0.15,0.8329979879275654,0.7975144185072415,0.8669468575718575,learned / head-chosen / mixed,497,40,allocation ablation
+squad,head's per-document layer split + one precision,0.15,0.806841046277666,0.7680304093567251,0.8442646871212605,learned / head split / int4,497,40,allocation ablation
+squad,fixed average layer split + one precision,0.15,0.8148893360160966,0.7816719044987798,0.8475643359890512,learned / fixed split / int4,497,40,allocation ablation
+squad,"head-chosen, equal memory per layer",0.15,0.5835010060362174,0.5489746142359383,0.6187696036498431,learned / head-chosen equal layers / mixed,497,40,allocation ablation
+squad,PyramidKV-style layer budgets,0.15,0.3722334004024145,0.3312883435582822,0.4138018112156043,learned / pyramid / int2,497,40,allocation ablation
+squad,learned ranking + one precision,0.15,0.5311871227364185,0.4860472396129767,0.5760726546394946,learned / uniform / int4,497,40,allocation ablation
+needles,head-chosen (ours),0.05,0.9637223974763407,0.9480314960629921,0.9778830963665087,learned / head-chosen / mixed,634,40,allocation ablation
+needles,head's per-document layer split + one precision,0.05,0.8974763406940063,0.8728364458991145,0.9213867332128788,learned / head split / int4,634,40,allocation ablation
+needles,fixed average layer split + one precision,0.05,0.8974763406940063,0.8710641063734959,0.9215249433106575,learned / fixed split / int4,634,40,allocation ablation
+needles,"head-chosen, equal memory per layer",0.05,0.777602523659306,0.7397287859849612,0.8138801261829653,learned / head-chosen equal layers / mixed,634,40,allocation ablation
+needles,PyramidKV-style layer budgets,0.05,0.5694006309148265,0.5307062510043388,0.6094488188976378,learned / pyramid / int2,634,40,allocation ablation
+needles,learned ranking + one precision,0.05,0.7570977917981072,0.7084573984157907,0.8000079239302694,learned / uniform / int2,634,40,allocation ablation
+needles,head-chosen (ours),0.1,0.9921135646687698,0.9857369255150554,0.998422712933754,learned / head-chosen / mixed,634,40,allocation ablation
+needles,head's per-document layer split + one precision,0.1,0.9842271293375394,0.974959895212445,0.9920889200511928,learned / head split / int4,634,40,allocation ablation
+needles,fixed average layer split + one precision,0.1,0.9873817034700315,0.9794628751974723,0.9937205651491365,learned / fixed split / int4,634,40,allocation ablation
+needles,"head-chosen, equal memory per layer",0.1,0.944794952681388,0.9261006289308176,0.9635499207606973,learned / head-chosen equal layers / mixed,634,40,allocation ablation
+needles,PyramidKV-style layer budgets,0.1,0.805993690851735,0.7660843451304573,0.8399492517957152,learned / pyramid / int4,634,40,allocation ablation
+needles,learned ranking + one precision,0.1,0.9211356466876972,0.8930733289685138,0.946033884235152,learned / uniform / int4,634,40,allocation ablation
+needles,head-chosen (ours),0.15,0.9968454258675079,0.9920882941483279,1.0,learned / head-chosen / mixed,634,40,allocation ablation
+needles,head's per-document layer split + one precision,0.15,0.9968454258675079,0.9921259842519685,1.0,learned / head split / int4,634,40,allocation ablation
+needles,fixed average layer split + one precision,0.15,0.9952681388012619,0.9904761904761905,1.0,learned / fixed split / int4,634,40,allocation ablation
+needles,"head-chosen, equal memory per layer",0.15,0.9873817034700315,0.9761526232114467,0.9968553459119497,learned / head-chosen equal layers / mixed,634,40,allocation ablation
+needles,PyramidKV-style layer budgets,0.15,0.9053627760252366,0.8771605106932611,0.9320695102685624,learned / pyramid / int4,634,40,allocation ablation
+needles,learned ranking + one precision,0.15,0.9858044164037855,0.9764150943396226,0.9936808846761453,learned / uniform / int4,634,40,allocation ablation
+hard_needles,head-chosen (ours),0.05,0.6009933774834437,0.5702425498694377,0.6326236260026467,learned / head-chosen / mixed,604,40,allocation ablation
+hard_needles,head's per-document layer split + one precision,0.05,0.4420529801324503,0.40032942199394855,0.48494983277591974,learned / head split / int4,604,40,allocation ablation
+hard_needles,fixed average layer split + one precision,0.05,0.4304635761589404,0.3857580725446912,0.4741278305190796,learned / fixed split / int4,604,40,allocation ablation
+hard_needles,"head-chosen, equal memory per layer",0.05,0.19370860927152317,0.16748768472906403,0.22037156484151474,learned / head-chosen equal layers / mixed,604,40,allocation ablation
+hard_needles,PyramidKV-style layer budgets,0.05,0.13245033112582782,0.10561056105610561,0.16086235489220563,learned / pyramid / int2,604,40,allocation ablation
+hard_needles,learned ranking + one precision,0.05,0.1804635761589404,0.15091048992326503,0.2123771904098541,learned / uniform / int2,604,40,allocation ablation
+hard_needles,head-chosen (ours),0.1,0.8923841059602649,0.8664466894572194,0.9172219637677194,learned / head-chosen / mixed,604,40,allocation ablation
+hard_needles,head's per-document layer split + one precision,0.1,0.8543046357615894,0.8289462755726525,0.8801996672212978,learned / head split / int4,604,40,allocation ablation
+hard_needles,fixed average layer split + one precision,0.1,0.8410596026490066,0.8082581851294858,0.8689883913764511,learned / fixed split / int4,604,40,allocation ablation
+hard_needles,"head-chosen, equal memory per layer",0.1,0.5364238410596026,0.4918293956927033,0.5819397993311036,learned / head-chosen equal layers / mixed,604,40,allocation ablation
+hard_needles,PyramidKV-style layer budgets,0.1,0.21688741721854304,0.18121554942204998,0.25289304327498247,learned / pyramid / int2,604,40,allocation ablation
+hard_needles,learned ranking + one precision,0.1,0.3675496688741722,0.32896836506159016,0.40796186292617176,learned / uniform / int2,604,40,allocation ablation
+hard_needles,head-chosen (ours),0.15,0.9354304635761589,0.911366561784897,0.9588155320601752,learned / head-chosen / mixed,604,40,allocation ablation
+hard_needles,head's per-document layer split + one precision,0.15,0.9503311258278145,0.9352159468438538,0.9651177253268541,learned / head split / int4,604,40,allocation ablation
+hard_needles,fixed average layer split + one precision,0.15,0.9586092715231788,0.944351238228113,0.972176759410802,learned / fixed split / int4,604,40,allocation ablation
+hard_needles,"head-chosen, equal memory per layer",0.15,0.7433774834437086,0.6945790192192242,0.7862010000668941,learned / head-chosen equal layers / mixed,604,40,allocation ablation
+hard_needles,PyramidKV-style layer budgets,0.15,0.347682119205298,0.30491803278688523,0.3932800888950621,learned / pyramid / int2,604,40,allocation ablation
+hard_needles,learned ranking + one precision,0.15,0.5662251655629139,0.5174708818635607,0.6137132640717284,learned / uniform / int4,604,40,allocation ablation
+squad,SnapKV (last 32 tokens),0.05,0.11670020120724346,0.09163307782515163,0.1437125748502994,snapkv / uniform / int4,497,40,SnapKV window
+squad,"SnapKV-full, same budget per head",0.05,0.19114688128772636,0.16063824770707094,0.22244114574963844,snapkv_full / uniform / int2,497,40,SnapKV window
+squad,"SnapKV-full, global top-k",0.05,0.13078470824949698,0.10309122149328334,0.16049382716049382,snapkv_full / global / int2,497,40,SnapKV window
+squad,random,0.05,0.1267605633802817,0.0958904109589041,0.1566352619781451,random / uniform / int2,497,40,SnapKV window
+squad,SnapKV (last 32 tokens),0.1,0.25553319919517103,0.21576658914469282,0.2913227207652762,snapkv / uniform / int2,497,40,SnapKV window
+squad,"SnapKV-full, same budget per head",0.1,0.317907444668008,0.2725318945002644,0.36581358306851797,snapkv_full / uniform / int2,497,40,SnapKV window
+squad,"SnapKV-full, global top-k",0.1,0.22132796780684105,0.1798368677664434,0.26264839398794537,snapkv_full / global / int2,497,40,SnapKV window
+squad,random,0.1,0.29979879275653926,0.2586506419730092,0.34141662018962626,random / uniform / int2,497,40,SnapKV window
+squad,SnapKV (last 32 tokens),0.15,0.4044265593561368,0.37051051327887646,0.4387780663367551,snapkv / uniform / int2,497,40,SnapKV window
+squad,"SnapKV-full, same budget per head",0.15,0.44466800804828976,0.4008171923776923,0.48806883576803883,snapkv_full / uniform / int2,497,40,SnapKV window
+squad,"SnapKV-full, global top-k",0.15,0.3460764587525151,0.29751777436861815,0.3927962711850847,snapkv_full / global / int2,497,40,SnapKV window
+squad,random,0.15,0.40040241448692154,0.3568627450980392,0.4397611154677883,random / uniform / int2,497,40,SnapKV window
+needles,SnapKV (last 32 tokens),0.05,0.22870662460567823,0.1803726228328034,0.27830834588242237,snapkv / uniform / int2,634,40,SnapKV window
+needles,"SnapKV-full, same budget per head",0.05,0.20504731861198738,0.17452830188679244,0.23344108165303637,snapkv_full / uniform / int2,634,40,SnapKV window
+needles,"SnapKV-full, global top-k",0.05,0.12460567823343849,0.10393700787401575,0.1435387917931237,snapkv_full / global / int2,634,40,SnapKV window
+needles,random,0.05,0.13249211356466878,0.11058451816745656,0.15531170776246617,random / uniform / int2,634,40,SnapKV window
+needles,SnapKV (last 32 tokens),0.1,0.43217665615141954,0.36866046313039985,0.4928915550248162,snapkv / uniform / int2,634,40,SnapKV window
+needles,"SnapKV-full, same budget per head",0.1,0.47003154574132494,0.43867717643164517,0.5016014069649967,snapkv_full / uniform / int2,634,40,SnapKV window
+needles,"SnapKV-full, global top-k",0.1,0.31703470031545744,0.28638680797327487,0.35119278359435835,snapkv_full / global / int2,634,40,SnapKV window
+needles,random,0.1,0.39274447949526814,0.3642001420821493,0.4227190097811638,random / uniform / int2,634,40,SnapKV window
+needles,SnapKV (last 32 tokens),0.15,0.6340694006309149,0.5854430379746836,0.6839622641509434,snapkv / uniform / int2,634,40,SnapKV window
+needles,"SnapKV-full, same budget per head",0.15,0.7097791798107256,0.6765975110423316,0.7413262808658763,snapkv_full / uniform / int2,634,40,SnapKV window
+needles,"SnapKV-full, global top-k",0.15,0.5977917981072555,0.5599321964962403,0.6342229199372057,snapkv_full / global / int2,634,40,SnapKV window
+needles,random,0.15,0.692429022082019,0.658267716535433,0.7264150943396226,random / uniform / int2,634,40,SnapKV window
+hard_needles,SnapKV (last 32 tokens),0.05,0.13410596026490065,0.10292540283440109,0.16639895661724322,snapkv / uniform / int2,604,40,SnapKV window
+hard_needles,"SnapKV-full, same budget per head",0.05,0.1423841059602649,0.11647056817871852,0.16748007927840472,snapkv_full / uniform / int2,604,40,SnapKV window
+hard_needles,"SnapKV-full, global top-k",0.05,0.0728476821192053,0.055820120701709275,0.09060955518945635,snapkv_full / global / int2,604,40,SnapKV window
+hard_needles,random,0.05,0.07947019867549669,0.057848853067124895,0.10149750415973377,random / uniform / int2,604,40,SnapKV window
+hard_needles,SnapKV (last 32 tokens),0.1,0.25662251655629137,0.21026490066225165,0.30807248764415157,snapkv / uniform / int2,604,40,SnapKV window
+hard_needles,"SnapKV-full, same budget per head",0.1,0.3129139072847682,0.2759712270488133,0.3510860051175212,snapkv_full / uniform / int2,604,40,SnapKV window
+hard_needles,"SnapKV-full, global top-k",0.1,0.23841059602649006,0.21052416931398643,0.2662256791444744,snapkv_full / global / int2,604,40,SnapKV window
+hard_needles,random,0.1,0.20860927152317882,0.17383929540766474,0.24302914614121507,random / uniform / int2,604,40,SnapKV window
+hard_needles,SnapKV (last 32 tokens),0.15,0.3990066225165563,0.3526244481236203,0.44725234478581827,snapkv / uniform / int2,604,40,SnapKV window
+hard_needles,"SnapKV-full, same budget per head",0.15,0.48344370860927155,0.4370784806272361,0.5314569536423841,snapkv_full / uniform / int4,604,40,SnapKV window
+hard_needles,"SnapKV-full, global top-k",0.15,0.39403973509933776,0.3544067007526088,0.4302134646962233,snapkv_full / global / int2,604,40,SnapKV window
+hard_needles,random,0.15,0.41225165562913907,0.37499488543371523,0.45042611123396725,random / uniform / int2,604,40,SnapKV window

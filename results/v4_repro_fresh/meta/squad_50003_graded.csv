@@ -1,0 +1,17 @@
+type,gold,pred,ok,dataset,seed,doc
+squad,Samuel Webber, Samuel Webber,True,squad,50003,3
+squad,5% production cut," Declared Japan a ""nonfriendly"" country.",False,squad,50003,3
+squad,matrices, Solving simultaneous equations with up to four unknowns using a,False,squad,50003,3
+squad,A construction project, A construction project,True,squad,50003,3
+squad,32.9%, 32.9%,True,squad,50003,3
+squad,reflective, Income differentials would be reflective of individual contributions to the social,True,squad,50003,3
+squad,road engines, marine engines,True,squad,50003,3
+squad,Education Service Contracting, Education Service Contracting scheme,True,squad,50003,3
+squad,the 7–4–2–3 system was adopted, 7–4–2–3 system,True,squad,50003,3
+squad,research," a human embryo, even at its earliest stages, commands our",False,squad,50003,3
+squad,"October 19, 2005"," On October 19, 2005,",True,squad,50003,3
+squad,courtyard, in the courtyard adjoining the Assembly Hall,True,squad,50003,3
+squad,mid-18th century, The movement which would become The United Methodist Church began in the,False,squad,50003,3
+squad,"2,000"," 2,000 professors",True,squad,50003,3
+squad,both PNU and ODM camps, from both PNU and ODM camps depending on each party,True,squad,50003,3
+squad,ABC News, Entertainment division,False,squad,50003,3

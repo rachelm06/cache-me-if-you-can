@@ -1,0 +1,9 @@
+type,gold,pred,ok,dataset,seed,doc
+4hop,German Renaissance, Martin Luther,False,musique,120007,7
+3hop,January 2015, The Republicans regained the majority of the Senate in the 1,False,musique,120007,7
+3hop,January 2015, The Republicans regained the majority of the Senate in the 1,False,musique,120007,7
+2hop,918, Oswald of Northumbria,False,musique,120007,7
+2hop,Thomas Bach, Arthur A. Marryatt,False,musique,120007,7
+2hop,the Coast Range," 2,000 to 4,00",False,musique,120007,7
+4hop,Rio Linda, Sacramento,False,musique,120007,7
+2hop,13 August 1896, 13 August 1896,True,musique,120007,7

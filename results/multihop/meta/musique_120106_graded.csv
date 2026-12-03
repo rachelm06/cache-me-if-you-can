@@ -1,0 +1,8 @@
+type,gold,pred,ok,dataset,seed,doc
+2hop,Santa Clara County, Santa Clara County,True,musique,120106,106
+3hop,1981, 1981,True,musique,120106,106
+2hop,Claudia Wells, Michael J. Fox,False,musique,120106,106
+3hop,the Politburo, In his speech on the UN conference in 196,False,musique,120106,106
+4hop,two, Asian Americans,False,musique,120106,106
+2hop,Meghan McCain, McCain,True,musique,120106,106
+2hop,Orleans County," Holley, New York",True,musique,120106,106

@@ -1,0 +1,41 @@
+=== 2026-12-03T04:32:54-05:00 job=31446593 array=31417177_2 attempt=0 host=node1928 cmd=score --shard 2/4 -c v4_repro_fresh git=d563638
+NVIDIA A100-SXM4-80GB, 595.112.07, 81920 MiB
+Using the latest cached version of the dataset since rajpurkar/squad couldn't be found on the Hugging Face Hub (offline mode is enabled).
+Found the latest cached dataset configuration 'plain_text' at ~/orcd/pool/hf/datasets/rajpurkar___squad/plain_text/0.0.0/7b6d24c440a36b6815f21b70d25016731768db1f (last modified on Wed Dec  2 18:48:31 2026).
+KVzipPress requires multiple forward passes for chunked context reconstruction, resulting in a computational overhead of 2–3 times the initial prefilling cost. This significantly increases the overall prefilling time compared to other compression methods, which is inherent to the KVzip algorithm design.
+[score | squad] seed 50002: 4176 tokens, 12/16 questions kept | 4s for 1 documents
+[score | squad] seed 50006: 4200 tokens, 11/16 questions kept | 7s for 2 documents
+[score | squad] seed 50010: 4256 tokens, 9/16 questions kept | 11s for 3 documents
+[score | squad] seed 50014: 4144 tokens, 14/16 questions kept | 14s for 4 documents
+[score | squad] seed 50018: 4139 tokens, 13/16 questions kept | 17s for 5 documents
+[score | squad] seed 50022: 4249 tokens, 14/16 questions kept | 21s for 6 documents
+[score | squad] seed 50026: 4289 tokens, 11/16 questions kept | 25s for 7 documents
+[score | squad] seed 50030: 4136 tokens, 11/16 questions kept | 28s for 8 documents
+[score | squad] seed 50034: 4159 tokens, 13/16 questions kept | 32s for 9 documents
+[score | squad] seed 50038: 4245 tokens, 15/16 questions kept | 35s for 10 documents
+[score | squad] shard 2/4 done: 10 candidates
+Using the latest cached version of the dataset since Salesforce/wikitext couldn't be found on the Hugging Face Hub (offline mode is enabled).
+Found the latest cached dataset configuration 'wikitext-103-raw-v1' at ~/orcd/pool/hf/datasets/Salesforce___wikitext/wikitext-103-raw-v1/0.0.0/b08601e04326c79dfdd32d625aee71d232d685c3 (last modified on Wed Dec  2 18:48:36 2026).
+[score | needles] seed 70002: 4347 tokens, 15/16 questions kept | 17s for 1 documents
+[score | needles] seed 70006: 4337 tokens, 16/16 questions kept | 20s for 2 documents
+[score | needles] seed 70010: 4341 tokens, 16/16 questions kept | 23s for 3 documents
+[score | needles] seed 70014: 4339 tokens, 16/16 questions kept | 26s for 4 documents
+[score | needles] seed 70018: 4340 tokens, 16/16 questions kept | 29s for 5 documents
+[score | needles] seed 70022: 4342 tokens, 16/16 questions kept | 32s for 6 documents
+[score | needles] seed 70026: 4343 tokens, 16/16 questions kept | 35s for 7 documents
+[score | needles] seed 70030: 4334 tokens, 16/16 questions kept | 38s for 8 documents
+[score | needles] seed 70034: 4340 tokens, 16/16 questions kept | 41s for 9 documents
+[score | needles] seed 70038: 4340 tokens, 16/16 questions kept | 44s for 10 documents
+[score | needles] shard 2/4 done: 10 candidates
+[score | hard_needles] seed 80002: 4134 tokens, 14/16 questions kept | 16s for 1 documents
+[score | hard_needles] seed 80006: 4134 tokens, 13/16 questions kept | 19s for 2 documents
+[score | hard_needles] seed 80010: 4134 tokens, 16/16 questions kept | 22s for 3 documents
+[score | hard_needles] seed 80014: 4134 tokens, 16/16 questions kept | 25s for 4 documents
+[score | hard_needles] seed 80018: 4134 tokens, 16/16 questions kept | 28s for 5 documents
+[score | hard_needles] seed 80022: 4134 tokens, 14/16 questions kept | 31s for 6 documents
+[score | hard_needles] seed 80026: 4134 tokens, 16/16 questions kept | 34s for 7 documents
+[score | hard_needles] seed 80030: 4134 tokens, 15/16 questions kept | 37s for 8 documents
+[score | hard_needles] seed 80034: 4134 tokens, 15/16 questions kept | 40s for 9 documents
+[score | hard_needles] seed 80038: 4134 tokens, 16/16 questions kept | 43s for 10 documents
+[score | hard_needles] shard 2/4 done: 10 candidates
+=== 2026-12-03T04:35:05-05:00 score exited with 0

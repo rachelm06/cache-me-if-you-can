@@ -1,0 +1,12 @@
+type,gold,pred,ok,dataset,seed,doc
+bridge,about 500 m, about 500 m,True,hotpotqa,110029,29
+comparison,Shihad, Shihad,True,hotpotqa,110029,29
+bridge,Battle of Matewan, Battle of Matewan,True,hotpotqa,110029,29
+bridge,2012, Anthony Davis of the New Orleans Pelicans,False,hotpotqa,110029,29
+bridge,University of Texas Longhorns, Washington Huskies football team,False,hotpotqa,110029,29
+bridge,The Yoruba, Yoruba people,True,hotpotqa,110029,29
+comparison,James Dean Bradfield, Rob Thomas,False,hotpotqa,110029,29
+bridge,Saint Louis County," Hibbing, Minnesota",False,hotpotqa,110029,29
+bridge,Chief of Protocol, Janet Waldo,False,hotpotqa,110029,29
+bridge,Floyd Casey Stadium, Washington Huskies football team were invited to the Alamo,False,hotpotqa,110029,29
+bridge,Wolf Creek, Wolf Creek,True,hotpotqa,110029,29

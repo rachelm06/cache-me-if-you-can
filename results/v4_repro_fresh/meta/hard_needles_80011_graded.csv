@@ -1,0 +1,17 @@
+type,gold,pred,ok,dataset,seed,doc
+color,ochre, ochre.,True,hard_needles,80011,11
+code,75937, 97894.,False,hard_needles,80011,11
+code,45110, 45110.,True,hard_needles,80011,11
+code,66314, 66314.,True,hard_needles,80011,11
+color,charcoal, charcoal.,True,hard_needles,80011,11
+color,teal, teal.,True,hard_needles,80011,11
+code,95135, 95135.,True,hard_needles,80011,11
+color,violet, violet.,True,hard_needles,80011,11
+color,salmon, salmon.,True,hard_needles,80011,11
+city,Tunis, Tunis.,True,hard_needles,80011,11
+city,Leeds, Leeds.,True,hard_needles,80011,11
+code,57814, 64666.,False,hard_needles,80011,11
+code,37886, 37886.,True,hard_needles,80011,11
+city,Denver, Denver.,True,hard_needles,80011,11
+code,81481, 81481.,True,hard_needles,80011,11
+city,Oslo, Oslo.,True,hard_needles,80011,11

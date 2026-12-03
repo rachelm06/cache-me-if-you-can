@@ -1,0 +1,8 @@
+type,gold,pred,ok,dataset,seed,doc
+2hop,PowerShare, PowerShare,True,musique,120142,142
+2hop,Andrew Scheer, Stephen Harper,False,musique,120142,142
+2hop,"July 1, 2008"," On June 5, 2008, Bank",False,musique,120142,142
+3hop,1981, 1985,False,musique,120142,142
+2hop,1989, 1989,True,musique,120142,142
+3hop,June 1941, The U.S. and the People's Socialist Republic of Albania,False,musique,120142,142
+4hop,NBC, Disney Channel,False,musique,120142,142

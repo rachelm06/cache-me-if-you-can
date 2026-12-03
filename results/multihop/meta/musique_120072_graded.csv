@@ -1,0 +1,10 @@
+type,gold,pred,ok,dataset,seed,doc
+2hop,Queen dowager Clarisse Renaldi, Anne Hathaway,False,musique,120072,72
+3hop,"7,531"," 7,531 people lived in the city.",True,musique,120072,72
+2hop,Martin Marietta, Martin Marietta,True,musique,120072,72
+2hop,American Academy of Dramatic Arts, Syracuse,False,musique,120072,72
+2hop,American Academy of Dramatic Arts, Hyperion,False,musique,120072,72
+2hop,New England Patriots, Green Bay Packers,False,musique,120072,72
+4hop,"March 29, 2018", The 2018 Major League Baseball season,False,musique,120072,72
+3hop,22, 25,False,musique,120072,72
+3hop,22, 25 times,False,musique,120072,72

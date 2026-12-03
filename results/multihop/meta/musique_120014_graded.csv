@@ -1,0 +1,6 @@
+type,gold,pred,ok,dataset,seed,doc
+3hop,about 400 years, 1998,False,musique,120014,14
+2hop,92 percent, 92%,True,musique,120014,14
+2hop,Natalie Albino, Nina Sky,True,musique,120014,14
+3hop,the country of India, Hinduism,False,musique,120014,14
+2hop,Maria Bello, Salma Hayek,False,musique,120014,14

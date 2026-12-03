@@ -1,0 +1,17 @@
+{
+ "stage": "eval",
+ "run": "v4_repro_fresh",
+ "config_hash": "81b0fd8eb9fabbfb",
+ "git": "d563638",
+ "time": "2026-12-03T04:53:22",
+ "host": "node2104",
+ "gpu": "NVIDIA A100-SXM4-80GB",
+ "slurm_job": "31451739",
+ "array_task": "1",
+ "attempt": "0",
+ "python": "3.12.13",
+ "torch": "2.11.0+cu128",
+ "transformers": "4.57.6",
+ "kvpress": "0.5.5",
+ "shard": "1/4"
+}

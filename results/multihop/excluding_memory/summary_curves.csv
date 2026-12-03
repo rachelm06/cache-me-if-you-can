@@ -1,0 +1,67 @@
+dataset,group,budget,score,lo,hi,pick,questions,docs,kind
+hotpotqa,head-chosen (ours),0.05,0.61,0.5613495813873669,0.6606683804627249,learned / head-chosen / mixed,400,80,main
+hotpotqa,learned ranking + one precision,0.05,0.395,0.34072348166806604,0.4475013111888112,learned / uniform / int2,400,80,main
+hotpotqa,KVzip,0.05,0.4525,0.4029841578349041,0.5025644329896907,kvzip / global / int2,400,80,main
+hotpotqa,Expected Attention,0.05,0.31,0.2597946725860156,0.3626745192307692,expected_attention / global / int2,400,80,main
+hotpotqa,SnapKV-full (whole-document window),0.05,0.2625,0.21983433894357998,0.3061767463666198,snapkv_full / uniform / int2,400,80,main
+hotpotqa,RDKV-style,0.05,0.2,0.15862838669950738,0.24093342281041263,rdkv / rd / mixed,400,80,main
+hotpotqa,KVzip + RD allocation,0.05,0.2875,0.24810416191995138,0.32678601795546897,kvzip / rd / mixed,400,80,main
+hotpotqa,best simple rule,0.05,0.225,0.1865252345962595,0.2654689235976539,recent / uniform / int2,400,80,main
+hotpotqa,oracle (sees the questions),0.05,0.8225,0.7819514695830485,0.8611843699107659,oracle / uniform / int4,400,80,main
+hotpotqa,SnapKV (last 32 tokens),0.05,0.1725,0.13231552162849872,0.21307506053268765,snapkv / uniform / int2,400,80,main
+hotpotqa,PyramidKV-style layer budgets,0.05,0.2475,0.2109116587522515,0.2868020304568528,learned / pyramid / int2,400,80,main
+hotpotqa,head-chosen (ours),0.1,0.7625,0.7168367346938775,0.8067888501004971,learned / head-chosen / mixed,400,80,main
+hotpotqa,learned ranking + one precision,0.1,0.5575,0.5109971680357426,0.6056347103237985,learned / uniform / int4,400,80,main
+hotpotqa,KVzip,0.1,0.7275,0.6840763773723973,0.7723996670702179,kvzip / global / int4,400,80,main
+hotpotqa,Expected Attention,0.1,0.4975,0.4551950125932325,0.5395701852839978,expected_attention / global / int2,400,80,main
+hotpotqa,SnapKV-full (whole-document window),0.1,0.435,0.38499969733656175,0.48448871592242587,snapkv_full / uniform / int2,400,80,main
+hotpotqa,RDKV-style,0.1,0.3675,0.3247415274321602,0.4135361213252108,rdkv / rd / mixed,400,80,main
+hotpotqa,KVzip + RD allocation,0.1,0.5925,0.5395556991906475,0.6439491565135894,kvzip / rd / mixed,400,80,main
+hotpotqa,best simple rule,0.1,0.37,0.32558139534883723,0.4158570158761511,recent / uniform / int2,400,80,main
+hotpotqa,oracle (sees the questions),0.1,0.8675,0.8389385232997482,0.8950030487804878,oracle / uniform / int4,400,80,main
+hotpotqa,SnapKV (last 32 tokens),0.1,0.34,0.2872906538955325,0.3974476439790575,snapkv / uniform / int2,400,80,main
+hotpotqa,PyramidKV-style layer budgets,0.1,0.43,0.38724689624593556,0.4759553948161543,learned / pyramid / int4,400,80,main
+hotpotqa,head-chosen (ours),0.15,0.84,0.7976737346101231,0.8771509547825337,learned / head-chosen / mixed,400,80,main
+hotpotqa,learned ranking + one precision,0.15,0.71,0.6717883211678831,0.7481771864883692,learned / uniform / int4,400,80,main
+hotpotqa,KVzip,0.15,0.8175,0.7809199452977067,0.8542236734288481,kvzip / global / int4,400,80,main
+hotpotqa,Expected Attention,0.15,0.635,0.5870102064182668,0.68070212147114,expected_attention / global / int4,400,80,main
+hotpotqa,SnapKV-full (whole-document window),0.15,0.55,0.5012963542481614,0.5976536630317923,snapkv_full / uniform / int4,400,80,main
+hotpotqa,RDKV-style,0.15,0.515,0.4691319731642312,0.5610469295717336,rdkv / rd / mixed,400,80,main
+hotpotqa,KVzip + RD allocation,0.15,0.785,0.7462272093451551,0.8265084566293678,kvzip / rd / mixed,400,80,main
+hotpotqa,best simple rule,0.15,0.5225,0.4738121800761255,0.5728155339805825,random / uniform / int2,400,80,main
+hotpotqa,oracle (sees the questions),0.15,0.9175,0.8930409599862368,0.9411764705882353,oracle / uniform / int4,400,80,main
+hotpotqa,SnapKV (last 32 tokens),0.15,0.51,0.46555717093947085,0.5538976976119053,snapkv / uniform / int2,400,80,main
+hotpotqa,PyramidKV-style layer budgets,0.15,0.5225,0.47642385970557477,0.5664283884894717,learned / pyramid / int4,400,80,main
+musique,head-chosen (ours),0.05,0.4027777777777778,0.3509223256029255,0.4523898365316275,learned / head-chosen / mixed,360,157,main
+musique,learned ranking + one precision,0.05,0.24444444444444444,0.20503876710651195,0.28654970760233917,learned / uniform / int2,360,157,main
+musique,KVzip,0.05,0.2972222222222222,0.2540983606557377,0.341148933531746,kvzip / global / int2,360,157,main
+musique,Expected Attention,0.05,0.21944444444444444,0.18004839864297054,0.25956477306249737,expected_attention / global / int2,360,157,main
+musique,SnapKV-full (whole-document window),0.05,0.17222222222222222,0.13866045197740112,0.2089200341604744,snapkv_full / uniform / int2,360,157,main
+musique,RDKV-style,0.05,0.1361111111111111,0.1,0.17073170731707318,rdkv / rd / mixed,360,157,main
+musique,KVzip + RD allocation,0.05,0.16111111111111112,0.12430939226519337,0.19891044797984236,kvzip / rd / mixed,360,157,main
+musique,best simple rule,0.05,0.18611111111111112,0.14853970741901776,0.22480773963332104,recent / uniform / int4,360,157,main
+musique,oracle (sees the questions),0.05,0.7944444444444444,0.75,0.8364128474113478,oracle / uniform / int4,360,157,main
+musique,SnapKV (last 32 tokens),0.05,0.12777777777777777,0.0961472602739726,0.1602242159689448,snapkv / uniform / int2,360,157,main
+musique,PyramidKV-style layer budgets,0.05,0.1527777777777778,0.11796246648793565,0.1914315895372233,learned / pyramid / int4,360,157,main
+musique,head-chosen (ours),0.1,0.6527777777777778,0.6042654626172939,0.6985507246376812,learned / head-chosen / mixed,360,157,main
+musique,learned ranking + one precision,0.1,0.45,0.40108364853702017,0.498790322580645,learned / uniform / int4,360,157,main
+musique,KVzip,0.1,0.5805555555555556,0.5289216574210348,0.6347838299951148,kvzip / global / int4,360,157,main
+musique,Expected Attention,0.1,0.37777777777777777,0.3287652154004655,0.4262026003463935,expected_attention / global / int4,360,157,main
+musique,SnapKV-full (whole-document window),0.1,0.3138888888888889,0.2664833196889071,0.3625747059957586,snapkv_full / uniform / int2,360,157,main
+musique,RDKV-style,0.1,0.30833333333333335,0.26176470588235295,0.3523113619565947,rdkv / rd / mixed,360,157,main
+musique,KVzip + RD allocation,0.1,0.4638888888888889,0.41071179169992017,0.5205489524576954,kvzip / rd / mixed,360,157,main
+musique,best simple rule,0.1,0.26944444444444443,0.22641220933587214,0.31445157080561476,recent / uniform / int2,360,157,main
+musique,oracle (sees the questions),0.1,0.8083333333333333,0.7673130193905817,0.8459462871962872,oracle / uniform / int4,360,157,main
+musique,SnapKV (last 32 tokens),0.1,0.2611111111111111,0.21909006780882498,0.3014129219763022,snapkv / uniform / int2,360,157,main
+musique,PyramidKV-style layer budgets,0.1,0.25277777777777777,0.20810483560483561,0.2997106824925816,learned / pyramid / int4,360,157,main
+musique,head-chosen (ours),0.15,0.7861111111111111,0.7392352301558536,0.8337882603411158,learned / head-chosen / mixed,360,157,main
+musique,learned ranking + one precision,0.15,0.5944444444444444,0.5426938752405751,0.645513728013728,learned / uniform / int4,360,157,main
+musique,KVzip,0.15,0.7722222222222223,0.72774263449037,0.8179271708683473,kvzip / global / int4,360,157,main
+musique,Expected Attention,0.15,0.5361111111111111,0.4780215751989946,0.597103490508267,expected_attention / global / int4,360,157,main
+musique,SnapKV-full (whole-document window),0.15,0.4444444444444444,0.3918918918918919,0.5,snapkv_full / uniform / int4,360,157,main
+musique,RDKV-style,0.15,0.4305555555555556,0.3813458434221146,0.4782608695652174,rdkv / rd / mixed,360,157,main
+musique,KVzip + RD allocation,0.15,0.65,0.5994541053255606,0.7033922940480883,kvzip / rd / mixed,360,157,main
+musique,best simple rule,0.15,0.37777777777777777,0.32966956865848834,0.42466114866085947,surprisal / uniform / int4,360,157,main
+musique,oracle (sees the questions),0.15,0.8555555555555555,0.8152989955876809,0.8925643180650885,oracle / uniform / int4,360,157,main
+musique,SnapKV (last 32 tokens),0.15,0.375,0.3230223812975716,0.4274198867988765,snapkv / uniform / int2,360,157,main
+musique,PyramidKV-style layer budgets,0.15,0.37222222222222223,0.32614408765967423,0.4192634560906516,learned / pyramid / int4,360,157,main

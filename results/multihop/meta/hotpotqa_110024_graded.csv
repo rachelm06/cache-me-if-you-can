@@ -1,0 +1,12 @@
+type,gold,pred,ok,dataset,seed,doc
+comparison,Matthew Good, Matthew Good,True,hotpotqa,110024,24
+bridge,seven," Goran Dragić, P. J. Tucker, Mark",False,hotpotqa,110024,24
+bridge,1.95 m, 1.95 m,True,hotpotqa,110024,24
+bridge,Neha Sharma, Neha Sharma,True,hotpotqa,110024,24
+bridge,the Phoenix Suns, Miami Heat,False,hotpotqa,110024,24
+comparison,Daqing, Daqing,True,hotpotqa,110024,24
+comparison,The Million Dollar Duck, The Million Dollar Duck,True,hotpotqa,110024,24
+bridge,small family car, small family car,True,hotpotqa,110024,24
+bridge,Ireland, County Donegal,False,hotpotqa,110024,24
+bridge,ten, 17,False,hotpotqa,110024,24
+bridge,the Jasenovac concentration camp, Jasenovac concentration camp,True,hotpotqa,110024,24

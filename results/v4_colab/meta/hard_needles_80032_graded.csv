@@ -1,0 +1,17 @@
+type,gold,pred,ok,dataset,seed,doc
+city,Lima, Lima.,True,hard_needles,80032,32
+code,68779, 55995.,False,hard_needles,80032,32
+city,Leeds, Leeds.,True,hard_needles,80032,32
+city,Tunis, Tunis.,True,hard_needles,80032,32
+code,27014, 27014.,True,hard_needles,80032,32
+city,Seoul, Seoul.,True,hard_needles,80032,32
+color,olive, olive.,True,hard_needles,80032,32
+color,maroon, maroon.,True,hard_needles,80032,32
+city,Quito, Dakar.,False,hard_needles,80032,32
+color,teal, teal.,True,hard_needles,80032,32
+city,Kyoto, Kyoto.,True,hard_needles,80032,32
+color,scarlet, scarlet.,True,hard_needles,80032,32
+city,Bergen, Bergen.,True,hard_needles,80032,32
+city,Dakar, Dakar.,True,hard_needles,80032,32
+city,Leeds, Leeds.,True,hard_needles,80032,32
+color,olive, olive.,True,hard_needles,80032,32

@@ -1,0 +1,7 @@
+type,gold,pred,ok,dataset,seed,doc
+4hop,Mario Andretti, Phoenix,False,musique,120160,160
+2hop,Lacey Chabert, Mila Kunis (1999 -- present),False,musique,120160,160
+2hop,"February 14, 1912", 1912,True,musique,120160,160
+2hop,Brooklyn Nets NBA, New York Knicks,False,musique,120160,160
+2hop,Michael Bublé, Michael Bublé,True,musique,120160,160
+3hop,Dutch East Indies, Trisakti University,False,musique,120160,160

@@ -1,0 +1,11 @@
+type,gold,pred,ok,dataset,seed,doc
+bridge,Tokyo," Musashino, Tokyo, Japan",True,hotpotqa,110063,63
+bridge,Chicago, Del Amitri,False,hotpotqa,110063,63
+bridge,spot-fixing, 2017 Pakistan Super League spot-fixing scandal,True,hotpotqa,110063,63
+bridge,1858, 1859,False,hotpotqa,110063,63
+bridge,Eli Manning, Patrick Stump,False,hotpotqa,110063,63
+comparison,Del Amitri, The Operation M.D.,False,hotpotqa,110063,63
+comparison,Jang Hyun-seung, Jang Hyun-seung,True,hotpotqa,110063,63
+bridge,1911, Ginger Rogers,False,hotpotqa,110063,63
+bridge,Lee Seok-hoon, Lee Seok-hoon,True,hotpotqa,110063,63
+bridge,US$13 billion," Hugh Grosvenor, 7th Duke of Westminster",False,hotpotqa,110063,63

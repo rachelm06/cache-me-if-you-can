@@ -1,0 +1,17 @@
+type,gold,pred,ok,dataset,seed,doc
+city,Graz, Graz.,True,needles,70030,30
+color,charcoal, charcoal.,True,needles,70030,30
+color,turquoise, turquoise.,True,needles,70030,30
+code,20434, 20434.,True,needles,70030,30
+color,maroon, maroon.,True,needles,70030,30
+code,68207, 68207.,True,needles,70030,30
+code,88028, 88028.,True,needles,70030,30
+code,58205, 58205.,True,needles,70030,30
+code,54545, 54545.,True,needles,70030,30
+city,Porto, Porto.,True,needles,70030,30
+city,Tunis, Tunis.,True,needles,70030,30
+city,Nairobi, Nairobi.,True,needles,70030,30
+color,turquoise, turquoise.,True,needles,70030,30
+color,ochre, ochre.,True,needles,70030,30
+code,54933, 54933.,True,needles,70030,30
+city,Perth, Perth.,True,needles,70030,30

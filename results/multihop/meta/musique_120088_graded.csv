@@ -1,0 +1,10 @@
+type,gold,pred,ok,dataset,seed,doc
+2hop,Adrian Edmondson, Jennifer Saunders,False,musique,120088,88
+4hop,GDR, Germany,True,musique,120088,88
+2hop,1583, Lorenzo Costa the Younger (1537–1,False,musique,120088,88
+2hop,Dallas County," Duncanville, Texas",False,musique,120088,88
+2hop,"""Donda West Law""", Donda West Law,True,musique,120088,88
+2hop,Cornell University, Kate Bronfenbrenner,False,musique,120088,88
+3hop,Casa Loma, Casa Loma,True,musique,120088,88
+4hop,Rio Linda, California,False,musique,120088,88
+4hop,third-largest," Duncanville, Texas",False,musique,120088,88

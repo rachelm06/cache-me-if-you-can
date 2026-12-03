@@ -1,0 +1,9 @@
+type,gold,pred,ok,dataset,seed,doc
+2hop,45, 45 miles (72 km),True,musique,120084,84
+2hop,Fiorello La Guardia, William Lafayette Strong,False,musique,120084,84
+2hop,CFJC-TV in Kamloops, CKPG-TV Prince George and CHAT-TV Medicine Hat dis,False,musique,120084,84
+2hop,George Benson, George Benson,True,musique,120084,84
+4hop,"August 3, 1769", 1955,False,musique,120084,84
+2hop,Nissan Altima, 2001 Nissan Altima,True,musique,120084,84
+3hop,1 December 2010, Birmingham City beat Aston Villa 3 -- 1 in the,False,musique,120084,84
+4hop,Cabarrus County, Hamilton County,True,musique,120084,84

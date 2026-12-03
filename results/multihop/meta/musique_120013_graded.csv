@@ -1,0 +1,9 @@
+type,gold,pred,ok,dataset,seed,doc
+2hop,Limpopo River, Limpopo River,True,musique,120013,13
+2hop,Association for Computing Machinery, Association for Computing Machinery (ACM),True,musique,120013,13
+3hop,1981, 1985,False,musique,120013,13
+4hop,1839, Springfield became the third and current capital of Illinois in 1,False,musique,120013,13
+3hop,1970s, New Orleans elected its first black mayor in the 19,False,musique,120013,13
+2hop,Great American Bash, The Honky Tonk Man,False,musique,120013,13
+2hop,below the Sun," Avicenna claimed Venus was, at least sometimes, below",False,musique,120013,13
+3hop,Oriole Records., CBS,False,musique,120013,13

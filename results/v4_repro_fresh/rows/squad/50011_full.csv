@@ -1,0 +1,14 @@
+dataset,doc,seed,scorer,alloc,recipe,budget,mem,kept,tier,secs,q,type,depth,exact,nll,fact
+squad,11,50011,full,none,fp16,1.0,1.0,1.0,0,0.0,0,squad,0.0,False,0.07583916932344437,0
+squad,11,50011,full,none,fp16,1.0,1.0,1.0,0,0.0,1,squad,0.08,True,0.10768968611955643,2
+squad,11,50011,full,none,fp16,1.0,1.0,1.0,0,0.0,2,squad,0.12,True,0.06789422035217285,3
+squad,11,50011,full,none,fp16,1.0,1.0,1.0,0,0.0,3,squad,0.28,True,0.05983123183250427,4
+squad,11,50011,full,none,fp16,1.0,1.0,1.0,0,0.0,4,squad,0.44,True,0.2633849084377289,5
+squad,11,50011,full,none,fp16,1.0,1.0,1.0,0,0.0,5,squad,0.48,True,0.26341575384140015,6
+squad,11,50011,full,none,fp16,1.0,1.0,1.0,0,0.0,6,squad,0.6,True,0.00963407102972269,7
+squad,11,50011,full,none,fp16,1.0,1.0,1.0,0,0.0,7,squad,0.64,True,0.16644200682640076,8
+squad,11,50011,full,none,fp16,1.0,1.0,1.0,0,0.0,8,squad,0.68,True,0.023193296045064926,9
+squad,11,50011,full,none,fp16,1.0,1.0,1.0,0,0.0,9,squad,0.72,True,0.002802845323458314,10
+squad,11,50011,full,none,fp16,1.0,1.0,1.0,0,0.0,10,squad,0.76,True,0.06212867423892021,11
+squad,11,50011,full,none,fp16,1.0,1.0,1.0,0,0.0,11,squad,0.8,True,0.030153144150972366,12
+squad,11,50011,full,none,fp16,1.0,1.0,1.0,0,0.0,12,squad,0.92,True,0.1353347897529602,14

@@ -1,0 +1,9 @@
+type,gold,pred,ok,dataset,seed,doc
+4hop,1930, The Al Saud emerged as minor tribal rulers in Najd in,False,musique,120065,65
+2hop,Hunter River, Paterson River,True,musique,120065,65
+2hop,Deanna Russo, Justin Bruening,False,musique,120065,65
+2hop,Tracy Mosby, Ted Mosby,True,musique,120065,65
+4hop,Richland County, South Carolina,True,musique,120065,65
+2hop,918, The Slavery Abolition Act 1833,False,musique,120065,65
+2hop,2 million, ca. 2 million,True,musique,120065,65
+2hop,The African Queen," Lauren Bacall's spouse, Humphrey Bogart, won",False,musique,120065,65

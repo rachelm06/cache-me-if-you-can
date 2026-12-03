@@ -1,0 +1,8 @@
+type,gold,pred,ok,dataset,seed,doc
+3hop,about 400 years, about 400 years,True,musique,120102,102
+2hop,Clifton College, London,False,musique,120102,102
+4hop,Milwaukee Deep, Puerto Rico Trench,False,musique,120102,102
+2hop,latitude 90 ° North, The North Pole,False,musique,120102,102
+2hop,University of British Columbia, University of British Columbia,True,musique,120102,102
+2hop,Manhattan Project, James Chadwick,False,musique,120102,102
+2hop,Maria Shriver, Marlon Brando,False,musique,120102,102

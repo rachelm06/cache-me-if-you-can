@@ -1,0 +1,7 @@
+type,gold,pred,ok,dataset,seed,doc
+3hop,"$72,641"," $72,641",True,musique,120033,33
+3hop,Bill Bergen, Adam Dunn,False,musique,120033,33
+4hop,1930, The region immediately north of the region where Israel is located and,False,musique,120033,33
+2hop,Miquette Giraudy, Nobukazu Hirai,False,musique,120033,33
+2hop,Lisbon District, Vila Franca de Xira,False,musique,120033,33
+3hop,1941, 1901,False,musique,120033,33

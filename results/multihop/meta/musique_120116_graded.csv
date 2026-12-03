@@ -1,0 +1,8 @@
+type,gold,pred,ok,dataset,seed,doc
+2hop,Josh Radnor, Alyson Hannigan,False,musique,120116,116
+2hop,"11,900", 100%,False,musique,120116,116
+2hop,Svante Stensson Sture, King Gustav Vasa of Sweden,False,musique,120116,116
+3hop,Medieval Latin, Latin,True,musique,120116,116
+3hop,for the conclave in Rome, Roncalli left Venice for the conclave in Rome.,True,musique,120116,116
+2hop,Vito Corleone, Sacha Baron Cohen,False,musique,120116,116
+3hop,"1,335,907"," 1,335,907 (2",True,musique,120116,116

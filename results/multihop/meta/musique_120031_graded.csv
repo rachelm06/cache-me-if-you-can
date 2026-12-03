@@ -1,0 +1,10 @@
+type,gold,pred,ok,dataset,seed,doc
+3hop,1984," In 1984, the state reinstated the",True,musique,120031,31
+3hop,for the conclave in Rome, Venice,False,musique,120031,31
+3hop,South Central Coast, Danang,False,musique,120031,31
+4hop,2016, 1992–2002,False,musique,120031,31
+2hop,BAC, British Aerospace,False,musique,120031,31
+2hop,Will Arnett, Amy Poehler,False,musique,120031,31
+3hop,22, 1657,False,musique,120031,31
+2hop,Socialist Party of America, Socialist Party,True,musique,120031,31
+2hop,Louis Chedid, Matthieu Chedid,True,musique,120031,31

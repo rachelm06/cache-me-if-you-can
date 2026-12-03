@@ -1,0 +1,12 @@
+type,gold,pred,ok,dataset,seed,doc
+bridge,Ward Bond, Ward Bond,True,hotpotqa,110005,5
+bridge,Patrick Sean Payton, Sean Payton,True,hotpotqa,110005,5
+bridge,Los Angeles Galaxy, Ashley Cole,False,hotpotqa,110005,5
+bridge,Who's That Girl, Madonna (entertainer),False,hotpotqa,110005,5
+bridge,1999, 1999,True,hotpotqa,110005,5
+bridge,"Lacoste, France", Savannah,False,hotpotqa,110005,5
+bridge,Sergeant First Class, Lieutenant General of the naval forces (the highest naval military rank,False,hotpotqa,110005,5
+bridge,Carbon," Red Lodge, Montana",False,hotpotqa,110005,5
+bridge,1961, 1990,False,hotpotqa,110005,5
+bridge,StubHub Center, StubHub Center,True,hotpotqa,110005,5
+bridge,"Vienna, Austria", Genealogy competed in the 2015 Eurovision,False,hotpotqa,110005,5

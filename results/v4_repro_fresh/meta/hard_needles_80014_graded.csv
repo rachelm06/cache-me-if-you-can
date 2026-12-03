@@ -1,0 +1,17 @@
+type,gold,pred,ok,dataset,seed,doc
+color,coral, coral.,True,hard_needles,80014,14
+code,41470, 41470.,True,hard_needles,80014,14
+city,Tunis, Tunis.,True,hard_needles,80014,14
+color,amber, amber.,True,hard_needles,80014,14
+code,56902, 56902.,True,hard_needles,80014,14
+city,Tunis, Tunis.,True,hard_needles,80014,14
+city,Porto, Porto.,True,hard_needles,80014,14
+color,turquoise, turquoise.,True,hard_needles,80014,14
+color,charcoal, charcoal.,True,hard_needles,80014,14
+city,Tunis, Tunis.,True,hard_needles,80014,14
+city,Denver, Denver.,True,hard_needles,80014,14
+color,mustard, mustard.,True,hard_needles,80014,14
+city,Hanoi, Hanoi.,True,hard_needles,80014,14
+city,Hanoi, Hanoi.,True,hard_needles,80014,14
+code,93957, 93957.,True,hard_needles,80014,14
+color,beige, beige.,True,hard_needles,80014,14

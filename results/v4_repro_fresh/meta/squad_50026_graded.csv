@@ -1,0 +1,17 @@
+type,gold,pred,ok,dataset,seed,doc
+squad,300 acres, 300 acres (1.2 km2),True,squad,50026,26
+squad,Small Catechism, Apostles' Creed,False,squad,50026,26
+squad,Von Miller, Von Miller,True,squad,50026,26
+squad,Calendar for Fixing the Seasons, Shoushi Li (授時暦) or Calendar,False,squad,50026,26
+squad,lobes, pair of lobes,True,squad,50026,26
+squad,"500,000"," roughly 500,000 Huguen",True,squad,50026,26
+squad,approximately 1015 kelvins, 1015 kelvins,True,squad,50026,26
+squad,Any member, Any member can put their name forward to be First Minister.,True,squad,50026,26
+squad,Dikes, Dikes,True,squad,50026,26
+squad,Jochi, Jochi,True,squad,50026,26
+squad,monkey," magic, telepathy, and being piloted by a",False,squad,50026,26
+squad,23 November 1963, 1963-11-23,False,squad,50026,26
+squad,The Computer Science Network, CSNET was a computer network funded by the U.S.,False,squad,50026,26
+squad,over $40 million, $40 million,True,squad,50026,26
+squad,Pierre Bayle, Pierre Bayle,True,squad,50026,26
+squad,hermaphroditism and early reproduction, The combination of hermaphroditism and early reproduction,True,squad,50026,26

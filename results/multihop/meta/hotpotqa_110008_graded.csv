@@ -1,0 +1,14 @@
+type,gold,pred,ok,dataset,seed,doc
+bridge,"Chicago, IL", Chicago,True,hotpotqa,110008,8
+comparison,Sixpence None the Richer, Sixpence None the Richer,True,hotpotqa,110008,8
+bridge,Australian women's national soccer team, Matildas,False,hotpotqa,110008,8
+bridge,the Cherokee River, Tennessee River,True,hotpotqa,110008,8
+bridge,1920, 1920,True,hotpotqa,110008,8
+bridge,the Waters of Death," Siduri, the Alewife, lived on the shore,",False,hotpotqa,110008,8
+bridge,75 mi, 75 mi,True,hotpotqa,110008,8
+bridge,2010, 2010,True,hotpotqa,110008,8
+bridge,West Bromwich Albion Football Club, West Bromwich Albion,True,hotpotqa,110008,8
+bridge,Latin American culture, Latin American culture,True,hotpotqa,110008,8
+comparison,Leslie Goodwins, Leslie Goodwins,True,hotpotqa,110008,8
+comparison,"Jonny"" Craig", Jonny Craig,True,hotpotqa,110008,8
+bridge,Dangerous Liaisons, Dangerous Liaisons,True,hotpotqa,110008,8

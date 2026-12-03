@@ -1,0 +1,9 @@
+type,gold,pred,ok,dataset,seed,doc
+3hop,Liza Minnelli, David Gest,False,musique,120163,163
+2hop,Yongjia County, Wenzhou,False,musique,120163,163
+2hop,SR Serbia, Vojvodina,False,musique,120163,163
+3hop,South Central Coast, Vietnam,False,musique,120163,163
+3hop,1970s, New Orleans elected its first black mayor in the 19,False,musique,120163,163
+3hop,Warner Music Group, Warner Bros. Records,False,musique,120163,163
+3hop,Tucson Raceway Park, Tucson Raceway Park,True,musique,120163,163
+2hop,third generation, The second-generation iPod Touch and the fourth-generation iPod Nano introduced,False,musique,120163,163

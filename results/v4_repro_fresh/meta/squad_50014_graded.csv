@@ -1,0 +1,17 @@
+type,gold,pred,ok,dataset,seed,doc
+squad,Transcendentalist Unitarian, Transcendentalist Unitarian convictions,True,squad,50014,14
+squad,relatively equal, relatively equal distributions of wealth,True,squad,50014,14
+squad,since the 1950s, Since the 1950s.,True,squad,50014,14
+squad,Longwood Medical and Academic Area, 21-acre (8.5 ha) campus in,False,squad,50014,14
+squad,1 October 1998, BSkyB's digital service was officially launched on 1,False,squad,50014,14
+squad,Economist, Economist,True,squad,50014,14
+squad,lighting systems, A competition between rival lighting systems,True,squad,50014,14
+squad,Dynasty, Dynasty,True,squad,50014,14
+squad,Necessity-based entrepreneurship, necessity-based entrepreneurship,True,squad,50014,14
+squad,conservative, a conservative force,True,squad,50014,14
+squad,MHC class I molecules, MHC class I molecules,True,squad,50014,14
+squad,the UK government, UK government,True,squad,50014,14
+squad,spontaneous, spontaneous combustion,True,squad,50014,14
+squad,The Bachelorette, The Bachelorette,True,squad,50014,14
+squad,District Superintendents," Elders may be assigned as District Superintendents,",True,squad,50014,14
+squad,tax exemptions," Tax exemptions for religious figures and, to some extent, teachers",True,squad,50014,14

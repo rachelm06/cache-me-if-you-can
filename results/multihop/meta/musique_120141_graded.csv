@@ -1,0 +1,8 @@
+type,gold,pred,ok,dataset,seed,doc
+3hop,GDR, East Germany,True,musique,120141,141
+2hop,Queen dowager Clarisse Renaldi, Mia Thermopolis,False,musique,120141,141
+2hop,Lucy Mack Smith," Joseph Smith's mother, Lucy Mack Smith.",True,musique,120141,141
+4hop,Cabarrus County, Rowan County,True,musique,120141,141
+3hop,May 1990, In May 1990.,True,musique,120141,141
+4hop,University of South Carolina, Clemson University,False,musique,120141,141
+2hop,Slade School of Art," The Mud Bath was painted by David Bomberg, who studied",False,musique,120141,141

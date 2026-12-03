@@ -1,0 +1,14 @@
+type,gold,pred,ok,dataset,seed,doc
+bridge,2011, 2011,True,hotpotqa,110011,11
+comparison,Dave Brockie, Ronnie Radke,False,hotpotqa,110011,11
+comparison,writer, Writer,True,hotpotqa,110011,11
+bridge,Faisal Qureshi, Faysal Qureshi,True,hotpotqa,110011,11
+bridge,Via Vai, Via Vai,True,hotpotqa,110011,11
+bridge,Danish, Camilla Dallerup,False,hotpotqa,110011,11
+bridge,University of Southern California, J. Eric Holmes,False,hotpotqa,110011,11
+bridge,Park Ye-jin, Park Ye-jin,True,hotpotqa,110011,11
+bridge,James Gandolfini, James Gandolfini,True,hotpotqa,110011,11
+bridge,The Last of the Mohicans, Wyandotté,False,hotpotqa,110011,11
+bridge,Los Angeles, 3Teeth was the debut album for the opening act,False,hotpotqa,110011,11
+comparison,American comedy, Comedy,True,hotpotqa,110011,11
+bridge,Samuel Francis Du Pont., Dupont Circle,False,hotpotqa,110011,11

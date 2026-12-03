@@ -1,0 +1,11 @@
+type,gold,pred,ok,dataset,seed,doc
+bridge,papermaking industry, Papermaking industry,True,hotpotqa,110015,15
+comparison,1988, 1988,True,hotpotqa,110015,15
+bridge,Nobel Prize, Nobel Prize in Physics,True,hotpotqa,110015,15
+bridge,"Saint Michael, Barbados"," Robyn Rihanna Fenty was born in Saint Michael, Barb",False,hotpotqa,110015,15
+bridge,Mistress of the Robes, Mistress of the Robes to Queen Victoria,True,hotpotqa,110015,15
+bridge,Tropicana Las Vegas," The New Tropicana Las Vegas, Inc.",True,hotpotqa,110015,15
+bridge,Dodge Memorial Park, Dodge Park,True,hotpotqa,110015,15
+bridge,Seacoast Region, Seacoast Region (New Hampshire),True,hotpotqa,110015,15
+bridge,Brad Silberling, Jamie Harris is best known for his role as The Hook-,False,hotpotqa,110015,15
+bridge,"51,271"," Smyrna, Georgia",False,hotpotqa,110015,15

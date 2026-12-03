@@ -1,0 +1,10 @@
+type,gold,pred,ok,dataset,seed,doc
+comparison,Tse Tse Fly, Marianas Trench,False,hotpotqa,110044,44
+bridge,The club, Derry City F.C.,False,hotpotqa,110044,44
+bridge,2015, 2015,True,hotpotqa,110044,44
+bridge,"Pendlebury, Lancashire"," Pendlebury, Lancashire",True,hotpotqa,110044,44
+bridge,Danna Paola, Danna Paola,True,hotpotqa,110044,44
+bridge,The Light in the Piazza, The Light in the Piazza,True,hotpotqa,110044,44
+bridge,Paul Overstreet, Randy Travis,False,hotpotqa,110044,44
+bridge,The Institute for Advanced Study, Albert O. Hirschman Professor at Harvard University,False,hotpotqa,110044,44
+comparison,Walt Disney Pictures, Walt Disney Pictures,True,hotpotqa,110044,44

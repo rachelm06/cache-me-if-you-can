@@ -1,0 +1,6 @@
+type,gold,pred,ok,dataset,seed,doc
+2hop,physic, The Cavendish Professorship,False,musique,120147,147
+3hop,January 2015, The Republicans regained the majority in the 114th,False,musique,120147,147
+4hop,Richland County, Horry County,True,musique,120147,147
+4hop,Saxony-Anhalt, Wittenberg (district),False,musique,120147,147
+4hop,Medieval Latin, Medieval Latin,True,musique,120147,147

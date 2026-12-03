@@ -1,0 +1,15 @@
+dataset,seed,doc,q,fact,type,exact,nll
+hard_needles,80011,11,0,0,color,False,3.7813026905059814
+hard_needles,80011,11,1,2,code,False,2.6660568714141846
+hard_needles,80011,11,2,3,code,False,2.5883071422576904
+hard_needles,80011,11,3,4,color,False,6.208502292633057
+hard_needles,80011,11,4,5,color,False,2.8251616954803467
+hard_needles,80011,11,5,6,code,False,2.4477217197418213
+hard_needles,80011,11,6,7,color,False,2.488126277923584
+hard_needles,80011,11,7,8,color,False,5.443367958068848
+hard_needles,80011,11,8,9,city,False,7.326108932495117
+hard_needles,80011,11,9,10,city,False,5.541706562042236
+hard_needles,80011,11,10,12,code,False,2.6544315814971924
+hard_needles,80011,11,11,13,city,False,4.240557670593262
+hard_needles,80011,11,12,14,code,False,2.4754810333251953
+hard_needles,80011,11,13,15,city,False,6.113941192626953

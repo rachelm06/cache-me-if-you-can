@@ -1,0 +1,11 @@
+type,gold,pred,ok,dataset,seed,doc
+bridge,cockpit, Battlefield of Europe,False,hotpotqa,110002,2
+bridge,Mr. Smithers, Mr. Smithers,True,hotpotqa,110002,2
+bridge,"Louis ""Louie"" Zamperini", Louis Zamperini,True,hotpotqa,110002,2
+bridge,over 1 million, 1 million acre,True,hotpotqa,110002,2
+comparison,American, American,True,hotpotqa,110002,2
+bridge,Gender and Social Issues, Gender,False,hotpotqa,110002,2
+bridge,Anvil firing, Anvil firing,True,hotpotqa,110002,2
+bridge,Tony Manero, Tony Manero,True,hotpotqa,110002,2
+comparison,documentary film, Documentary film,True,hotpotqa,110002,2
+bridge,VH1, TVT Records,False,hotpotqa,110002,2

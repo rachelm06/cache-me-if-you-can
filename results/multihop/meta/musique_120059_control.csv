@@ -1,0 +1,4 @@
+dataset,seed,doc,q,fact,type,exact,nll
+musique,120059,59,0,2,2hop,False,1.5922290086746216
+musique,120059,59,1,4,3hop,False,1.1359272003173828
+musique,120059,59,2,5,2hop,False,1.2282179594039917

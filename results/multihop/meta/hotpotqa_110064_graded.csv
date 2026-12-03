@@ -1,0 +1,11 @@
+type,gold,pred,ok,dataset,seed,doc
+bridge,Audi, Audi Quattro,True,hotpotqa,110064,64
+bridge,2014, 2014 New Year Honours,True,hotpotqa,110064,64
+bridge,Las Vegas, Las Vegas,True,hotpotqa,110064,64
+bridge,New York, Quentin Coldwater,False,hotpotqa,110064,64
+bridge,The Little Match Girl, The Little Match Girl,True,hotpotqa,110064,64
+bridge,Alan Young, Alan Young,True,hotpotqa,110064,64
+bridge,Oded Fehr, Oded Fehr,True,hotpotqa,110064,64
+bridge,Giacomo Puccini, Giacomo Puccini,True,hotpotqa,110064,64
+bridge,WAMC, Prairie Public Radio,False,hotpotqa,110064,64
+bridge,"1,693"," Averill Park, New York",False,hotpotqa,110064,64

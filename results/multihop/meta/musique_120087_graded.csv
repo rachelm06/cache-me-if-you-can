@@ -1,0 +1,8 @@
+type,gold,pred,ok,dataset,seed,doc
+3hop,Pete Rose, Pete Rose,True,musique,120087,87
+2hop,``Hey Jude ''," ""Hey Jude""",True,musique,120087,87
+4hop,Saxony-Anhalt, Wittenberg (district),False,musique,120087,87
+2hop,Hans Albert Einstein, Paul McCartney,False,musique,120087,87
+3hop,KUAT-TV 6, KUAS 27,False,musique,120087,87
+2hop,Modest Jonathan Mero, Tanzania,False,musique,120087,87
+2hop,Lech Wałęsa, Lech Wałęsa,True,musique,120087,87

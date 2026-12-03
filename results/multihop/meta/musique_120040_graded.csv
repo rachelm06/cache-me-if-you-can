@@ -1,0 +1,8 @@
+type,gold,pred,ok,dataset,seed,doc
+2hop,Guru Tegh Bahadur, Guru Gobind Singh,False,musique,120040,40
+2hop,River Thames, Thames Ditton,True,musique,120040,40
+3hop,Pope John Paul II, The leader visiting where Steven Spielberg's grandparents are from met with,False,musique,120040,40
+2hop,Julie Dawn Cole, Richard Dreyfuss,False,musique,120040,40
+4hop,third-largest, San Diego,False,musique,120040,40
+3hop,January 2015, Republicans regained the majority of the Senate in the 11,False,musique,120040,40
+4hop,KUAT-TV 6, KUAS 27,False,musique,120040,40

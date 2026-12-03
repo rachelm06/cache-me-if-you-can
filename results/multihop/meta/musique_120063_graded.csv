@@ -1,0 +1,7 @@
+type,gold,pred,ok,dataset,seed,doc
+2hop,406, 409,False,musique,120063,63
+4hop,1839," Springfield, Illinois",False,musique,120063,63
+2hop,Miller County, Miller County,True,musique,120063,63
+4hop,"March 29, 2018"," March 29, 2018",True,musique,120063,63
+2hop,Queen dowager Clarisse Renaldi, Mia Thermopolis,False,musique,120063,63
+4hop,largest city is Yangon (Rangoon), Vientiane,False,musique,120063,63

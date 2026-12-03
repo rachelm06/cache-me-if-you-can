@@ -1,0 +1,17 @@
+type,gold,pred,ok,dataset,seed,doc
+code,87661, 87661.,True,needles,70037,37
+color,indigo, indigo.,True,needles,70037,37
+code,03139, 03139.,True,needles,70037,37
+code,82536, 82536.,True,needles,70037,37
+city,Cusco, Cusco.,True,needles,70037,37
+color,teal, teal.,True,needles,70037,37
+city,Prague, Prague.,True,needles,70037,37
+code,45194, 45194.,True,needles,70037,37
+color,charcoal, charcoal.,True,needles,70037,37
+code,69038, 69038.,True,needles,70037,37
+color,crimson, crimson.,True,needles,70037,37
+color,charcoal, charcoal.,True,needles,70037,37
+code,43852, 43852.,True,needles,70037,37
+city,Seoul, Seoul.,True,needles,70037,37
+city,Austin, Austin.,True,needles,70037,37
+city,Quito, Quito.,True,needles,70037,37

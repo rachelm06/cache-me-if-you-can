@@ -1,0 +1,8 @@
+type,gold,pred,ok,dataset,seed,doc
+2hop,Glen Morgan, Rel Dowdell,False,musique,120015,15
+4hop,"July 11, 2017", 2017 Major League Baseball All-Star Game,False,musique,120015,15
+3hop,Soviet, Poland,False,musique,120015,15
+2hop,Dottie Hinson, Geena Davis,False,musique,120015,15
+2hop,Vitor Constâncio, Vitor Constâncio,True,musique,120015,15
+2hop,Kill Rock Stars, Cold Crush Records,False,musique,120015,15
+3hop,Soviet flag," The Soviet flag was lowered for the last time, and the",True,musique,120015,15

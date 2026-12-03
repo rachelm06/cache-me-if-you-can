@@ -1,0 +1,7 @@
+type,gold,pred,ok,dataset,seed,doc
+2hop,Tracy McConnell, Ted Mosby,False,musique,120081,81
+4hop,University of South Carolina, University of South Carolina,True,musique,120081,81
+4hop,Saxony-Anhalt, Wittenberg,False,musique,120081,81
+4hop,two cities," Carlos Barral died in Barcelona, Spain, while Real Madrid",False,musique,120081,81
+2hop,2 million," 60,000 European settlers",False,musique,120081,81
+2hop,River Great Ouse, River Great Ouse,True,musique,120081,81

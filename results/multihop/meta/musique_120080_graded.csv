@@ -1,0 +1,7 @@
+type,gold,pred,ok,dataset,seed,doc
+4hop,Richland County, Richland County,True,musique,120080,80
+3hop,four-year, Four years,False,musique,120080,80
+2hop,The Mickey Mouse Club, Steamboat Willie,False,musique,120080,80
+3hop,Warner Music Group, Warner Bros. Records,False,musique,120080,80
+4hop,1943–1992, 1968,False,musique,120080,80
+3hop,Warner Music Group, Warner Bros. Records,False,musique,120080,80

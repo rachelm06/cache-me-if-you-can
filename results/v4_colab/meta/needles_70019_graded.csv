@@ -1,0 +1,17 @@
+type,gold,pred,ok,dataset,seed,doc
+code,93249, 93249.,True,needles,70019,19
+color,amber, amber.,True,needles,70019,19
+city,Denver, Denver.,True,needles,70019,19
+city,Ghent, Ghent.,True,needles,70019,19
+color,beige, beige.,True,needles,70019,19
+city,Bergen, Bergen.,True,needles,70019,19
+color,teal, teal.,True,needles,70019,19
+city,Prague, Prague.,True,needles,70019,19
+code,98172, 98172.,True,needles,70019,19
+code,00838, 00838.,True,needles,70019,19
+code,47322, 47322.,True,needles,70019,19
+code,02372, 02372.,True,needles,70019,19
+code,07174, 07174.,True,needles,70019,19
+city,Denver, Denver.,True,needles,70019,19
+color,magenta, magenta.,True,needles,70019,19
+color,emerald, emerald.,True,needles,70019,19

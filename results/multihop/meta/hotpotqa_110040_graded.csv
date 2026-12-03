@@ -1,0 +1,12 @@
+type,gold,pred,ok,dataset,seed,doc
+bridge,outlined by Joel Greenblatt, Magic formula investing,False,hotpotqa,110040,40
+bridge,comedy, Michael Markowitz,False,hotpotqa,110040,40
+comparison,ALT for Damerne, Essence,False,hotpotqa,110040,40
+bridge,Mandalay Entertainment, Mandalay Entertainment,True,hotpotqa,110040,40
+bridge,2.3 million pesos, 2.3 million pesos,True,hotpotqa,110040,40
+comparison,Castle of Frankenstein, Right On!,False,hotpotqa,110040,40
+bridge,Dutch, Carice van Houten,False,hotpotqa,110040,40
+bridge,Ding Sheng, Jing Tian was known for her role in a movie directed by,False,hotpotqa,110040,40
+bridge,Connie Smith," Taylor Swift's ""We Are Never Ever Getting Back Together""",False,hotpotqa,110040,40
+bridge,fictional character, magical English nanny,False,hotpotqa,110040,40
+comparison,Yanzhou, Jining,False,hotpotqa,110040,40

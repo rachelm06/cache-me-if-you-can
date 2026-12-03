@@ -1,0 +1,17 @@
+type,gold,pred,ok,dataset,seed,doc
+squad,"""Hymn for the Weekend"""," ""Hymn for the Weekend""",True,squad,50034,34
+squad,Stan Lebar, Stan Lebar,True,squad,50034,34
+squad,Australia, North America,False,squad,50034,34
+squad,denoted scalar quantities, Physical quantities that do not have direction are denoted as scalar,False,squad,50034,34
+squad,chao, chao,True,squad,50034,34
+squad,four, four,True,squad,50034,34
+squad,The Bachelorette, The Bachelorette,True,squad,50034,34
+squad,Ghazan Khan, Ghazan Khan,True,squad,50034,34
+squad,War, A Machine to End War,True,squad,50034,34
+squad,on Biblical grounds," ""My mind is averse to wedlock because I daily",False,squad,50034,34
+squad,youth-oriented programming, Developing youth-oriented programming.,True,squad,50034,34
+squad,Baptism, Baptism,True,squad,50034,34
+squad,1489, 1489,True,squad,50034,34
+squad,1928-1933, 1928-1933,True,squad,50034,34
+squad,sea level, sea level,True,squad,50034,34
+squad,allegations of professional misconduct, Allegations of professional misconduct.,True,squad,50034,34

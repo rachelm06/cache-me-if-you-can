@@ -1,0 +1,11 @@
+type,gold,pred,ok,dataset,seed,doc
+bridge,Pedro Rodríguez, Sergio Pérez,False,hotpotqa,110078,78
+bridge,Stalybridge Celtic Football Club, Stalybridge Celtic,True,hotpotqa,110078,78
+bridge,Back to December," ""Back to December""",True,hotpotqa,110078,78
+bridge,Godspell," ""Godspell""",True,hotpotqa,110078,78
+bridge,1934, 1934,True,hotpotqa,110078,78
+bridge,Prussian, English,False,hotpotqa,110078,78
+bridge,actor, Actor,True,hotpotqa,110078,78
+bridge,Pantherinae, Pantherinae,True,hotpotqa,110078,78
+bridge,Ramzan Kadyrov, Umar Israilov,False,hotpotqa,110078,78
+bridge,"""The Royal Family"""," ""The Royal Family""",True,hotpotqa,110078,78

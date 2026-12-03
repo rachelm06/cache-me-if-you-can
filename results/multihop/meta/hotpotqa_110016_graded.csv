@@ -1,0 +1,12 @@
+type,gold,pred,ok,dataset,seed,doc
+comparison,1964, Selle v. Gibb,False,hotpotqa,110016,16
+bridge,two, three,False,hotpotqa,110016,16
+bridge,Oscar Leonard Carl Pistorius, Oscar Pistorius,True,hotpotqa,110016,16
+bridge,The Blue Album, Weezer,False,hotpotqa,110016,16
+bridge,Justin Spitzer, Reed Agnew and Eli Jorné,False,hotpotqa,110016,16
+bridge,Jean Erdman, Jean Erdman,True,hotpotqa,110016,16
+comparison,Audioslave, Halestorm,False,hotpotqa,110016,16
+comparison,Shanghai, Shanghai has a higher population.,True,hotpotqa,110016,16
+bridge,20 October 1980, Boy,False,hotpotqa,110016,16
+bridge,"Newcastle upon Tyne, England", Ant & Dec,False,hotpotqa,110016,16
+bridge,Dougray Scott," Dougray Scott, Jessica De Gouw, and Martin",True,hotpotqa,110016,16

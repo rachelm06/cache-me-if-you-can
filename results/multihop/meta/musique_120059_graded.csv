@@ -1,0 +1,7 @@
+type,gold,pred,ok,dataset,seed,doc
+2hop,11 September 1962, Sarah Dawn Finer,False,musique,120059,59
+3hop,about 400 years, 1998,False,musique,120059,59
+2hop,30% to 65%, 30% to 65%,True,musique,120059,59
+2hop,October, 1192,False,musique,120059,59
+3hop,1905, 1905,True,musique,120059,59
+2hop,Kanine Records, Sire Records,True,musique,120059,59

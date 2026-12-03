@@ -1,0 +1,12 @@
+type,gold,pred,ok,dataset,seed,doc
+bridge,20, more than 20,True,hotpotqa,110066,66
+bridge,Sir Nicholas Raymond Winterton, Sir Nicholas Raymond Winterton,True,hotpotqa,110066,66
+bridge,Talib Kweli, Talib Kweli,True,hotpotqa,110066,66
+bridge,1988, 1985,False,hotpotqa,110066,66
+bridge,Götene in Sweden, Los Angeles,False,hotpotqa,110066,66
+comparison,Liberty, Liberty,True,hotpotqa,110066,66
+bridge,an organ," Marvin Gaye's 1978 song ""Is",False,hotpotqa,110066,66
+bridge,Matthew Ryan Kemp, Matt Kemp,False,hotpotqa,110066,66
+bridge,1874," The University of Nevada, Reno was founded October 12",False,hotpotqa,110066,66
+bridge,Japan and Hong Kong, Japan and Hong Kong,True,hotpotqa,110066,66
+bridge,Sizzurp, Purple drank,False,hotpotqa,110066,66

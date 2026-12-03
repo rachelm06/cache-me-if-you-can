@@ -1,0 +1,7 @@
+type,gold,pred,ok,dataset,seed,doc
+4hop,26, 21 wins by the Chicago Cubs franchise.,False,musique,120135,135
+2hop,2 million, The Dutch Republic,False,musique,120135,135
+2hop,Josh McDowell, sola scriptura,False,musique,120135,135
+4hop,1839, New York City,False,musique,120135,135
+4hop,Alfredo Stroessner's Paraguay, Czechoslovakia,False,musique,120135,135
+2hop,Panglao Island, Bohol Island,True,musique,120135,135

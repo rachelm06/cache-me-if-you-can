@@ -1,0 +1,17 @@
+type,gold,pred,ok,dataset,seed,doc
+color,olive, olive.,True,needles,70036,36
+city,Lima, Lima.,True,needles,70036,36
+color,teal, teal.,True,needles,70036,36
+code,00044, 00044.,True,needles,70036,36
+city,Austin, Austin.,True,needles,70036,36
+code,42685, 42685.,True,needles,70036,36
+code,75572, 75572.,True,needles,70036,36
+color,amber, amber.,True,needles,70036,36
+color,turquoise, turquoise.,True,needles,70036,36
+code,98276, 98276.,True,needles,70036,36
+code,74487, 74487.,True,needles,70036,36
+city,Bergen, Bergen.,True,needles,70036,36
+code,85047, 85047.,True,needles,70036,36
+city,Austin, Austin.,True,needles,70036,36
+color,coral, coral.,True,needles,70036,36
+city,Prague, Prague.,True,needles,70036,36

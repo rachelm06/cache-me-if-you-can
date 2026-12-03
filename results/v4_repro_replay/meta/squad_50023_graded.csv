@@ -1,0 +1,17 @@
+type,gold,pred,ok,dataset,seed,doc
+squad,South, The U.S. South,True,squad,50023,23
+squad,Turkey, Turkey,True,squad,50023,23
+squad,economic, US economic sanctions,True,squad,50023,23
+squad,catechism, The catechism,True,squad,50023,23
+squad,French, The French colonized Africa.,True,squad,50023,23
+squad,Private Education Student Financial Assistance," Private Education Student Financial Assistance is made available to underprivileged,",True,squad,50023,23
+squad,alcohol and nightclubs, alcohol and nightclubs,True,squad,50023,23
+squad,collenchyma tissue, chloroplasts can be found in collenchyma tissue,True,squad,50023,23
+squad,metals," Metals, too, gain weight in rusting.",True,squad,50023,23
+squad,some teachers and parents, Some teachers and parents advocate a more assertive and confrontational,True,squad,50023,23
+squad,comb-rows, comb-rows,True,squad,50023,23
+squad,Tesla Electric Company, Tesla Electric Company,True,squad,50023,23
+squad,T. J. Ward, Trevathan,False,squad,50023,23
+squad,The Ninety-Five Theses, The Ninety-Five Theses,True,squad,50023,23
+squad,The Central Region, Central Region,True,squad,50023,23
+squad,Genghis Khan, Genghis Khan,True,squad,50023,23

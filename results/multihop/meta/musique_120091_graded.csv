@@ -1,0 +1,9 @@
+type,gold,pred,ok,dataset,seed,doc
+3hop,11 February 1929, Vatican City,False,musique,120091,91
+2hop,Attic Records, A&M Records (Canada),False,musique,120091,91
+2hop,Luitpold Gymnasium, Saint Louis University,False,musique,120091,91
+2hop,Tianjin, Nankai University,False,musique,120091,91
+4hop,Richland County, Richland County,True,musique,120091,91
+3hop,the country of India," ""الإسلام"" (Islam)",False,musique,120091,91
+2hop,sports league, American football,False,musique,120091,91
+3hop,fleur - de-lis, The symbol of the Saints from the headquarters location of Ten High,False,musique,120091,91

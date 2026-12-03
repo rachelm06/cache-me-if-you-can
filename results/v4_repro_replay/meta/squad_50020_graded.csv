@@ -1,0 +1,17 @@
+type,gold,pred,ok,dataset,seed,doc
+squad,1977, 1977,True,squad,50020,20
+squad,torn ACL, torn ACL,True,squad,50020,20
+squad,50 fund, 50 fund,True,squad,50020,20
+squad,William Shirley, William Shirley assumed command of British forces in North America.,True,squad,50020,20
+squad,63 days, 63 days,True,squad,50020,20
+squad,Works Council Directive, The Works Council Directive,True,squad,50020,20
+squad,geographic scholars," Some elements of the Brotherhood, though perhaps against orders, did",False,squad,50020,20
+squad,Egypt's premier Mahmud Fami Naqrashi, Mahmud Fami Naqrashi,True,squad,50020,20
+squad,radar, Tesla's general speculation that a very strong high frequency signal would,False,squad,50020,20
+squad,binary notation, integers can be represented in binary notation,True,squad,50020,20
+squad,throughout its North American provinces, Throughout its North American provinces,True,squad,50020,20
+squad,The UK, The UK,True,squad,50020,20
+squad,disobedience of laws, Non-revolutionary civil disobedience,False,squad,50020,20
+squad,the formation of starch-storing amyloplasts, starch-storing amyloplasts,True,squad,50020,20
+squad,Napoleon's, Napoleon's army,True,squad,50020,20
+squad,1314, 1314,True,squad,50020,20

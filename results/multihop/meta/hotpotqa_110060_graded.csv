@@ -1,0 +1,14 @@
+type,gold,pred,ok,dataset,seed,doc
+bridge,Sada Thompson, Sada Carolyn Thompson,True,hotpotqa,110060,60
+bridge,paper-based," electronic gaming machines, table games, iGaming and i",False,hotpotqa,110060,60
+bridge,Topeka, Westboro Baptist Church,False,hotpotqa,110060,60
+bridge,Clive Staples Lewis, C. S. Lewis,False,hotpotqa,110060,60
+bridge,Manchester, Franklin Pierce Lamson was adopted by the Virgil Scrib,False,hotpotqa,110060,60
+bridge,"My Boss, My Hero"," My Boss, My Teacher",True,hotpotqa,110060,60
+bridge,"Anne Arundel County, Maryland", Anne Arundel County,True,hotpotqa,110060,60
+comparison,entertainment, Film industry,False,hotpotqa,110060,60
+bridge,Birutė Marija Filomena Galdikas, Birutė Galdikas,True,hotpotqa,110060,60
+bridge,The Bad Hemingway Contest, The International Imitation Hemingway Competition,False,hotpotqa,110060,60
+bridge,English, American,False,hotpotqa,110060,60
+bridge,Idisi, dís,False,hotpotqa,110060,60
+comparison,Polypodium, Polypodium has more species.,True,hotpotqa,110060,60

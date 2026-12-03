@@ -1,0 +1,7 @@
+type,gold,pred,ok,dataset,seed,doc
+2hop,LeMat revolver, LeMat revolver,True,musique,120138,138
+2hop,Benny Beaver, Benny Beaver,True,musique,120138,138
+4hop,1932, Saudi Arabia,False,musique,120138,138
+4hop,Sebastian Cabot, John Cabot,True,musique,120138,138
+4hop,Saxony-Anhalt, Wittenberg (district),False,musique,120138,138
+3hop,1964, 1964,True,musique,120138,138

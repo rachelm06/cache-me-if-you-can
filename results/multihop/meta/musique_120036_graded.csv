@@ -1,0 +1,9 @@
+type,gold,pred,ok,dataset,seed,doc
+2hop,Karen Fairchild, Luke Bryan,False,musique,120036,36
+4hop,Presque Isle County, Franklin County,False,musique,120036,36
+4hop,Presque Isle County, Franklin County,False,musique,120036,36
+2hop,Jackson 5, Luke Bryan,False,musique,120036,36
+3hop,"""Southern Capital""", Nanjing,True,musique,120036,36
+2hop,30 November 1999, Avro International Aerospace was a British aircraft manufacturer formed in ,False,musique,120036,36
+4hop,Richland County, Presque Isle County,False,musique,120036,36
+3hop,Oriole Records., CBS,False,musique,120036,36

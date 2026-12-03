@@ -1,0 +1,7 @@
+type,gold,pred,ok,dataset,seed,doc
+4hop,Mario Andretti, Phoenix,False,musique,120020,20
+2hop,17.037 square miles, 17.037 square miles (44,True,musique,120020,20
+3hop,1964, 1964,True,musique,120020,20
+2hop,2005, Madina Lake,False,musique,120020,20
+2hop,Alfred Gough, Smallville,False,musique,120020,20
+3hop,22, 3,False,musique,120020,20

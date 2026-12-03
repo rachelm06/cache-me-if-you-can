@@ -1,0 +1,10 @@
+type,gold,pred,ok,dataset,seed,doc
+bridge,Dubai, ARY Digital,False,hotpotqa,110054,54
+bridge,North African Arab, Georges-Henri Bousquet translated the work of a,False,hotpotqa,110054,54
+bridge,Captain Marvel, Captain Marvel,True,hotpotqa,110054,54
+bridge,Freeform, The Fosters,False,hotpotqa,110054,54
+bridge,The Tugurt language, Horpa,False,hotpotqa,110054,54
+bridge,Illinois, Illinois,True,hotpotqa,110054,54
+bridge,"""1989"" (2014)"," ""Damn""",False,hotpotqa,110054,54
+bridge,Q, Q (James Bond),True,hotpotqa,110054,54
+comparison,The Last Lions, The Last Lions,True,hotpotqa,110054,54

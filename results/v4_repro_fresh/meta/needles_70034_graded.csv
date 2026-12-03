@@ -1,0 +1,17 @@
+type,gold,pred,ok,dataset,seed,doc
+city,Bergen, Bergen.,True,needles,70034,34
+city,Quito, Quito.,True,needles,70034,34
+code,81124, 81124.,True,needles,70034,34
+code,27256, 27256.,True,needles,70034,34
+code,95796, 95796.,True,needles,70034,34
+color,coral, coral.,True,needles,70034,34
+color,scarlet, scarlet.,True,needles,70034,34
+color,teal, teal.,True,needles,70034,34
+code,03122, 03122.,True,needles,70034,34
+code,34892, 34892.,True,needles,70034,34
+city,Malmo, Malmo.,True,needles,70034,34
+color,amber, amber.,True,needles,70034,34
+code,18567, 18567.,True,needles,70034,34
+city,Oslo, Oslo.,True,needles,70034,34
+city,Quito, Quito.,True,needles,70034,34
+color,lavender, lavender.,True,needles,70034,34

@@ -1,0 +1,10 @@
+type,gold,pred,ok,dataset,seed,doc
+2hop,Lyons' death in 1939, Robert Menzies' death in 1972,False,musique,120103,103
+2hop,began 10 July 1951, The stalemate held.,False,musique,120103,103
+2hop,Claudia Wells, Elisabeth Shue,False,musique,120103,103
+2hop,Keturah, Maurice Arthur Liddell,False,musique,120103,103
+2hop,Jack Michel, Hollywood Property Investments,False,musique,120103,103
+3hop,Medieval Latin, Classical Latin,True,musique,120103,103
+2hop,Exeter College," Exeter College, Oxford",True,musique,120103,103
+4hop,third-largest, San Diego,False,musique,120103,103
+3hop,Medieval Latin, Latin,True,musique,120103,103

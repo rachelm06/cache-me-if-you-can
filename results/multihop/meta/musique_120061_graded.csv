@@ -1,0 +1,9 @@
+type,gold,pred,ok,dataset,seed,doc
+2hop,1216, Henry III was unable to be crowned in London when he first,False,musique,120061,61
+2hop,918, Merewalh was a citizen of the Kingdom of England,False,musique,120061,61
+3hop,the Politburo," ""American aggression in the guise of the UN.""",False,musique,120061,61
+3hop,five, 5 games per year,False,musique,120061,61
+3hop,1630, 1628,False,musique,120061,61
+3hop,Walter Sabo, Cristine Phoebe,False,musique,120061,61
+2hop,Johan Remkes, Johan Remkes,True,musique,120061,61
+3hop,five, Five games per year.,True,musique,120061,61

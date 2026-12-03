@@ -1,0 +1,7 @@
+type,gold,pred,ok,dataset,seed,doc
+2hop,United Kingdom and Prussia," United Kingdom, Prussia, Russia, Austria-Hungary",True,musique,120164,164
+4hop,Green Bay, Brown County,False,musique,120164,164
+3hop,"$72,641"," $72,641",True,musique,120164,164
+3hop,1981, 1981,True,musique,120164,164
+2hop,Nicholas Bacon, Francis Bacon,True,musique,120164,164
+3hop,Dutch East Indies, Indonesia,False,musique,120164,164

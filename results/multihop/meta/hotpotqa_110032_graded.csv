@@ -1,0 +1,13 @@
+type,gold,pred,ok,dataset,seed,doc
+comparison,"director, and producer"," Actor, director",False,hotpotqa,110032,32
+comparison,Live, Band of Skulls,False,hotpotqa,110032,32
+bridge,Revolver, Revolver,True,hotpotqa,110032,32
+bridge,Genderqueer, Genderqueer,True,hotpotqa,110032,32
+bridge,Sarajevo, Sarajevo,True,hotpotqa,110032,32
+bridge,EN World web site, ENnies,False,hotpotqa,110032,32
+bridge,AVN Adult Entertainment Expo, AVN Adult Entertainment Expo,True,hotpotqa,110032,32
+bridge,"England, Scotland, and Ireland", The Socialist Federal Republic of Yugoslavia,False,hotpotqa,110032,32
+bridge,James Tinling, Henry Hathaway,False,hotpotqa,110032,32
+bridge,six, six,True,hotpotqa,110032,32
+bridge,North Greenwich Arena, The O2 Arena,False,hotpotqa,110032,32
+bridge,Rick Ross, Rick Ross,True,hotpotqa,110032,32

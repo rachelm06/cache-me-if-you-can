@@ -1,0 +1,3 @@
+2026-12-02T19:02:00-05:00 config=v4_repro_fresh   gres=gpu:a100:1 prepare=31400082 score=31400083 eval=31400084 report=31400086
+2026-12-02T19:35:07-05:00 config=v4_repro_fresh   gres=gpu:a100:1 prepare=31403501 score=31403502 eval=31403503 report=31403504
+2026-12-02T21:37:17-05:00 config=v4_repro_fresh   gres=gpu:a100:1 prepare=31417170 score=31417177 eval=31417179 report=31417181

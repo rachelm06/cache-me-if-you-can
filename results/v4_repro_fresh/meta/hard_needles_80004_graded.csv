@@ -1,0 +1,17 @@
+type,gold,pred,ok,dataset,seed,doc
+city,Krakow, Krakow.,True,hard_needles,80004,4
+city,Oslo, Oslo.,True,hard_needles,80004,4
+city,Dublin, Dublin.,True,hard_needles,80004,4
+code,81980, 81980.,True,hard_needles,80004,4
+code,86769, 86769.,True,hard_needles,80004,4
+code,55920, 55920.,True,hard_needles,80004,4
+city,Lima, Lima.,True,hard_needles,80004,4
+color,violet, violet.,True,hard_needles,80004,4
+color,scarlet, scarlet.,True,hard_needles,80004,4
+city,Austin, Austin.,True,hard_needles,80004,4
+code,74254, 74254.,True,hard_needles,80004,4
+color,magenta, magenta.,True,hard_needles,80004,4
+color,lavender, lavender.,True,hard_needles,80004,4
+code,37618, 37618.,True,hard_needles,80004,4
+color,cobalt, olive.,False,hard_needles,80004,4
+city,Porto, Porto.,True,hard_needles,80004,4

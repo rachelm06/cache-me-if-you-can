@@ -1,0 +1,17 @@
+type,gold,pred,ok,dataset,seed,doc
+squad,eight, 8 owned-and-operated stations,False,squad,50002,2
+squad,increased, The rate of flow was increased.,True,squad,50002,2
+squad,adjacency matrices, Graphs can be encoded directly via their adjacency matrices.,True,squad,50002,2
+squad,chromoplasts," proplastids can become chloroplasts, amylo",False,squad,50002,2
+squad,decision problems, Function problems can be recast as decision problems.,True,squad,50002,2
+squad,June 1978, June 1978,True,squad,50002,2
+squad,Gymnosperms, Gymnosperms,True,squad,50002,2
+squad,spring of 1349, The pandemic spread through the Low Countries from 135,False,squad,50002,2
+squad,"""business as usual"" (BAU)", Business as usual (BAU) scenario,True,squad,50002,2
+squad,south, south,True,squad,50002,2
+squad,false assurances, indulgences,False,squad,50002,2
+squad,wage or salary, wage or salary,True,squad,50002,2
+squad,Töregene Khatun, Töregene Khatun,True,squad,50002,2
+squad,black-and-yellow, black-and-yellow,True,squad,50002,2
+squad,Lorelei, Lorelei,True,squad,50002,2
+squad,1604, 1604,True,squad,50002,2

@@ -1,0 +1,13 @@
+type,gold,pred,ok,dataset,seed,doc
+bridge,Fairfax County, Fairfax County,True,hotpotqa,110067,67
+bridge,Icahn Enterprises L.P., Icahn Enterprises,True,hotpotqa,110067,67
+bridge,Jacksonville station, The Silver Meteor is a passenger train operated by Amtrak between,False,hotpotqa,110067,67
+bridge,"Cheshire County, New Hampshire", New Hampshire,True,hotpotqa,110067,67
+bridge,13, Edge,False,hotpotqa,110067,67
+bridge,Drudge Report, The Drudge Report,True,hotpotqa,110067,67
+comparison,Mastodon, Mastodon,True,hotpotqa,110067,67
+bridge,"New York, United States"," Great Neck, New York",True,hotpotqa,110067,67
+bridge,"born October 25, 1931", Bob Gurr,False,hotpotqa,110067,67
+bridge,2017–18 Swiss Super League, Swiss Super League,True,hotpotqa,110067,67
+bridge,"3,384,569"," 3,384,569",True,hotpotqa,110067,67
+bridge,2 March 1972, Mauricio Roberto Pochettino,False,hotpotqa,110067,67

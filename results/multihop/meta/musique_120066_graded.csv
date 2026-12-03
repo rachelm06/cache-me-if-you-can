@@ -1,0 +1,6 @@
+type,gold,pred,ok,dataset,seed,doc
+3hop,The Australian Ballet, Tulsa Ballet,True,musique,120066,66
+4hop,1905, 1905,True,musique,120066,66
+3hop,the 2010 election, Republicans regained control of the chamber they had lost in the ,False,musique,120066,66
+3hop,Casa Loma, Katzenstein Castle,False,musique,120066,66
+4hop,May 4, January 4,True,musique,120066,66

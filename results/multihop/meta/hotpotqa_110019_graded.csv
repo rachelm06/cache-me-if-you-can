@@ -1,0 +1,12 @@
+type,gold,pred,ok,dataset,seed,doc
+bridge,Martin Truex Jr., Martin Truex Jr.,True,hotpotqa,110019,19
+bridge,Charles Bronson, Charles Bronson,True,hotpotqa,110019,19
+bridge,Gothic Revival, St Vincents Hall,False,hotpotqa,110019,19
+bridge,Javed Miandad, Wally Hammond,False,hotpotqa,110019,19
+bridge,Bayern Munich, Bayern Munich,True,hotpotqa,110019,19
+comparison,Bactris, Bactris,True,hotpotqa,110019,19
+bridge,"Vernier, Switzerland"," Vernier, Switzerland",True,hotpotqa,110019,19
+bridge,Love Streams, Love Streams,True,hotpotqa,110019,19
+comparison,China, China,True,hotpotqa,110019,19
+bridge,Melissa Rauch, Melissa Rauch,True,hotpotqa,110019,19
+bridge,2016–17 NHL season, 2016–17 Dallas Stars season,True,hotpotqa,110019,19

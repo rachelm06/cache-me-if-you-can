@@ -1,0 +1,9 @@
+type,gold,pred,ok,dataset,seed,doc
+2hop,Coleoptera, Ommatidae is part of the suborder Arch,False,musique,120171,171
+2hop,Emilia Galotti, Emilia Galotti,True,musique,120171,171
+2hop,Emperor Zhaozong of Tang, Emperor Zhaozong of Tang,True,musique,120171,171
+4hop,the Ministry of Education, Ministry of Education,True,musique,120171,171
+2hop,Jennifer Connelly, Stephen Hensley,False,musique,120171,171
+2hop,"75,000 to 100,000"," 75,000 to 100",True,musique,120171,171
+3hop,five, 5 games per year,False,musique,120171,171
+2hop,Thaba Putsoa, Alexander Bay,False,musique,120171,171

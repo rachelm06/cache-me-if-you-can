@@ -1,0 +1,11 @@
+type,gold,pred,ok,dataset,seed,doc
+bridge,Los Angeles, Los Angeles,True,hotpotqa,110013,13
+bridge,John Sullivan, John Sullivan,True,hotpotqa,110013,13
+bridge,Nana Patekar, Anil Chatterjee,False,hotpotqa,110013,13
+bridge,Argand lamp, Argand lamp,True,hotpotqa,110013,13
+bridge,Travelers," The Travelers Companies, Inc.",True,hotpotqa,110013,13
+bridge,Dame Eileen June Atkins, Michelle Terry,False,hotpotqa,110013,13
+comparison,Spain, Spain,True,hotpotqa,110013,13
+bridge,"""Ain't Got Nothin' on Us"""," ""I Can Love You Like That""",False,hotpotqa,110013,13
+bridge,mustard gas, sulfur mustard,True,hotpotqa,110013,13
+comparison,Grizzly Man, Grizzly Man,True,hotpotqa,110013,13

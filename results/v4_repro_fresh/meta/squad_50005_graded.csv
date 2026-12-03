@@ -1,0 +1,17 @@
+type,gold,pred,ok,dataset,seed,doc
+squad,13, up to 13 years old,True,squad,50005,5
+squad,nervous breakdown, Nervous breakdown,True,squad,50005,5
+squad,Jacques Legardeur de Saint-Pierre," Jacques Legardeur de Saint-Pierre, who succeeded Marin",True,squad,50005,5
+squad,Zorro, ABC's western series went up against NBC's variety shows in,False,squad,50005,5
+squad,Olympic, Olympic class,True,squad,50005,5
+squad,between Han and Jurchen, Interethnic marriage between Han and Jurchen became common at,True,squad,50005,5
+squad,Nestorianism and Roman Catholicism, Nestorianism and Roman Catholicism,True,squad,50005,5
+squad,Bishop Lloyd Christ Wicke, Bishop Reuben H. Mueller and Bishop Lloyd Christ Wic,False,squad,50005,5
+squad,arbitrary integers, a + bi,False,squad,50005,5
+squad,$8.7 billion, $8.7 billion,True,squad,50005,5
+squad,gender roles and customs," Gender roles and customs, illness, falling from a horse,",True,squad,50005,5
+squad,Jean Ribault, Jean Ribault mapped the St. Johns River in 1,True,squad,50005,5
+squad,"October 6, 2004"," October 6, 2004",True,squad,50005,5
+squad,14th century," In 1414, the Chinese trader and explorer",False,squad,50005,5
+squad,Japan, Japan,True,squad,50005,5
+squad,Tugh Temur, Tugh Temur,True,squad,50005,5

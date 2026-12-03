@@ -1,0 +1,17 @@
+type,gold,pred,ok,dataset,seed,doc
+squad,body and blood of Christ, Luther insisted on the Real Presence of the body and blood of,True,squad,50028,28
+squad,"June 11, 1962", The decision to use lunar orbit rendezvous enabled the Saturn V,False,squad,50028,28
+squad,May through September, Seasonal rainfall is concentrated in the warmest months from May,False,squad,50028,28
+squad,Warszawa, Warszawa,True,squad,50028,28
+squad,pad 37, pad 37,True,squad,50028,28
+squad,25 nm, 25 nm,True,squad,50028,28
+squad,Religious and spiritual teachers, religious and spiritual teachers,True,squad,50028,28
+squad,1060s, Robert Crispin led the Normans of Edessa against,False,squad,50028,28
+squad,August 2010, 4 August 2010,True,squad,50028,28
+squad,2000, 2000 kilometers,True,squad,50028,28
+squad,City of Edinburgh Council, The Parliament also used buildings rented from the City of Edinburgh Council,True,squad,50028,28
+squad,competing harms defense, Necessity defense,False,squad,50028,28
+squad,1941, Maududi founded the Jamaat-e-Islami party in,False,squad,50028,28
+squad,spring of 1329, 1329,True,squad,50028,28
+squad,incorrectly, Philo incorrectly surmised that parts of the air in,True,squad,50028,28
+squad,plug valve, The valve,True,squad,50028,28

@@ -1,0 +1,48 @@
+=== 2026-12-03T00:00:25-05:00 job=31417162 array=_0 attempt=0 host=node4417 cmd=prepare  -c v4_repro_replay git=d563638
+NVIDIA A100-SXM4-80GB, 595.112.07, 81920 MiB
+Qwen/Qwen2.5-1.5B-Instruct: 28 layers, 12 query heads, 2 KV heads; heads read layer 14; 8 questions per forward pass
+run <repo>/runs/v4_repro_replay: 48 method variants per budget
+Using the latest cached version of the dataset since rajpurkar/squad couldn't be found on the Hugging Face Hub (offline mode is enabled).
+Found the latest cached dataset configuration 'plain_text' at ~/orcd/pool/hf/datasets/rajpurkar___squad/plain_text/0.0.0/7b6d24c440a36b6815f21b70d25016731768db1f (last modified on Wed Dec  2 18:48:31 2026).
+a) cached vs one-pass: top token agrees on 100% of answer positions
+b) full cache reproduces 100% of its own answers (teacher-forced)
+c) every recipe and plan lands on the budget
+d) 16-bit: masked 0.7666 vs removed 0.7535
+d) 8-bit: masked 0.7923 vs removed 0.7957
+d) 2-bit: masked 2.0175 vs removed 2.0520
+e) bf16 (as evaluated), batched vs one at a time: 0 of 42 exact flags differ; largest relative NLL gap full cache 0.0280, int2 top 10% 0.0430, masked plan 0.1083 (numerics; logged only)
+e) fp32, batched vs one at a time: 0 exact flags differ; largest relative NLL gap full cache 1.94e-06, int2 top 10% 1.41e-05, masked plan 9.10e-06
+f) global top-k, 16-bit: 0.7687 (memory 0.1000) vs per-head 0.7535 (memory 0.1000)
+f) global top-k, 4-bit: 0.9713 (memory 0.1000) vs per-head 0.9525 (memory 0.1000)
+full model, graded leniently, on these documents: 0.88 correct
+   OK  gold: '2015'                     full model: ' 2015'
+   OK  gold: 'Ithaca'                   full model: ' Ithaca'
+   OK  gold: 'Data differencing'        full model: ' Data differencing'
+   OK  gold: 'Nimitz'                   full model: ' Nimitz'
+   OK  gold: 'Savoy'                    full model: ' Savoy'
+   OK  gold: 'campus community center'  full model: ' campus community center'
+CHECKS PASSED
+RDKV normalized quantization error (K, V) at 0/2/4/8/16 bits: [[1.0, 0.0976, 0.0038, 0.0, 0.0], [1.0, 0.1973, 0.0077, 0.0, 0.0]]
+DuoAttention: skipped: no published retrieval-head pattern for this model
+Fast KVzip: not checked (OfflineModeIsEnabled)
+KVzap: not checked (OfflineModeIsEnabled)
+squad document seed 50000: 4243 tokens, 12 questions
+Using the latest cached version of the dataset since rajpurkar/squad couldn't be found on the Hugging Face Hub (offline mode is enabled).
+Found the latest cached dataset configuration 'plain_text' at ~/orcd/pool/hf/datasets/rajpurkar___squad/plain_text/0.0.0/7b6d24c440a36b6815f21b70d25016731768db1f (last modified on Wed Dec  2 18:48:31 2026).
+largest |memory - budget| by allocation/precision (excluding saturated cases): fixed split/int2 0.0000, fixed split/int4 0.0000, global/fp16 0.0000, global/int2 0.0000, global/int4 0.0000, head split/int2 0.0000, head split/int4 0.0000, head-chosen/mixed 0.0429, head-chosen equal layers/mixed 0.0683, pyramid/int2 0.0000, pyramid/int4 0.0000, rd/mixed 0.0004, uniform/fp16 0.0002, uniform/int2 0.0000, uniform/int4 0.0001
+WARNING, these leave more than 0.5 points of memory unused (handicapped, not favored):
+  learned/head-chosen equal layers/mixed at 0.15: memory 0.1399, kept 0.492
+  learned/head-chosen equal layers/mixed at 0.1875: memory 0.1687, kept 0.581
+  learned/head-chosen equal layers/mixed at 0.25: memory 0.2097, kept 0.681
+  learned/head-chosen/mixed at 0.3125: memory 0.2696, kept 0.787
+  learned/head-chosen equal layers/mixed at 0.3125: memory 0.2442, kept 0.758
+memory check passed: 48 methods x 10 budgets
+noise floor on this document: rerun at batch 8 agrees on 100.00% of exact flags, batch 16 vs 8 on 99.48%
+per method and budget on this document (12 questions): 0.09s
+slowest methods: rdkv/rd/mixed 0.19s, kvzip/rd/mixed 0.17s, learned/head-chosen equal layers/mixed 0.14s, learned/head-chosen/mixed 0.13s
+  tier 1, squad: 40 documents (40 candidates to score) -> ~0.4 GPU-h
+  tier 1, needles: 40 documents (40 candidates to score) -> ~0.4 GPU-h
+  tier 1, hard_needles: 40 documents (40 candidates to score) -> ~0.4 GPU-h
+  total ~1.1 GPU-h (scaled by question count it may differ; split across array tasks)
+prepare done: <repo>/runs/v4_repro_replay/logs/prepare_report.json
+=== 2026-12-03T00:02:45-05:00 prepare exited with 0

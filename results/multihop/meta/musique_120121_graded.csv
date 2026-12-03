@@ -1,0 +1,8 @@
+type,gold,pred,ok,dataset,seed,doc
+2hop,2 million," Roughly 60,000 European settlers",False,musique,120121,121
+2hop,800, Thousands,False,musique,120121,121
+2hop,MGM Records, Mercury,False,musique,120121,121
+2hop,Blair High School, Blair International Baccalaureate School in Pasadena,False,musique,120121,121
+4hop,third-largest, San Diego,False,musique,120121,121
+2hop,54.7%," 54.7% fall in the Great Depression,",True,musique,120121,121
+4hop,1839," Springfield, Illinois",False,musique,120121,121

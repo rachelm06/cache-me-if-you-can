@@ -1,0 +1,17 @@
+type,gold,pred,ok,dataset,seed,doc
+squad,"Omnicare, Kindred Healthcare and PharMerica"," Omnicare, Kindred Healthcare, PharMerica",True,squad,50008,8
+squad,about 300, 300 km,True,squad,50008,8
+squad,solve any problem in C, solve any problem in C,True,squad,50008,8
+squad,reckless, reckless,True,squad,50008,8
+squad,Michael Jayston, Michael Jayston,True,squad,50008,8
+squad,"""Hymn for the Weekend"""," ""Hymn for the Weekend""",True,squad,50008,8
+squad,a product of primes, a product of primes,True,squad,50008,8
+squad,1974, ABC has generally aired Dick Clark's New Year's Rockin,False,squad,50008,8
+squad,prosperity, Shipbuilding and heavy engineering were central to the city's prosperity,True,squad,50008,8
+squad,(/ˈfrɛznoʊ/ FREZ-noh), FREZ-noh,True,squad,50008,8
+squad,Kenya, Kenya,True,squad,50008,8
+squad,1969, ARPANET and SITA HLN became operational in ,False,squad,50008,8
+squad,Malik Jackson, Malik Jackson,True,squad,50008,8
+squad,secondary school teachers, Secondary school teachers,True,squad,50008,8
+squad,1679, 1679,True,squad,50008,8
+squad,suspect's talking to criminal investigators, Talking to investigators can serve no useful purpose.,False,squad,50008,8

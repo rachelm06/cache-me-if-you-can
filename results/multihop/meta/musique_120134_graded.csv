@@ -1,0 +1,8 @@
+type,gold,pred,ok,dataset,seed,doc
+3hop,13 December 1642, Europeans came to the Delaware Valley in the early 17,False,musique,120134,134
+2hop,National War College, Harvard Law School,False,musique,120134,134
+2hop,Meg Ryan, Dennis Quaid,False,musique,120134,134
+2hop,Association for Computing Machinery, Communications of the ACM is the monthly journal of the Association for,True,musique,120134,134
+4hop,Soviet, The Warsaw Pact,False,musique,120134,134
+3hop,Yuan Shikai, Yuan Shikai,True,musique,120134,134
+3hop,Han nationality, Han nationality (98. 56 percent),True,musique,120134,134

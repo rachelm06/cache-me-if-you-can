@@ -1,0 +1,10 @@
+type,gold,pred,ok,dataset,seed,doc
+2hop,City University of New York, Pearson Education's Family Education Network,False,musique,120050,50
+2hop,"""Donda West Law""", Donda West Law,True,musique,120050,50
+2hop,Scottish Parliament Building, Scottish Parliament,True,musique,120050,50
+2hop,Mr. Lawrence, Patrick Star,False,musique,120050,50
+2hop,Eton College," Eton College and King's College, Cambridge",True,musique,120050,50
+3hop,two, Nanjing,False,musique,120050,50
+2hop,450, 450 books,True,musique,120050,50
+3hop,Rialto Bridge, Rialto Bridge,True,musique,120050,50
+2hop,City University of New York, Brooklyn College,False,musique,120050,50

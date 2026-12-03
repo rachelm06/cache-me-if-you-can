@@ -1,0 +1,13 @@
+type,gold,pred,ok,dataset,seed,doc
+comparison,dog, Both are dog breeds.,True,hotpotqa,110065,65
+comparison,"Maxim ""Max"" Bemis", Max Bemis,True,hotpotqa,110065,65
+bridge,hardcore, Breakcore,False,hotpotqa,110065,65
+bridge,"Salford, Lancashire"," Salford, Lancashire, England",True,hotpotqa,110065,65
+bridge,William Corcoran Eustis," Maxim ""Max"" Bemis",False,hotpotqa,110065,65
+bridge,Skip Tyler, The character played by the actor who made his film debut in,False,hotpotqa,110065,65
+bridge,Belarus, Belarus,True,hotpotqa,110065,65
+bridge,Oakland, Digital Underground,False,hotpotqa,110065,65
+bridge,John Francis Kelly, John F. Kelly,True,hotpotqa,110065,65
+bridge,James Franco, James Franco,True,hotpotqa,110065,65
+bridge,7.63×25mm Mauser, 7.63×25mm Mauser,True,hotpotqa,110065,65
+bridge,281, 281,True,hotpotqa,110065,65

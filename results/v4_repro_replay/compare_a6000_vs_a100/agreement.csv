@@ -1,0 +1,289 @@
+dataset,scorer,alloc,recipe,budget,agreement,questions,ref,new
+hard_needles,expected_attention,global,fp16,0.05,1.0,15,0.06666666666666667,0.06666666666666667
+hard_needles,expected_attention,global,fp16,0.1,1.0,15,0.06666666666666667,0.06666666666666667
+hard_needles,expected_attention,global,int2,0.05,1.0,15,0.13333333333333333,0.13333333333333333
+hard_needles,expected_attention,global,int2,0.1,0.8666666666666667,15,0.4,0.5333333333333333
+hard_needles,expected_attention,global,int4,0.05,1.0,15,0.06666666666666667,0.06666666666666667
+hard_needles,expected_attention,global,int4,0.1,1.0,15,0.4,0.4
+hard_needles,expected_attention,uniform,fp16,0.05,1.0,15,0.0,0.0
+hard_needles,expected_attention,uniform,fp16,0.1,1.0,15,0.06666666666666667,0.06666666666666667
+hard_needles,expected_attention,uniform,int2,0.05,0.9333333333333333,15,0.2,0.26666666666666666
+hard_needles,expected_attention,uniform,int2,0.1,1.0,15,0.3333333333333333,0.3333333333333333
+hard_needles,expected_attention,uniform,int4,0.05,1.0,15,0.06666666666666667,0.06666666666666667
+hard_needles,expected_attention,uniform,int4,0.1,1.0,15,0.5333333333333333,0.5333333333333333
+hard_needles,kvzip,global,fp16,0.05,1.0,15,0.0,0.0
+hard_needles,kvzip,global,fp16,0.1,1.0,15,0.13333333333333333,0.13333333333333333
+hard_needles,kvzip,global,int2,0.05,1.0,15,0.4,0.4
+hard_needles,kvzip,global,int2,0.1,1.0,15,0.4666666666666667,0.4666666666666667
+hard_needles,kvzip,global,int4,0.05,1.0,15,0.4666666666666667,0.4666666666666667
+hard_needles,kvzip,global,int4,0.1,1.0,15,0.6666666666666666,0.6666666666666666
+hard_needles,kvzip,rd,mixed,0.05,1.0,15,0.2,0.2
+hard_needles,kvzip,rd,mixed,0.1,1.0,15,0.6,0.6
+hard_needles,kvzip,uniform,fp16,0.05,1.0,15,0.06666666666666667,0.06666666666666667
+hard_needles,kvzip,uniform,fp16,0.1,1.0,15,0.0,0.0
+hard_needles,kvzip,uniform,int2,0.05,0.8666666666666667,15,0.13333333333333333,0.26666666666666666
+hard_needles,kvzip,uniform,int2,0.1,1.0,15,0.5333333333333333,0.5333333333333333
+hard_needles,kvzip,uniform,int4,0.05,1.0,15,0.13333333333333333,0.13333333333333333
+hard_needles,kvzip,uniform,int4,0.1,1.0,15,0.4666666666666667,0.4666666666666667
+hard_needles,learned,fixed split,int2,0.05,1.0,15,0.4666666666666667,0.4666666666666667
+hard_needles,learned,fixed split,int2,0.1,0.9333333333333333,15,0.5333333333333333,0.4666666666666667
+hard_needles,learned,fixed split,int4,0.05,1.0,15,0.6666666666666666,0.6666666666666666
+hard_needles,learned,fixed split,int4,0.1,0.9333333333333333,15,0.9333333333333333,1.0
+hard_needles,learned,head split,int2,0.05,1.0,15,0.4666666666666667,0.4666666666666667
+hard_needles,learned,head split,int2,0.1,1.0,15,0.5333333333333333,0.5333333333333333
+hard_needles,learned,head split,int4,0.05,0.9333333333333333,15,0.6,0.5333333333333333
+hard_needles,learned,head split,int4,0.1,1.0,15,1.0,1.0
+hard_needles,learned,head-chosen,mixed,0.05,1.0,15,0.6666666666666666,0.6666666666666666
+hard_needles,learned,head-chosen,mixed,0.1,1.0,15,1.0,1.0
+hard_needles,learned,head-chosen equal layers,mixed,0.05,1.0,15,0.26666666666666666,0.26666666666666666
+hard_needles,learned,head-chosen equal layers,mixed,0.1,1.0,15,0.7333333333333333,0.7333333333333333
+hard_needles,learned,pyramid,int2,0.05,1.0,15,0.3333333333333333,0.3333333333333333
+hard_needles,learned,pyramid,int2,0.1,0.9333333333333333,15,0.4666666666666667,0.4
+hard_needles,learned,pyramid,int4,0.05,1.0,15,0.13333333333333333,0.13333333333333333
+hard_needles,learned,pyramid,int4,0.1,1.0,15,0.6,0.6
+hard_needles,learned,uniform,fp16,0.05,1.0,15,0.06666666666666667,0.06666666666666667
+hard_needles,learned,uniform,fp16,0.1,0.9333333333333333,15,0.06666666666666667,0.13333333333333333
+hard_needles,learned,uniform,int2,0.05,1.0,15,0.26666666666666666,0.26666666666666666
+hard_needles,learned,uniform,int2,0.1,0.9333333333333333,15,0.6,0.5333333333333333
+hard_needles,learned,uniform,int4,0.05,1.0,15,0.26666666666666666,0.26666666666666666
+hard_needles,learned,uniform,int4,0.1,0.9333333333333333,15,0.8,0.8666666666666667
+hard_needles,oracle,uniform,fp16,0.05,1.0,15,0.4666666666666667,0.4666666666666667
+hard_needles,oracle,uniform,fp16,0.1,1.0,15,0.8666666666666667,0.8666666666666667
+hard_needles,oracle,uniform,int2,0.05,1.0,15,0.4,0.4
+hard_needles,oracle,uniform,int2,0.1,1.0,15,0.4,0.4
+hard_needles,oracle,uniform,int4,0.05,1.0,15,0.8666666666666667,0.8666666666666667
+hard_needles,oracle,uniform,int4,0.1,1.0,15,1.0,1.0
+hard_needles,random,uniform,fp16,0.05,1.0,15,0.06666666666666667,0.06666666666666667
+hard_needles,random,uniform,fp16,0.1,1.0,15,0.0,0.0
+hard_needles,random,uniform,int2,0.05,0.9333333333333333,15,0.0,0.06666666666666667
+hard_needles,random,uniform,int2,0.1,0.8,15,0.3333333333333333,0.13333333333333333
+hard_needles,random,uniform,int4,0.05,0.8666666666666667,15,0.06666666666666667,0.06666666666666667
+hard_needles,random,uniform,int4,0.1,0.8666666666666667,15,0.0,0.13333333333333333
+hard_needles,rdkv,rd,mixed,0.05,1.0,15,0.06666666666666667,0.06666666666666667
+hard_needles,rdkv,rd,mixed,0.1,1.0,15,0.06666666666666667,0.06666666666666667
+hard_needles,recent,uniform,fp16,0.05,1.0,15,0.06666666666666667,0.06666666666666667
+hard_needles,recent,uniform,fp16,0.1,1.0,15,0.13333333333333333,0.13333333333333333
+hard_needles,recent,uniform,int2,0.05,1.0,15,0.13333333333333333,0.13333333333333333
+hard_needles,recent,uniform,int2,0.1,1.0,15,0.3333333333333333,0.3333333333333333
+hard_needles,recent,uniform,int4,0.05,1.0,15,0.13333333333333333,0.13333333333333333
+hard_needles,recent,uniform,int4,0.1,1.0,15,0.26666666666666666,0.26666666666666666
+hard_needles,snapkv,pyramid,int2,0.05,1.0,15,0.0,0.0
+hard_needles,snapkv,pyramid,int2,0.1,1.0,15,0.0,0.0
+hard_needles,snapkv,pyramid,int4,0.05,1.0,15,0.0,0.0
+hard_needles,snapkv,pyramid,int4,0.1,1.0,15,0.06666666666666667,0.06666666666666667
+hard_needles,snapkv,uniform,fp16,0.05,1.0,15,0.0,0.0
+hard_needles,snapkv,uniform,fp16,0.1,1.0,15,0.0,0.0
+hard_needles,snapkv,uniform,int2,0.05,1.0,15,0.06666666666666667,0.06666666666666667
+hard_needles,snapkv,uniform,int2,0.1,1.0,15,0.06666666666666667,0.06666666666666667
+hard_needles,snapkv,uniform,int4,0.05,1.0,15,0.0,0.0
+hard_needles,snapkv,uniform,int4,0.1,1.0,15,0.06666666666666667,0.06666666666666667
+hard_needles,snapkv_full,global,fp16,0.05,1.0,15,0.0,0.0
+hard_needles,snapkv_full,global,fp16,0.1,1.0,15,0.06666666666666667,0.06666666666666667
+hard_needles,snapkv_full,global,int2,0.05,1.0,15,0.06666666666666667,0.06666666666666667
+hard_needles,snapkv_full,global,int2,0.1,0.9333333333333333,15,0.3333333333333333,0.26666666666666666
+hard_needles,snapkv_full,global,int4,0.05,1.0,15,0.06666666666666667,0.06666666666666667
+hard_needles,snapkv_full,global,int4,0.1,0.9333333333333333,15,0.13333333333333333,0.2
+hard_needles,snapkv_full,uniform,fp16,0.05,1.0,15,0.0,0.0
+hard_needles,snapkv_full,uniform,fp16,0.1,1.0,15,0.0,0.0
+hard_needles,snapkv_full,uniform,int2,0.05,1.0,15,0.13333333333333333,0.13333333333333333
+hard_needles,snapkv_full,uniform,int2,0.1,1.0,15,0.3333333333333333,0.3333333333333333
+hard_needles,snapkv_full,uniform,int4,0.05,1.0,15,0.06666666666666667,0.06666666666666667
+hard_needles,snapkv_full,uniform,int4,0.1,1.0,15,0.3333333333333333,0.3333333333333333
+hard_needles,surprisal,uniform,fp16,0.05,1.0,15,0.06666666666666667,0.06666666666666667
+hard_needles,surprisal,uniform,fp16,0.1,1.0,15,0.06666666666666667,0.06666666666666667
+hard_needles,surprisal,uniform,int2,0.05,1.0,15,0.2,0.2
+hard_needles,surprisal,uniform,int2,0.1,1.0,15,0.26666666666666666,0.26666666666666666
+hard_needles,surprisal,uniform,int4,0.05,1.0,15,0.06666666666666667,0.06666666666666667
+hard_needles,surprisal,uniform,int4,0.1,1.0,15,0.2,0.2
+needles,expected_attention,global,fp16,0.05,1.0,16,0.0,0.0
+needles,expected_attention,global,fp16,0.1,1.0,16,0.0625,0.0625
+needles,expected_attention,global,int2,0.05,1.0,16,0.25,0.25
+needles,expected_attention,global,int2,0.1,1.0,16,0.4375,0.4375
+needles,expected_attention,global,int4,0.05,1.0,16,0.125,0.125
+needles,expected_attention,global,int4,0.1,1.0,16,0.5,0.5
+needles,expected_attention,uniform,fp16,0.05,1.0,16,0.0625,0.0625
+needles,expected_attention,uniform,fp16,0.1,0.9375,16,0.0625,0.125
+needles,expected_attention,uniform,int2,0.05,1.0,16,0.3125,0.3125
+needles,expected_attention,uniform,int2,0.1,1.0,16,0.4375,0.4375
+needles,expected_attention,uniform,int4,0.05,1.0,16,0.3125,0.3125
+needles,expected_attention,uniform,int4,0.1,1.0,16,0.5,0.5
+needles,kvzip,global,fp16,0.05,1.0,16,0.0,0.0
+needles,kvzip,global,fp16,0.1,1.0,16,0.3125,0.3125
+needles,kvzip,global,int2,0.05,1.0,16,0.6875,0.6875
+needles,kvzip,global,int2,0.1,1.0,16,0.8125,0.8125
+needles,kvzip,global,int4,0.05,0.9375,16,0.5625,0.625
+needles,kvzip,global,int4,0.1,1.0,16,0.875,0.875
+needles,kvzip,rd,mixed,0.05,1.0,16,0.1875,0.1875
+needles,kvzip,rd,mixed,0.1,1.0,16,0.625,0.625
+needles,kvzip,uniform,fp16,0.05,1.0,16,0.0,0.0
+needles,kvzip,uniform,fp16,0.1,1.0,16,0.125,0.125
+needles,kvzip,uniform,int2,0.05,1.0,16,0.125,0.125
+needles,kvzip,uniform,int2,0.1,1.0,16,0.3125,0.3125
+needles,kvzip,uniform,int4,0.05,1.0,16,0.25,0.25
+needles,kvzip,uniform,int4,0.1,1.0,16,0.4375,0.4375
+needles,learned,fixed split,int2,0.05,1.0,16,0.6875,0.6875
+needles,learned,fixed split,int2,0.1,1.0,16,0.75,0.75
+needles,learned,fixed split,int4,0.05,1.0,16,0.6875,0.6875
+needles,learned,fixed split,int4,0.1,1.0,16,0.9375,0.9375
+needles,learned,head split,int2,0.05,1.0,16,0.6875,0.6875
+needles,learned,head split,int2,0.1,1.0,16,0.8125,0.8125
+needles,learned,head split,int4,0.05,1.0,16,0.75,0.75
+needles,learned,head split,int4,0.1,1.0,16,0.9375,0.9375
+needles,learned,head-chosen,mixed,0.05,1.0,16,0.875,0.875
+needles,learned,head-chosen,mixed,0.1,1.0,16,1.0,1.0
+needles,learned,head-chosen equal layers,mixed,0.05,1.0,16,0.5,0.5
+needles,learned,head-chosen equal layers,mixed,0.1,1.0,16,0.875,0.875
+needles,learned,pyramid,int2,0.05,1.0,16,0.25,0.25
+needles,learned,pyramid,int2,0.1,1.0,16,0.5,0.5
+needles,learned,pyramid,int4,0.05,1.0,16,0.25,0.25
+needles,learned,pyramid,int4,0.1,1.0,16,0.5,0.5
+needles,learned,uniform,fp16,0.05,1.0,16,0.0,0.0
+needles,learned,uniform,fp16,0.1,0.9375,16,0.25,0.3125
+needles,learned,uniform,int2,0.05,1.0,16,0.4375,0.4375
+needles,learned,uniform,int2,0.1,0.9375,16,0.625,0.6875
+needles,learned,uniform,int4,0.05,1.0,16,0.375,0.375
+needles,learned,uniform,int4,0.1,1.0,16,0.625,0.625
+needles,oracle,uniform,fp16,0.05,1.0,16,0.6875,0.6875
+needles,oracle,uniform,fp16,0.1,1.0,16,0.875,0.875
+needles,oracle,uniform,int2,0.05,1.0,16,0.5625,0.5625
+needles,oracle,uniform,int2,0.1,0.9375,16,0.625,0.5625
+needles,oracle,uniform,int4,0.05,1.0,16,0.8125,0.8125
+needles,oracle,uniform,int4,0.1,1.0,16,0.9375,0.9375
+needles,random,uniform,fp16,0.05,1.0,16,0.0,0.0
+needles,random,uniform,fp16,0.1,0.9375,16,0.0625,0.0
+needles,random,uniform,int2,0.05,0.625,16,0.1875,0.1875
+needles,random,uniform,int2,0.1,0.6875,16,0.3125,0.5
+needles,random,uniform,int4,0.05,0.875,16,0.125,0.0
+needles,random,uniform,int4,0.1,0.8125,16,0.3125,0.375
+needles,rdkv,rd,mixed,0.05,1.0,16,0.125,0.125
+needles,rdkv,rd,mixed,0.1,1.0,16,0.4375,0.4375
+needles,recent,uniform,fp16,0.05,1.0,16,0.0,0.0
+needles,recent,uniform,fp16,0.1,1.0,16,0.0,0.0
+needles,recent,uniform,int2,0.05,1.0,16,0.1875,0.1875
+needles,recent,uniform,int2,0.1,0.875,16,0.625,0.625
+needles,recent,uniform,int4,0.05,1.0,16,0.125,0.125
+needles,recent,uniform,int4,0.1,1.0,16,0.5625,0.5625
+needles,snapkv,pyramid,int2,0.05,1.0,16,0.125,0.125
+needles,snapkv,pyramid,int2,0.1,1.0,16,0.25,0.25
+needles,snapkv,pyramid,int4,0.05,1.0,16,0.0625,0.0625
+needles,snapkv,pyramid,int4,0.1,1.0,16,0.1875,0.1875
+needles,snapkv,uniform,fp16,0.05,1.0,16,0.0,0.0
+needles,snapkv,uniform,fp16,0.1,1.0,16,0.0625,0.0625
+needles,snapkv,uniform,int2,0.05,1.0,16,0.1875,0.1875
+needles,snapkv,uniform,int2,0.1,1.0,16,0.5,0.5
+needles,snapkv,uniform,int4,0.05,1.0,16,0.125,0.125
+needles,snapkv,uniform,int4,0.1,1.0,16,0.3125,0.3125
+needles,snapkv_full,global,fp16,0.05,1.0,16,0.0,0.0
+needles,snapkv_full,global,fp16,0.1,1.0,16,0.0,0.0
+needles,snapkv_full,global,int2,0.05,1.0,16,0.125,0.125
+needles,snapkv_full,global,int2,0.1,1.0,16,0.1875,0.1875
+needles,snapkv_full,global,int4,0.05,1.0,16,0.0625,0.0625
+needles,snapkv_full,global,int4,0.1,1.0,16,0.25,0.25
+needles,snapkv_full,uniform,fp16,0.05,1.0,16,0.0,0.0
+needles,snapkv_full,uniform,fp16,0.1,1.0,16,0.0625,0.0625
+needles,snapkv_full,uniform,int2,0.05,1.0,16,0.25,0.25
+needles,snapkv_full,uniform,int2,0.1,1.0,16,0.375,0.375
+needles,snapkv_full,uniform,int4,0.05,1.0,16,0.1875,0.1875
+needles,snapkv_full,uniform,int4,0.1,1.0,16,0.3125,0.3125
+needles,surprisal,uniform,fp16,0.05,1.0,16,0.0,0.0
+needles,surprisal,uniform,fp16,0.1,1.0,16,0.0625,0.0625
+needles,surprisal,uniform,int2,0.05,1.0,16,0.125,0.125
+needles,surprisal,uniform,int2,0.1,1.0,16,0.4375,0.4375
+needles,surprisal,uniform,int4,0.05,1.0,16,0.125,0.125
+needles,surprisal,uniform,int4,0.1,1.0,16,0.1875,0.1875
+squad,expected_attention,global,fp16,0.05,1.0,12,0.0,0.0
+squad,expected_attention,global,fp16,0.1,1.0,12,0.0,0.0
+squad,expected_attention,global,int2,0.05,1.0,12,0.08333333333333333,0.08333333333333333
+squad,expected_attention,global,int2,0.1,1.0,12,0.25,0.25
+squad,expected_attention,global,int4,0.05,1.0,12,0.0,0.0
+squad,expected_attention,global,int4,0.1,1.0,12,0.08333333333333333,0.08333333333333333
+squad,expected_attention,uniform,fp16,0.05,1.0,12,0.0,0.0
+squad,expected_attention,uniform,fp16,0.1,1.0,12,0.0,0.0
+squad,expected_attention,uniform,int2,0.05,1.0,12,0.0,0.0
+squad,expected_attention,uniform,int2,0.1,1.0,12,0.16666666666666666,0.16666666666666666
+squad,expected_attention,uniform,int4,0.05,1.0,12,0.0,0.0
+squad,expected_attention,uniform,int4,0.1,1.0,12,0.08333333333333333,0.08333333333333333
+squad,kvzip,global,fp16,0.05,1.0,12,0.0,0.0
+squad,kvzip,global,fp16,0.1,1.0,12,0.0,0.0
+squad,kvzip,global,int2,0.05,1.0,12,0.4166666666666667,0.4166666666666667
+squad,kvzip,global,int2,0.1,1.0,12,0.5,0.5
+squad,kvzip,global,int4,0.05,1.0,12,0.3333333333333333,0.3333333333333333
+squad,kvzip,global,int4,0.1,1.0,12,0.6666666666666666,0.6666666666666666
+squad,kvzip,rd,mixed,0.05,1.0,12,0.08333333333333333,0.08333333333333333
+squad,kvzip,rd,mixed,0.1,1.0,12,0.25,0.25
+squad,kvzip,uniform,fp16,0.05,1.0,12,0.0,0.0
+squad,kvzip,uniform,fp16,0.1,1.0,12,0.08333333333333333,0.08333333333333333
+squad,kvzip,uniform,int2,0.05,0.9166666666666666,12,0.16666666666666666,0.25
+squad,kvzip,uniform,int2,0.1,1.0,12,0.16666666666666666,0.16666666666666666
+squad,kvzip,uniform,int4,0.05,1.0,12,0.16666666666666666,0.16666666666666666
+squad,kvzip,uniform,int4,0.1,1.0,12,0.25,0.25
+squad,learned,fixed split,int2,0.05,1.0,12,0.3333333333333333,0.3333333333333333
+squad,learned,fixed split,int2,0.1,1.0,12,0.5,0.5
+squad,learned,fixed split,int4,0.05,1.0,12,0.25,0.25
+squad,learned,fixed split,int4,0.1,1.0,12,0.4166666666666667,0.4166666666666667
+squad,learned,head split,int2,0.05,1.0,12,0.3333333333333333,0.3333333333333333
+squad,learned,head split,int2,0.1,1.0,12,0.5833333333333334,0.5833333333333334
+squad,learned,head split,int4,0.05,1.0,12,0.25,0.25
+squad,learned,head split,int4,0.1,0.9166666666666666,12,0.4166666666666667,0.3333333333333333
+squad,learned,head-chosen,mixed,0.05,0.9166666666666666,12,0.25,0.3333333333333333
+squad,learned,head-chosen,mixed,0.1,1.0,12,0.75,0.75
+squad,learned,head-chosen equal layers,mixed,0.05,1.0,12,0.08333333333333333,0.08333333333333333
+squad,learned,head-chosen equal layers,mixed,0.1,1.0,12,0.3333333333333333,0.3333333333333333
+squad,learned,pyramid,int2,0.05,1.0,12,0.0,0.0
+squad,learned,pyramid,int2,0.1,1.0,12,0.16666666666666666,0.16666666666666666
+squad,learned,pyramid,int4,0.05,1.0,12,0.0,0.0
+squad,learned,pyramid,int4,0.1,1.0,12,0.16666666666666666,0.16666666666666666
+squad,learned,uniform,fp16,0.05,1.0,12,0.0,0.0
+squad,learned,uniform,fp16,0.1,1.0,12,0.0,0.0
+squad,learned,uniform,int2,0.05,1.0,12,0.08333333333333333,0.08333333333333333
+squad,learned,uniform,int2,0.1,1.0,12,0.25,0.25
+squad,learned,uniform,int4,0.05,1.0,12,0.08333333333333333,0.08333333333333333
+squad,learned,uniform,int4,0.1,1.0,12,0.16666666666666666,0.16666666666666666
+squad,oracle,uniform,fp16,0.05,1.0,12,0.3333333333333333,0.3333333333333333
+squad,oracle,uniform,fp16,0.1,1.0,12,0.75,0.75
+squad,oracle,uniform,int2,0.05,0.9166666666666666,12,0.5833333333333334,0.6666666666666666
+squad,oracle,uniform,int2,0.1,1.0,12,0.5,0.5
+squad,oracle,uniform,int4,0.05,1.0,12,0.5833333333333334,0.5833333333333334
+squad,oracle,uniform,int4,0.1,0.9166666666666666,12,0.75,0.8333333333333334
+squad,random,uniform,fp16,0.05,1.0,12,0.0,0.0
+squad,random,uniform,fp16,0.1,1.0,12,0.0,0.0
+squad,random,uniform,int2,0.05,0.9166666666666666,12,0.08333333333333333,0.0
+squad,random,uniform,int2,0.1,0.8333333333333334,12,0.3333333333333333,0.16666666666666666
+squad,random,uniform,int4,0.05,1.0,12,0.0,0.0
+squad,random,uniform,int4,0.1,0.8333333333333334,12,0.16666666666666666,0.16666666666666666
+squad,rdkv,rd,mixed,0.05,1.0,12,0.08333333333333333,0.08333333333333333
+squad,rdkv,rd,mixed,0.1,1.0,12,0.16666666666666666,0.16666666666666666
+squad,recent,uniform,fp16,0.05,1.0,12,0.08333333333333333,0.08333333333333333
+squad,recent,uniform,fp16,0.1,1.0,12,0.08333333333333333,0.08333333333333333
+squad,recent,uniform,int2,0.05,1.0,12,0.16666666666666666,0.16666666666666666
+squad,recent,uniform,int2,0.1,1.0,12,0.3333333333333333,0.3333333333333333
+squad,recent,uniform,int4,0.05,1.0,12,0.08333333333333333,0.08333333333333333
+squad,recent,uniform,int4,0.1,1.0,12,0.25,0.25
+squad,snapkv,pyramid,int2,0.05,1.0,12,0.08333333333333333,0.08333333333333333
+squad,snapkv,pyramid,int2,0.1,1.0,12,0.08333333333333333,0.08333333333333333
+squad,snapkv,pyramid,int4,0.05,1.0,12,0.0,0.0
+squad,snapkv,pyramid,int4,0.1,1.0,12,0.08333333333333333,0.08333333333333333
+squad,snapkv,uniform,fp16,0.05,1.0,12,0.0,0.0
+squad,snapkv,uniform,fp16,0.1,1.0,12,0.0,0.0
+squad,snapkv,uniform,int2,0.05,1.0,12,0.08333333333333333,0.08333333333333333
+squad,snapkv,uniform,int2,0.1,1.0,12,0.08333333333333333,0.08333333333333333
+squad,snapkv,uniform,int4,0.05,1.0,12,0.08333333333333333,0.08333333333333333
+squad,snapkv,uniform,int4,0.1,1.0,12,0.08333333333333333,0.08333333333333333
+squad,snapkv_full,global,fp16,0.05,1.0,12,0.0,0.0
+squad,snapkv_full,global,fp16,0.1,1.0,12,0.0,0.0
+squad,snapkv_full,global,int2,0.05,1.0,12,0.08333333333333333,0.08333333333333333
+squad,snapkv_full,global,int2,0.1,1.0,12,0.0,0.0
+squad,snapkv_full,global,int4,0.05,1.0,12,0.0,0.0
+squad,snapkv_full,global,int4,0.1,1.0,12,0.0,0.0
+squad,snapkv_full,uniform,fp16,0.05,1.0,12,0.0,0.0
+squad,snapkv_full,uniform,fp16,0.1,1.0,12,0.0,0.0
+squad,snapkv_full,uniform,int2,0.05,1.0,12,0.16666666666666666,0.16666666666666666
+squad,snapkv_full,uniform,int2,0.1,1.0,12,0.16666666666666666,0.16666666666666666
+squad,snapkv_full,uniform,int4,0.05,1.0,12,0.0,0.0
+squad,snapkv_full,uniform,int4,0.1,1.0,12,0.0,0.0
+squad,surprisal,uniform,fp16,0.05,1.0,12,0.08333333333333333,0.08333333333333333
+squad,surprisal,uniform,fp16,0.1,1.0,12,0.08333333333333333,0.08333333333333333
+squad,surprisal,uniform,int2,0.05,1.0,12,0.08333333333333333,0.08333333333333333
+squad,surprisal,uniform,int2,0.1,1.0,12,0.16666666666666666,0.16666666666666666
+squad,surprisal,uniform,int4,0.05,1.0,12,0.08333333333333333,0.08333333333333333
+squad,surprisal,uniform,int4,0.1,1.0,12,0.08333333333333333,0.08333333333333333

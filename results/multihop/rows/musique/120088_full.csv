@@ -1,0 +1,4 @@
+dataset,doc,seed,scorer,alloc,recipe,budget,mem,kept,tier,secs,q,type,depth,exact,nll,fact
+musique,88,120088,full,none,fp16,1.0,1.0,1.0,0,0.0,0,4hop,0.6052631578947368,True,0.3315436542034149,1
+musique,88,120088,full,none,fp16,1.0,1.0,1.0,0,0.0,1,2hop,0.7894736842105263,True,0.1175372451543808,4
+musique,88,120088,full,none,fp16,1.0,1.0,1.0,0,0.0,2,3hop,0.9210526315789473,True,0.22509963810443878,6

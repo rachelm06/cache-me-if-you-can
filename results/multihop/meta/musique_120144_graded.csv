@@ -1,0 +1,9 @@
+type,gold,pred,ok,dataset,seed,doc
+2hop,15 December 1950, Sylvester,False,musique,120144,144
+2hop,Limpopo River, Mzingwane River,True,musique,120144,144
+2hop,Firefox, Firefox,True,musique,120144,144
+3hop,Medieval Latin, Latin,True,musique,120144,144
+2hop,Mantua, Hamburg,False,musique,120144,144
+2hop,National Institute of Dramatic Art," Beyoncé was educated to be educated, but to have some",False,musique,120144,144
+3hop,English Channel, The North Sea,False,musique,120144,144
+3hop,Pete Rose, Pete Rose,True,musique,120144,144

@@ -1,0 +1,10 @@
+type,gold,pred,ok,dataset,seed,doc
+bridge,Prof Media, MTV Russia,False,hotpotqa,110042,42
+bridge,Kauffman Stadium, Arrowhead Stadium; Kauffman Stadium,True,hotpotqa,110042,42
+bridge,Conservative, David Gauke,False,hotpotqa,110042,42
+bridge,1932, John Galsworthy won the Nobel Prize for Literature in ,False,hotpotqa,110042,42
+bridge,Christina Ricci, Tyria Moore,False,hotpotqa,110042,42
+bridge,the State House in Augusta," The Legislature convenes at the State House in Augusta, where",True,hotpotqa,110042,42
+bridge,Jürgen M. Geissinger, Continental AG,False,hotpotqa,110042,42
+bridge,Crown Holdings Incorporated, Crown Holdings,True,hotpotqa,110042,42
+bridge,Edward Trowbridge Collins Sr., Eddie Collins,False,hotpotqa,110042,42

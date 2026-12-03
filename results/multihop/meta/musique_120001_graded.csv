@@ -1,0 +1,8 @@
+type,gold,pred,ok,dataset,seed,doc
+2hop,10 June 1819, Jean Désiré Gustave Courbet (10,False,musique,120001,1
+2hop,Sydney Harbour, Parramatta River,False,musique,120001,1
+2hop,"Washington, D.C."," Washington, DC",True,musique,120001,1
+4hop,University of South Carolina, Clemson University,False,musique,120001,1
+2hop,1786, 1786,True,musique,120001,1
+3hop,about 575 feet, 643 feet (196 m),False,musique,120001,1
+3hop,Rialto Bridge, Elphinstone Bridge,True,musique,120001,1

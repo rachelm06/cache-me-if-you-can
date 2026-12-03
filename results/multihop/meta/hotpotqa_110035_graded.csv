@@ -1,0 +1,15 @@
+type,gold,pred,ok,dataset,seed,doc
+bridge,William's," Charles Talbot, 1st Duke of Shrewsb",False,hotpotqa,110035,35
+bridge,Harlow Cuadra and Joseph Kerekes, Bryan Kocis,False,hotpotqa,110035,35
+bridge,"January 4, 1976"," January 4, 1976",True,hotpotqa,110035,35
+bridge,Scotland, They are both located in Scotland.,True,hotpotqa,110035,35
+comparison,Java, About Time,False,hotpotqa,110035,35
+bridge,"Wilmington, North Carolina"," Wilmington, North Carolina",True,hotpotqa,110035,35
+bridge,South Korean horror film, Horror film,True,hotpotqa,110035,35
+bridge,1952, 1953,False,hotpotqa,110035,35
+comparison,Marino Girolami, Marino Girolami,True,hotpotqa,110035,35
+bridge,Computech," ""Computech""",True,hotpotqa,110035,35
+bridge,The Killer, Jerry Lee Lewis,False,hotpotqa,110035,35
+bridge,Atlantic Ocean, Atlantic,True,hotpotqa,110035,35
+bridge,liberal conservative," People's Party (Spanish: ""Partido Popular"" ;",False,hotpotqa,110035,35
+bridge,Jango Fett, Jango Fett,True,hotpotqa,110035,35

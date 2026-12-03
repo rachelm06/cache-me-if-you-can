@@ -1,0 +1,61 @@
+dataset,group,budget,score,lo,hi,pick,questions,docs,kind
+hotpotqa,head-chosen (ours),0.05,0.61,0.5613495813873669,0.6606683804627249,learned / head-chosen / mixed,400,80,allocation ablation
+hotpotqa,head's per-document layer split + one precision,0.05,0.485,0.4401866028708134,0.5304726335446199,learned / head split / int4,400,80,allocation ablation
+hotpotqa,fixed average layer split + one precision,0.05,0.475,0.4231713815152102,0.5274491195760433,learned / fixed split / int2,400,80,allocation ablation
+hotpotqa,"head-chosen, equal memory per layer",0.05,0.41,0.3620159456802261,0.46192926709034465,learned / head-chosen equal layers / mixed,400,80,allocation ablation
+hotpotqa,PyramidKV-style layer budgets,0.05,0.2475,0.2109116587522515,0.2868020304568528,learned / pyramid / int2,400,80,allocation ablation
+hotpotqa,learned ranking + one precision,0.05,0.395,0.34072348166806604,0.4475013111888112,learned / uniform / int2,400,80,allocation ablation
+hotpotqa,head-chosen (ours),0.1,0.7625,0.7168367346938775,0.8067888501004971,learned / head-chosen / mixed,400,80,allocation ablation
+hotpotqa,head's per-document layer split + one precision,0.1,0.73,0.6868352317360565,0.773873262415976,learned / head split / int4,400,80,allocation ablation
+hotpotqa,fixed average layer split + one precision,0.1,0.725,0.6818101979987226,0.7672111236755036,learned / fixed split / int4,400,80,allocation ablation
+hotpotqa,"head-chosen, equal memory per layer",0.1,0.585,0.5433070866141733,0.6243532794136232,learned / head-chosen equal layers / mixed,400,80,allocation ablation
+hotpotqa,PyramidKV-style layer budgets,0.1,0.43,0.38724689624593556,0.4759553948161543,learned / pyramid / int4,400,80,allocation ablation
+hotpotqa,learned ranking + one precision,0.1,0.5575,0.5109971680357426,0.6056347103237985,learned / uniform / int4,400,80,allocation ablation
+hotpotqa,head-chosen (ours),0.15,0.84,0.7976737346101231,0.8771509547825337,learned / head-chosen / mixed,400,80,allocation ablation
+hotpotqa,head's per-document layer split + one precision,0.15,0.845,0.8112175093918164,0.8790197956577266,learned / head split / int4,400,80,allocation ablation
+hotpotqa,fixed average layer split + one precision,0.15,0.875,0.8428864387255213,0.9075010644768856,learned / fixed split / int4,400,80,allocation ablation
+hotpotqa,"head-chosen, equal memory per layer",0.15,0.665,0.6147959183673469,0.7128812585049973,learned / head-chosen equal layers / mixed,400,80,allocation ablation
+hotpotqa,PyramidKV-style layer budgets,0.15,0.5225,0.47642385970557477,0.5664283884894717,learned / pyramid / int4,400,80,allocation ablation
+hotpotqa,learned ranking + one precision,0.15,0.71,0.6717883211678831,0.7481771864883692,learned / uniform / int4,400,80,allocation ablation
+musique,head-chosen (ours),0.05,0.4027777777777778,0.3509223256029255,0.4523898365316275,learned / head-chosen / mixed,360,157,allocation ablation
+musique,head's per-document layer split + one precision,0.05,0.3472222222222222,0.3019796557120501,0.39886079900124843,learned / head split / int4,360,157,allocation ablation
+musique,fixed average layer split + one precision,0.05,0.32222222222222224,0.2752010415121445,0.371124716128579,learned / fixed split / int4,360,157,allocation ablation
+musique,"head-chosen, equal memory per layer",0.05,0.25555555555555554,0.21212121212121213,0.3008440029972796,learned / head-chosen equal layers / mixed,360,157,allocation ablation
+musique,PyramidKV-style layer budgets,0.05,0.1527777777777778,0.11796246648793565,0.1914315895372233,learned / pyramid / int4,360,157,allocation ablation
+musique,learned ranking + one precision,0.05,0.24444444444444444,0.20503876710651195,0.28654970760233917,learned / uniform / int2,360,157,allocation ablation
+musique,head-chosen (ours),0.1,0.6527777777777778,0.6042654626172939,0.6985507246376812,learned / head-chosen / mixed,360,157,allocation ablation
+musique,head's per-document layer split + one precision,0.1,0.6222222222222222,0.5718388780961632,0.6741588948658369,learned / head split / int4,360,157,allocation ablation
+musique,fixed average layer split + one precision,0.1,0.6027777777777777,0.5540540540540541,0.6522912987576294,learned / fixed split / int4,360,157,allocation ablation
+musique,"head-chosen, equal memory per layer",0.1,0.42777777777777776,0.37599226519337015,0.48118531136794895,learned / head-chosen equal layers / mixed,360,157,allocation ablation
+musique,PyramidKV-style layer budgets,0.1,0.25277777777777777,0.20810483560483561,0.2997106824925816,learned / pyramid / int4,360,157,allocation ablation
+musique,learned ranking + one precision,0.1,0.45,0.40108364853702017,0.498790322580645,learned / uniform / int4,360,157,allocation ablation
+musique,head-chosen (ours),0.15,0.7861111111111111,0.7392352301558536,0.8337882603411158,learned / head-chosen / mixed,360,157,allocation ablation
+musique,head's per-document layer split + one precision,0.15,0.8027777777777778,0.7612722781867494,0.8455056179775281,learned / head split / int4,360,157,allocation ablation
+musique,fixed average layer split + one precision,0.15,0.8083333333333333,0.7621776504297995,0.8514588859416445,learned / fixed split / int4,360,157,allocation ablation
+musique,"head-chosen, equal memory per layer",0.15,0.5638888888888889,0.5139645406579765,0.6132643112493615,learned / head-chosen equal layers / mixed,360,157,allocation ablation
+musique,PyramidKV-style layer budgets,0.15,0.37222222222222223,0.32614408765967423,0.4192634560906516,learned / pyramid / int4,360,157,allocation ablation
+musique,learned ranking + one precision,0.15,0.5944444444444444,0.5426938752405751,0.645513728013728,learned / uniform / int4,360,157,allocation ablation
+hotpotqa,SnapKV (last 32 tokens),0.05,0.1725,0.13231552162849872,0.21307506053268765,snapkv / uniform / int2,400,80,SnapKV window
+hotpotqa,"SnapKV-full, same budget per head",0.05,0.2625,0.21983433894357998,0.3061767463666198,snapkv_full / uniform / int2,400,80,SnapKV window
+hotpotqa,"SnapKV-full, global top-k",0.05,0.2075,0.1694915254237288,0.24694594312064067,snapkv_full / global / int2,400,80,SnapKV window
+hotpotqa,random,0.05,0.1675,0.12987012987012986,0.2077930016194075,random / uniform / int2,400,80,SnapKV window
+hotpotqa,SnapKV (last 32 tokens),0.1,0.34,0.2872906538955325,0.3974476439790575,snapkv / uniform / int2,400,80,SnapKV window
+hotpotqa,"SnapKV-full, same budget per head",0.1,0.435,0.38499969733656175,0.48448871592242587,snapkv_full / uniform / int2,400,80,SnapKV window
+hotpotqa,"SnapKV-full, global top-k",0.1,0.32,0.27461009383850377,0.36650696618836304,snapkv_full / global / int2,400,80,SnapKV window
+hotpotqa,random,0.1,0.3625,0.3123483505239811,0.41267431371959457,random / uniform / int2,400,80,SnapKV window
+hotpotqa,SnapKV (last 32 tokens),0.15,0.51,0.46555717093947085,0.5538976976119053,snapkv / uniform / int2,400,80,SnapKV window
+hotpotqa,"SnapKV-full, same budget per head",0.15,0.55,0.5012963542481614,0.5976536630317923,snapkv_full / uniform / int4,400,80,SnapKV window
+hotpotqa,"SnapKV-full, global top-k",0.15,0.4575,0.40533216880318146,0.510104895104895,snapkv_full / global / int2,400,80,SnapKV window
+hotpotqa,random,0.15,0.5225,0.4738121800761255,0.5728155339805825,random / uniform / int2,400,80,SnapKV window
+musique,SnapKV (last 32 tokens),0.05,0.12777777777777777,0.0961472602739726,0.1602242159689448,snapkv / uniform / int2,360,157,SnapKV window
+musique,"SnapKV-full, same budget per head",0.05,0.17222222222222222,0.13866045197740112,0.2089200341604744,snapkv_full / uniform / int2,360,157,SnapKV window
+musique,"SnapKV-full, global top-k",0.05,0.125,0.08991825613079019,0.1604610759110537,snapkv_full / global / int4,360,157,SnapKV window
+musique,random,0.05,0.1111111111111111,0.07816711590296496,0.1452615683144766,random / uniform / int2,360,157,SnapKV window
+musique,SnapKV (last 32 tokens),0.1,0.2611111111111111,0.21909006780882498,0.3014129219763022,snapkv / uniform / int2,360,157,SnapKV window
+musique,"SnapKV-full, same budget per head",0.1,0.3138888888888889,0.2664833196889071,0.3625747059957586,snapkv_full / uniform / int2,360,157,SnapKV window
+musique,"SnapKV-full, global top-k",0.1,0.20833333333333334,0.16757174277335565,0.2528106031254036,snapkv_full / global / int2,360,157,SnapKV window
+musique,random,0.1,0.21388888888888888,0.16963907384987895,0.258955242457433,random / uniform / int2,360,157,SnapKV window
+musique,SnapKV (last 32 tokens),0.15,0.375,0.3230223812975716,0.4274198867988765,snapkv / uniform / int2,360,157,SnapKV window
+musique,"SnapKV-full, same budget per head",0.15,0.4444444444444444,0.3918918918918919,0.5,snapkv_full / uniform / int4,360,157,SnapKV window
+musique,"SnapKV-full, global top-k",0.15,0.33055555555555555,0.28098854708703197,0.38012490465293663,snapkv_full / global / int2,360,157,SnapKV window
+musique,random,0.15,0.33055555555555555,0.27808988764044945,0.3837578781512605,random / uniform / int2,360,157,SnapKV window

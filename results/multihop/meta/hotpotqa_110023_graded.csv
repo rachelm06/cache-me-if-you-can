@@ -1,0 +1,12 @@
+type,gold,pred,ok,dataset,seed,doc
+comparison,"singer, songwriter", Singer-songwriter,False,hotpotqa,110023,23
+bridge,Mark O'Connor, Mark O'Connor,True,hotpotqa,110023,23
+bridge,Naga Chaitanya, Akkineni Naga Chaitanya,True,hotpotqa,110023,23
+bridge,Musicology, Musicology,True,hotpotqa,110023,23
+bridge,Galway, Galway,True,hotpotqa,110023,23
+bridge,1949," Kingsley William Amis, CBE (16 April",False,hotpotqa,110023,23
+bridge,MGM Resorts International, MGM Resorts International,True,hotpotqa,110023,23
+bridge,two studio albums, 2,False,hotpotqa,110023,23
+comparison,George Michael Dolenz, Micky Dolenz,False,hotpotqa,110023,23
+bridge,Marvel," ""Ghost Rider"" (Marvel Comics character)",True,hotpotqa,110023,23
+bridge,Over forty, 2,False,hotpotqa,110023,23

@@ -1,0 +1,7 @@
+type,gold,pred,ok,dataset,seed,doc
+2hop,La Goulette, Signora Enrica () is a 2010,False,musique,120108,108
+2hop,Martin Short, Martin Short,True,musique,120108,108
+3hop,Rialto Bridge, Rialto Bridge,True,musique,120108,108
+2hop,Chen Zheng, Wang Chao and Wang Shenzhi,False,musique,120108,108
+3hop,June 1941," The United States provided war materiel and money all along,",False,musique,120108,108
+2hop,New England Patriots, Arizona Cardinals,True,musique,120108,108

@@ -1,0 +1,17 @@
+type,gold,pred,ok,dataset,seed,doc
+squad,1945, 1945,True,squad,50035,35
+squad,Paramount Pictures, Paramount Pictures,True,squad,50035,35
+squad,Edgar Scherick, Edgar Scherick and Roone Arledge,True,squad,50035,35
+squad,The Wars of Religion, The Wars of Religion precluded a return voyage.,True,squad,50035,35
+squad,Seine," The Duchy of Normandy, which began in 9",False,squad,50035,35
+squad,British, British,True,squad,50035,35
+squad,privately in the principal's office, The punishment is usually given privately in the principal's office.,True,squad,50035,35
+squad,inputs," best, worst, average case complexity",False,squad,50035,35
+squad,January 2003, In 2007.,False,squad,50035,35
+squad,Beijing, Beijing,True,squad,50035,35
+squad,Christian Goldbach, Christian Goldbach,True,squad,50035,35
+squad,Neptune and Triton, Neptune and Triton,True,squad,50035,35
+squad,1568–1609, 1568–1609,True,squad,50035,35
+squad,CBSE, CBSE,True,squad,50035,35
+squad,the Netherlands, woven in the Netherlands,True,squad,50035,35
+squad,exploitation, The East India Trading Company was almost brought into bankruptcy due to,False,squad,50035,35

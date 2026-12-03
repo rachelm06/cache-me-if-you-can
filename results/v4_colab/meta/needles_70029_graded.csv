@@ -1,0 +1,17 @@
+type,gold,pred,ok,dataset,seed,doc
+city,Kyoto, Kyoto.,True,needles,70029,29
+color,magenta, magenta.,True,needles,70029,29
+city,Hanoi, Hanoi.,True,needles,70029,29
+code,85267, 85267.,True,needles,70029,29
+city,Kyoto, Kyoto.,True,needles,70029,29
+code,50205, 50205.,True,needles,70029,29
+code,46263, 46263.,True,needles,70029,29
+color,turquoise, turquoise.,True,needles,70029,29
+code,60472, 60472.,True,needles,70029,29
+color,crimson, crimson.,True,needles,70029,29
+color,maroon, olive.,False,needles,70029,29
+color,olive, olive.,True,needles,70029,29
+city,Leeds, Leeds.,True,needles,70029,29
+code,18306, 18306.,True,needles,70029,29
+city,Krakow, Krakow.,True,needles,70029,29
+code,28710, 28710.,True,needles,70029,29

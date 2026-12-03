@@ -1,0 +1,4 @@
+dataset,seed,doc,q,fact,type,exact,nll
+hotpotqa,110053,53,0,0,bridge,False,4.002277374267578
+hotpotqa,110053,53,1,2,bridge,False,6.104900360107422
+hotpotqa,110053,53,2,5,bridge,False,2.6084203720092773

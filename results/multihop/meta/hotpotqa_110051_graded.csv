@@ -1,0 +1,11 @@
+type,gold,pred,ok,dataset,seed,doc
+bridge,2016 Oklahoma Sooners football team, Bob Stoops coached the 2016 Oklahoma Soon,False,hotpotqa,110051,51
+comparison,Walt Disney, Walt Disney,True,hotpotqa,110051,51
+bridge,Dan Tyminski, Dan Tyminski,True,hotpotqa,110051,51
+bridge,O, Franco Dragone,False,hotpotqa,110051,51
+bridge,Scandinavian design, Scandinavian design,True,hotpotqa,110051,51
+bridge,Swiss made, Favre-Leuba is a Swiss manufacturer of wristwatches,False,hotpotqa,110051,51
+bridge,The Art Deco style, French Second Empire style,False,hotpotqa,110051,51
+bridge,Juventus, Liverpool,False,hotpotqa,110051,51
+bridge,Erika Jayne, Erika Jayne,True,hotpotqa,110051,51
+bridge,Harrods, Harrods,True,hotpotqa,110051,51

@@ -1,0 +1,17 @@
+type,gold,pred,ok,dataset,seed,doc
+squad,VTOL aircraft, A biplane capable of taking off vertically (VTOL aircraft,True,squad,50004,4
+squad,Ondemar Dias, Ondemar Dias is accredited with first discovering the ge,True,squad,50004,4
+squad,non-peer-reviewed sources," The ""grey literature"" includes model results, reports from government",False,squad,50004,4
+squad,lines or a punishment essay, a punishment essay,True,squad,50004,4
+squad,Fort Caroline, Fort Caroline,True,squad,50004,4
+squad,1972, 1972,True,squad,50004,4
+squad,Terry Nation, Terry Nation,True,squad,50004,4
+squad,Stanley Steamer, The Stanley Steamer,True,squad,50004,4
+squad,Turkey, Turkey,True,squad,50004,4
+squad,The Newlywed Game, The Newlywed Game,True,squad,50004,4
+squad,Liu Bingzhong and Yao Shu, Liu Bingzhong and Yao Shu,True,squad,50004,4
+squad,Bethencourt, King of the Canary Islands was Jean de Bethencourt.,True,squad,50004,4
+squad,1968, 1968,True,squad,50004,4
+squad,Johann Eck, Johann Eck,True,squad,50004,4
+squad,stream," ""deed"", ""coo"", ""hoos""",False,squad,50004,4
+squad,religious, Religious education,True,squad,50004,4

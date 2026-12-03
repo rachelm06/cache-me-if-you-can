@@ -1,0 +1,12 @@
+type,gold,pred,ok,dataset,seed,doc
+bridge,Timmy Sanders, Timmy Sanders,True,hotpotqa,110025,25
+bridge,Lithuanian, Lithuania national team,False,hotpotqa,110025,25
+bridge,Dudman, John Erskine,False,hotpotqa,110025,25
+bridge,Armin Meiwes, Armin Meiwes,True,hotpotqa,110025,25
+bridge,Fort Albany, Fort Albany,True,hotpotqa,110025,25
+bridge,Tomorrowland," Frodingham, Lincolnshire",False,hotpotqa,110025,25
+comparison,Capital Cities, Capital Cities,True,hotpotqa,110025,25
+bridge,wrestling, Professional wrestling,True,hotpotqa,110025,25
+bridge,Vladimir Menshov, Vladimir Menshov,True,hotpotqa,110025,25
+bridge,George I, The new king in 1714.,False,hotpotqa,110025,25
+bridge,1926, Peter Lax,False,hotpotqa,110025,25

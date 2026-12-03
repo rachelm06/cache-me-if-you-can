@@ -1,0 +1,17 @@
+type,gold,pred,ok,dataset,seed,doc
+color,amber, amber.,True,needles,70023,23
+color,amber, amber.,True,needles,70023,23
+city,Lisbon, Lisbon.,True,needles,70023,23
+code,33572, 33572.,True,needles,70023,23
+code,94103, 94103.,True,needles,70023,23
+code,39838, 39838.,True,needles,70023,23
+city,Perth, Perth.,True,needles,70023,23
+code,31031, 31031.,True,needles,70023,23
+color,beige, beige.,True,needles,70023,23
+city,Nairobi, Nairobi.,True,needles,70023,23
+code,72187, 72187.,True,needles,70023,23
+code,53579, 53579.,True,needles,70023,23
+city,Bergen, Bergen.,True,needles,70023,23
+city,Quito, Quito.,True,needles,70023,23
+color,olive, olive.,True,needles,70023,23
+color,amber, amber.,True,needles,70023,23

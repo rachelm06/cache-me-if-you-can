@@ -1,0 +1,11 @@
+type,gold,pred,ok,dataset,seed,doc
+bridge,on the Cumberland Plain, City of Blacktown,False,hotpotqa,110046,46
+bridge,Ferdinand Magellan, Ferdinand Magellan,True,hotpotqa,110046,46
+bridge,White Horse, White Horse,True,hotpotqa,110046,46
+bridge,South Africa, South Africa,True,hotpotqa,110046,46
+bridge,Brent Wilson was fired," Brendon Urie wrote ""New Perspective"" after firing Jon",False,hotpotqa,110046,46
+bridge,Wes Craven, The original writer of the 1977 horror film,False,hotpotqa,110046,46
+bridge,Ericsson Stadium, Mount Smart Stadium,False,hotpotqa,110046,46
+bridge,June, June 1800,True,hotpotqa,110046,46
+bridge,filibuster, filibuster and scathing rhetoric,True,hotpotqa,110046,46
+bridge,College Park, College Park,True,hotpotqa,110046,46

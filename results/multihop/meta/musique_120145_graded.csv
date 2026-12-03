@@ -1,0 +1,8 @@
+type,gold,pred,ok,dataset,seed,doc
+2hop,Brooklyn Nets NBA, The New York Liberty.,False,musique,120145,145
+2hop,8.005 million, 8.005 million in 201,True,musique,120145,145
+3hop,Oriole Records., CBS,False,musique,120145,145
+3hop,the Politburo, Yekaterina Fesenko's country of citizenship had,False,musique,120145,145
+2hop,Bath, William Beckford died in 1770.,False,musique,120145,145
+4hop,Pete Rose, Ichiro Suzuki,False,musique,120145,145
+2hop,Charles University, Ernst Mach,False,musique,120145,145

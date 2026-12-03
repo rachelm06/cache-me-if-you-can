@@ -1,0 +1,7 @@
+type,gold,pred,ok,dataset,seed,doc
+3hop,English Channel, The lower Rhine flowed roughly west through the Netherlands and extended,False,musique,120027,27
+3hop,Ko Phi Phi Leh, Indonesia,False,musique,120027,27
+2hop,30 November 1999, 1976,False,musique,120027,27
+2hop,Brian Thomas Moynihan, Dave Sharp,False,musique,120027,27
+3hop,5am, 5am,True,musique,120027,27
+4hop,Francisco Guterres, Francisco Guterres,True,musique,120027,27

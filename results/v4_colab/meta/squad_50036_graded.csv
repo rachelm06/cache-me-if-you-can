@@ -1,0 +1,17 @@
+type,gold,pred,ok,dataset,seed,doc
+squad,mosaics," Sculptured fonts, capitals, and mosaics.",True,squad,50036,36
+squad,Shirley and Johnson., Shirley's efforts to fortify Oswego,False,squad,50036,36
+squad,Marquis de la Jonquière, Marquis de la Jonquière,True,squad,50036,36
+squad,polynomial-time reduction, Polynomial-time reduction,True,squad,50036,36
+squad,Festival of Britain, Festival of Britain (1951),True,squad,50036,36
+squad,Freeview, ITV Digital,False,squad,50036,36
+squad,his protection, wealth from future possible war spoils,False,squad,50036,36
+squad,soy farmers, Soy farmers,True,squad,50036,36
+squad,"""We Love TV"" image campaign"," ""We Love TV""",True,squad,50036,36
+squad,diverges, The harmonic series diverges.,True,squad,50036,36
+squad,a sin, sins,True,squad,50036,36
+squad,light energy, Carotenoids absorb light energy.,True,squad,50036,36
+squad,NBC Blue Network, NBC Blue,True,squad,50036,36
+squad,monthly fee, Customers that do not subscribe to BSkyB's channels can,False,squad,50036,36
+squad,Queer as Folk, Queer as Folk,True,squad,50036,36
+squad,Soho Square, Trinity-St. Paul's Episcopal Church,False,squad,50036,36

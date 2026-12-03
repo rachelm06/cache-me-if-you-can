@@ -1,0 +1,7 @@
+type,gold,pred,ok,dataset,seed,doc
+3hop,Rialto Bridge, The Rialto Bridge,True,musique,120053,53
+4hop,Mario Andretti, Mario Andretti,True,musique,120053,53
+4hop,Rio Linda, California,False,musique,120053,53
+2hop,Queen dowager Clarisse Renaldi, Julie Andrews,False,musique,120053,53
+2hop,323–272 BC, 12th century,False,musique,120053,53
+3hop,mid-June, mid-June,True,musique,120053,53

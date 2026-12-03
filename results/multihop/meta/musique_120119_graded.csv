@@ -1,0 +1,9 @@
+type,gold,pred,ok,dataset,seed,doc
+2hop,"16,801"," 16,801",True,musique,120119,119
+2hop,built in the 15th century, The Palau de la Generalitat was built in the ,False,musique,120119,119
+2hop,12, 14,False,musique,120119,119
+2hop,Charles de Gaulle Airport," Paris, Orly Airport",False,musique,120119,119
+2hop,Hillary Clinton, Democrat,False,musique,120119,119
+2hop,Jessie Woodrow Wilson, Ellen Axson,False,musique,120119,119
+2hop,Governor-General of India, Viceroy and Governor-General of India,True,musique,120119,119
+2hop,Seattle SuperSonics, Kevin Durant,False,musique,120119,119

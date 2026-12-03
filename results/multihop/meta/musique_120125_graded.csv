@@ -1,0 +1,9 @@
+type,gold,pred,ok,dataset,seed,doc
+3hop,five, each third-party developer could only release up to five games per,True,musique,120125,125
+2hop,Arthur Peel, Robert Peel,True,musique,120125,125
+2hop,International Federation of Association Football, FIFA,True,musique,120125,125
+2hop,Nightwing / Dick Grayson, Red Hood / Jason Todd,False,musique,120125,125
+3hop,built in the 15th century, 15th century,True,musique,120125,125
+3hop,1952, The Governor of Vatican City (Governatore dello Stato della,False,musique,120125,125
+4hop,Green Bay," Appleton, Wisconsin",False,musique,120125,125
+4hop,Han Chinese emigrants, Hoklo from southern Fujian,False,musique,120125,125

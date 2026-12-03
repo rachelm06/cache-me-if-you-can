@@ -1,0 +1,9 @@
+type,gold,pred,ok,dataset,seed,doc
+2hop,323–272 BC, 323–272 BC,True,musique,120165,165
+2hop,in Northern Florida," Ocala, Florida",True,musique,120165,165
+2hop,551-600, 360,False,musique,120165,165
+2hop,Thaba Putsoa, Monashee Mountains,False,musique,120165,165
+3hop,"$72,641"," $72,641",True,musique,120165,165
+3hop,11 February 1929, Vatican City,False,musique,120165,165
+2hop,Matt Bennett, Elizabeth Gillies,False,musique,120165,165
+2hop,Hudson's Bay, Nelson River,False,musique,120165,165

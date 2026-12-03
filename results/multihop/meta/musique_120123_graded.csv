@@ -1,0 +1,7 @@
+type,gold,pred,ok,dataset,seed,doc
+3hop,Francisco Guterres, Francisco Guterres,True,musique,120123,123
+2hop,Hollywood Records, Necessary Records,True,musique,120123,123
+2hop,Mario Puzo, Mario Puzo,True,musique,120123,123
+3hop,Francisco Guterres, Francisco Guterres,True,musique,120123,123
+2hop,The Île de la Cité, Paris,False,musique,120123,123
+3hop,about 400 years, 500 years,False,musique,120123,123

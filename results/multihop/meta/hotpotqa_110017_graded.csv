@@ -1,0 +1,11 @@
+type,gold,pred,ok,dataset,seed,doc
+bridge,since 1864, 1698,False,hotpotqa,110017,17
+bridge,Rafael Márquez, Juan Manuel Márquez,False,hotpotqa,110017,17
+bridge,Headless Body in Topless Bar, Headless Body in Topless Bar,True,hotpotqa,110017,17
+bridge,Las Vegas Sands company., Las Vegas Sands company,True,hotpotqa,110017,17
+bridge,Charlotte Carnegie, Lady Charlotte Elliot,False,hotpotqa,110017,17
+bridge,Bangalore University, Bangalore University,True,hotpotqa,110017,17
+bridge,architect Michael Graves, Michael Graves,True,hotpotqa,110017,17
+comparison,hunting, Hunting.,True,hotpotqa,110017,17
+bridge,Formula One, Le Mans 24 Hours,False,hotpotqa,110017,17
+bridge,"Birmingham, Alabama", Southern Living,False,hotpotqa,110017,17

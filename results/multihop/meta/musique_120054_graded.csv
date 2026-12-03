@@ -1,0 +1,7 @@
+type,gold,pred,ok,dataset,seed,doc
+2hop,University of British Columbia, University of British Columbia,True,musique,120054,54
+4hop,Richland County, Richland County,True,musique,120054,54
+2hop,Karen Fairchild, Luke Bryan,False,musique,120054,54
+4hop,Green Bay, Columbia,False,musique,120054,54
+4hop,Alfredo Stroessner's Paraguay, Yugoslavia,False,musique,120054,54
+3hop,Jin dynasty, 1407,False,musique,120054,54

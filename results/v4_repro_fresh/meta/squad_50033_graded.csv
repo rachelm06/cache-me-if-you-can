@@ -1,0 +1,17 @@
+type,gold,pred,ok,dataset,seed,doc
+squad,half, Nearly half of the global wealth.,True,squad,50033,33
+squad,Dynasty, Dynasty,True,squad,50033,33
+squad,September 1944, September 1944,True,squad,50033,33
+squad,Börte, Börte,True,squad,50033,33
+squad,Chemical," Chemical catalysts, such as in chemical oxygen generators or oxygen",True,squad,50033,33
+squad,Festival of Britain (1951), The Council of Industrial Design organized the Britain Can Make It exhibition,False,squad,50033,33
+squad,1523, 1523,True,squad,50033,33
+squad,29.7%, 23.9%,False,squad,50033,33
+squad,Five, Five of the remaining six missions achieved successful landings.,True,squad,50033,33
+squad,between the 1960s and 1990s, The public housing developments were built between the 196,False,squad,50033,33
+squad,seismic waves, Seismologists use the arrival times of seismic waves in reverse,True,squad,50033,33
+squad,Lt Col Paul von Lettow-Vorbeck, Lt Col Paul von Lettow-Vorbeck,True,squad,50033,33
+squad,Oswego, Ticonderoga,False,squad,50033,33
+squad,"s = −2, −4, ...,"," s = -2, -4, ...",False,squad,50033,33
+squad,pull, Opportunity-based entrepreneurship is driven by achievement-oriented motivations.,False,squad,50033,33
+squad,90, about 90%,True,squad,50033,33

@@ -1,0 +1,9 @@
+type,gold,pred,ok,dataset,seed,doc
+2hop,1792, 1792,True,musique,120060,60
+2hop,Maria Shriver, Arnold Schwarzenegger,False,musique,120060,60
+2hop,Keith Urban, Nicole Kidman,False,musique,120060,60
+3hop,the country of India, Hindu,False,musique,120060,60
+4hop,University of South Carolina, Clemson University,False,musique,120060,60
+2hop,Meg Ryan, Dennis Quaid,False,musique,120060,60
+2hop,Matt Damon, Matt Damon,True,musique,120060,60
+2hop,in Northern Florida," Ocala, Florida",True,musique,120060,60

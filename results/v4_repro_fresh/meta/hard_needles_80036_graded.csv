@@ -1,0 +1,17 @@
+type,gold,pred,ok,dataset,seed,doc
+code,44472, 44472.,True,hard_needles,80036,36
+color,teal, teal.,True,hard_needles,80036,36
+color,salmon, salmon.,True,hard_needles,80036,36
+city,Prague, Prague.,True,hard_needles,80036,36
+code,08195, 08195.,True,hard_needles,80036,36
+color,crimson, crimson.,True,hard_needles,80036,36
+city,Prague, Prague.,True,hard_needles,80036,36
+city,Seoul, Seoul.,True,hard_needles,80036,36
+city,Ghent, Ghent.,True,hard_needles,80036,36
+code,57435, 57435.,True,hard_needles,80036,36
+city,Prague, Prague.,True,hard_needles,80036,36
+code,25479, 25479.,True,hard_needles,80036,36
+code,69556, 69556.,True,hard_needles,80036,36
+city,Ghent, Ghent.,True,hard_needles,80036,36
+code,80362, 80362.,True,hard_needles,80036,36
+code,13458, 13458.,True,hard_needles,80036,36

@@ -1,0 +1,7 @@
+type,gold,pred,ok,dataset,seed,doc
+2hop,Sucha Beskidzka, Jordanów,True,musique,120074,74
+2hop,King James I of England, King James I of England,True,musique,120074,74
+3hop,11 February 1929, 1619,False,musique,120074,74
+3hop,22, 25 times,False,musique,120074,74
+2hop,Fiorello La Guardia, Fiorello La Guardia,True,musique,120074,74
+2hop,Lisbon District, Vila Franca de Xira,False,musique,120074,74

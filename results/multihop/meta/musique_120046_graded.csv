@@ -1,0 +1,6 @@
+type,gold,pred,ok,dataset,seed,doc
+3hop,Warner Bros. Records, Warner Bros. Records Nashville,True,musique,120046,46
+4hop,Alex Bregman, Baltimore Orioles,False,musique,120046,46
+4hop,Josh Beckett, Josh Hamilton,True,musique,120046,46
+2hop,Ramstein-Miesenbach," Ramstein Air Base, Germany",False,musique,120046,46
+4hop,1930, The region that lies to the north of where Israel is located,False,musique,120046,46

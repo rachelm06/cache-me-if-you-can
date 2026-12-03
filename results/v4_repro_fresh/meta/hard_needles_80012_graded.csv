@@ -1,0 +1,17 @@
+type,gold,pred,ok,dataset,seed,doc
+city,Porto, Porto.,True,hard_needles,80012,12
+color,mustard, mustard.,True,hard_needles,80012,12
+code,56650, 56650.,True,hard_needles,80012,12
+color,charcoal, charcoal.,True,hard_needles,80012,12
+code,23303, 96556.,False,hard_needles,80012,12
+color,turquoise, turquoise.,True,hard_needles,80012,12
+code,64394, 96556.,False,hard_needles,80012,12
+city,Dakar, Dakar.,True,hard_needles,80012,12
+code,72802, 81840.,False,hard_needles,80012,12
+code,42892, 42892.,True,hard_needles,80012,12
+color,emerald, emerald.,True,hard_needles,80012,12
+color,cobalt, emerald.,False,hard_needles,80012,12
+code,48281, 48281.,True,hard_needles,80012,12
+code,33822, 33822.,True,hard_needles,80012,12
+city,Kyoto, Kyoto.,True,hard_needles,80012,12
+color,salmon, salmon.,True,hard_needles,80012,12

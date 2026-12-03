@@ -1,0 +1,17 @@
+type,gold,pred,ok,dataset,seed,doc
+squad,2 million, 2 million,True,squad,50016,16
+squad,sold, The lab was torn down in 1904.,False,squad,50016,16
+squad,Colonel Monckton, Colonel Monckton captured Fort Beauséjour in June,True,squad,50016,16
+squad,the most distinctive buildings, The Saxon Palace and Brühl Palace were the most distinctive,False,squad,50016,16
+squad,Galileo, Galileo,True,squad,50016,16
+squad,Isaac Newton, Isaac Newton expounded the Three Laws of Motion.,True,squad,50016,16
+squad,1914, 1914,True,squad,50016,16
+squad,"the ""Social Chapter""", Social Chapter,True,squad,50016,16
+squad,English university model, the English university model,True,squad,50016,16
+squad,Westwood One," Westwood One will carry the game throughout North America, with",True,squad,50016,16
+squad,11 million, 11 million customers,True,squad,50016,16
+squad,Antigone, Antigone,True,squad,50016,16
+squad,The church tower, The cannonballs remain on site as testament to the siege.,False,squad,50016,16
+squad,Newcastle University, Newcastle University,True,squad,50016,16
+squad,1965–66 season, 1965–66 season,True,squad,50016,16
+squad,Steymann v Staatssecretaris van Justitie, Steymann v Staatssecretaris van Justitie,True,squad,50016,16

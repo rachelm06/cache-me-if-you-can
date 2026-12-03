@@ -1,0 +1,6 @@
+type,gold,pred,ok,dataset,seed,doc
+4hop,Saxony-Anhalt, Wittenberg,False,musique,120124,124
+2hop,"260,897"," Squinzano, population 19,026",False,musique,120124,124
+3hop,1905, 1905,True,musique,120124,124
+4hop,Richland County, Aiken County,True,musique,120124,124
+2hop,Nicholas Bacon, Francis Bacon,True,musique,120124,124

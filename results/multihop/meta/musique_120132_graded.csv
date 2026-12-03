@@ -1,0 +1,9 @@
+type,gold,pred,ok,dataset,seed,doc
+2hop,Pearl River County," Poplarville, Mississippi",False,musique,120132,132
+2hop,Egypt national football team, Mohamed Salah,False,musique,120132,132
+2hop,Sherry Boucher, Nona Orene Bounds,False,musique,120132,132
+3hop,Rialto Bridge, Rialto Bridge,True,musique,120132,132
+3hop,March Constitution of Poland," The 1920s, after World War I",False,musique,120132,132
+3hop,January 2015, The 2014 elections gave the Republicans control of,False,musique,120132,132
+2hop,Karen Fairchild, Luke Bryan,False,musique,120132,132
+2hop,Salvador Allende, Salvador Allende,True,musique,120132,132

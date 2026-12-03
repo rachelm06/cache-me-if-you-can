@@ -1,0 +1,9 @@
+type,gold,pred,ok,dataset,seed,doc
+2hop,in Northern Florida," Ocala, Florida",True,musique,120000,0
+2hop,Kaliningrad Oblast, Poland,False,musique,120000,0
+2hop,Santa Barbara County," Los Alamos, New Mexico",False,musique,120000,0
+4hop,2013," Santa Monica, California",False,musique,120000,0
+3hop,"7,531"," 13,913",False,musique,120000,0
+3hop,1984," In 1969, Tito removed generals Ivan",False,musique,120000,0
+2hop,Clifton College, Arts et Métiers ParisTech,False,musique,120000,0
+4hop,1943–1992, 1939-1945,False,musique,120000,0

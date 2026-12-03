@@ -1,0 +1,9 @@
+type,gold,pred,ok,dataset,seed,doc
+2hop,Luitpold Gymnasium, Albert Einstein educated the scientist who developed an explanation for the photo,False,musique,120006,6
+3hop,1981," In 1981, Honda opened US assembly plants",True,musique,120006,6
+3hop,Oriole Records., CBS,False,musique,120006,6
+2hop,1848," February 18, 1861",False,musique,120006,6
+2hop,Greg Oden, Kevin Durant,False,musique,120006,6
+2hop,Brooklyn Nets NBA, Sacramento Kings,False,musique,120006,6
+2hop,1065, 1065,True,musique,120006,6
+2hop,Thaba Putsoa, The Kraai River originates in the mountains south of Lesoth,False,musique,120006,6

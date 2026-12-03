@@ -1,0 +1,17 @@
+type,gold,pred,ok,dataset,seed,doc
+squad,Zwickau prophet, A preacher who helped instigate the German Peasants',False,squad,50027,27
+squad,graze, The freemen of Newcastle have the right to graze cattle,True,squad,50027,27
+squad,English university model, the English university model,True,squad,50027,27
+squad,a sheath, The long tentacles on the pleurbrachia are,False,squad,50027,27
+squad,computational complexity theory, Analysis of algorithms,False,squad,50027,27
+squad,radius () of the Earth, mass of the Earth,True,squad,50027,27
+squad,Jewish conversion to Christianity, In large-scale Jewish conversion to Christianity.,True,squad,50027,27
+squad,chastity, His chastity was very helpful to his scientific abilities.,True,squad,50027,27
+squad,Cricket, Cricket,True,squad,50027,27
+squad,1985, al-Nimeiry was overthrown in 198,False,squad,50027,27
+squad,parish churches, parish churches,True,squad,50027,27
+squad,Tanaghrisson, Tanaghrisson,True,squad,50027,27
+squad,anti-democratic Islamist movements, Democratic and anti-democratic Islamist movements,True,squad,50027,27
+squad,mathematical models, many of the mathematical models we want to analyze,True,squad,50027,27
+squad,skill, A teacher may follow standardized curricula as determined by the relevant,False,squad,50027,27
+squad,Louis Agassiz, Louis Agassiz,True,squad,50027,27

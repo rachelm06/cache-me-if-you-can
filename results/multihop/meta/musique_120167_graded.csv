@@ -1,0 +1,8 @@
+type,gold,pred,ok,dataset,seed,doc
+2hop,David Hume, David Hume,True,musique,120167,167
+3hop,"7,531"," 7,531 people lived in the city.",True,musique,120167,167
+2hop,Clatskanie," Clatskanie, Oregon",True,musique,120167,167
+2hop,Eva Amurri, Susan Sarandon,False,musique,120167,167
+4hop,the Ministry of Education, The Ministry of Education,True,musique,120167,167
+2hop,"January 20, 2017", The Challenge (originally known as Road Rules: All Stars,False,musique,120167,167
+2hop,Michael Bublé, Josh Groban,False,musique,120167,167

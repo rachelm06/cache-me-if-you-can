@@ -1,0 +1,7 @@
+type,gold,pred,ok,dataset,seed,doc
+2hop,Greek mythology, Greek mythology,True,musique,120078,78
+2hop,Wang Jipeng, Emperor Huizong,False,musique,120078,78
+2hop,"January 20, 2017"," To keep the show going, Lorne Michaels upgraded many of",False,musique,120078,78
+2hop,Natalie Albino, Nina Sky,True,musique,120078,78
+3hop,Jenna - Louise Coleman, Jenna Coleman,True,musique,120078,78
+3hop,1952," No successor was appointed, and the post itself was not mentioned",False,musique,120078,78

@@ -1,0 +1,85 @@
+dataset,kind,group,budget,ref,new,diff,doc_diff,lo,hi,pick_ref,pick_new
+squad,main,head-chosen (ours),0.05,0.25,0.3333333333333333,0.08333333333333331,,,,learned / head-chosen / mixed,learned / head-chosen / mixed
+squad,main,learned ranking + one precision,0.05,0.08333333333333333,0.08333333333333333,0.0,,,,learned / uniform / int2,learned / uniform / int2
+squad,main,KVzip,0.05,0.4166666666666667,0.4166666666666667,0.0,,,,kvzip / global / int2,kvzip / global / int2
+squad,main,Expected Attention,0.05,0.08333333333333333,0.08333333333333333,0.0,,,,expected_attention / global / int2,expected_attention / global / int2
+squad,main,SnapKV-full (whole-document window),0.05,0.16666666666666666,0.16666666666666666,0.0,,,,snapkv_full / uniform / int2,snapkv_full / uniform / int2
+squad,main,RDKV-style,0.05,0.08333333333333333,0.08333333333333333,0.0,,,,rdkv / rd / mixed,rdkv / rd / mixed
+squad,main,KVzip + RD allocation,0.05,0.08333333333333333,0.08333333333333333,0.0,,,,kvzip / rd / mixed,kvzip / rd / mixed
+squad,main,best simple rule,0.05,0.16666666666666666,0.16666666666666666,0.0,,,,recent / uniform / int2,recent / uniform / int2
+squad,main,oracle (sees the questions),0.05,0.5833333333333334,0.6666666666666666,0.08333333333333326,,,,oracle / uniform / int2,oracle / uniform / int2
+squad,main,SnapKV (last 32 tokens),0.05,0.08333333333333333,0.08333333333333333,0.0,,,,snapkv / uniform / int2,snapkv / uniform / int2
+squad,main,PyramidKV-style layer budgets,0.05,0.08333333333333333,0.08333333333333333,0.0,,,,snapkv / pyramid / int2,snapkv / pyramid / int2
+squad,ablation,head's per-document layer split + one precision,0.05,0.3333333333333333,0.3333333333333333,0.0,,,,learned / head split / int2,learned / head split / int2
+squad,ablation,fixed average layer split + one precision,0.05,0.3333333333333333,0.3333333333333333,0.0,,,,learned / fixed split / int2,learned / fixed split / int2
+squad,ablation,"head-chosen, equal memory per layer",0.05,0.08333333333333333,0.08333333333333333,0.0,,,,learned / head-chosen equal layers / mixed,learned / head-chosen equal layers / mixed
+squad,main,head-chosen (ours),0.1,0.75,0.75,0.0,,,,learned / head-chosen / mixed,learned / head-chosen / mixed
+squad,main,learned ranking + one precision,0.1,0.25,0.25,0.0,,,,learned / uniform / int2,learned / uniform / int2
+squad,main,KVzip,0.1,0.6666666666666666,0.6666666666666666,0.0,,,,kvzip / global / int4,kvzip / global / int4
+squad,main,Expected Attention,0.1,0.25,0.25,0.0,,,,expected_attention / global / int2,expected_attention / global / int2
+squad,main,SnapKV-full (whole-document window),0.1,0.16666666666666666,0.16666666666666666,0.0,,,,snapkv_full / uniform / int2,snapkv_full / uniform / int2
+squad,main,RDKV-style,0.1,0.16666666666666666,0.16666666666666666,0.0,,,,rdkv / rd / mixed,rdkv / rd / mixed
+squad,main,KVzip + RD allocation,0.1,0.25,0.25,0.0,,,,kvzip / rd / mixed,kvzip / rd / mixed
+squad,main,best simple rule,0.1,0.3333333333333333,0.3333333333333333,0.0,,,,random / uniform / int2,recent / uniform / int2
+squad,main,oracle (sees the questions),0.1,0.75,0.8333333333333334,0.08333333333333337,,,,oracle / uniform / fp16,oracle / uniform / int4
+squad,main,SnapKV (last 32 tokens),0.1,0.08333333333333333,0.08333333333333333,0.0,,,,snapkv / uniform / int2,snapkv / uniform / int2
+squad,main,PyramidKV-style layer budgets,0.1,0.16666666666666666,0.16666666666666666,0.0,,,,learned / pyramid / int2,learned / pyramid / int2
+squad,ablation,head's per-document layer split + one precision,0.1,0.5833333333333334,0.5833333333333334,0.0,,,,learned / head split / int2,learned / head split / int2
+squad,ablation,fixed average layer split + one precision,0.1,0.5,0.5,0.0,,,,learned / fixed split / int2,learned / fixed split / int2
+squad,ablation,"head-chosen, equal memory per layer",0.1,0.3333333333333333,0.3333333333333333,0.0,,,,learned / head-chosen equal layers / mixed,learned / head-chosen equal layers / mixed
+needles,main,head-chosen (ours),0.05,0.875,0.875,0.0,,,,learned / head-chosen / mixed,learned / head-chosen / mixed
+needles,main,learned ranking + one precision,0.05,0.4375,0.4375,0.0,,,,learned / uniform / int2,learned / uniform / int2
+needles,main,KVzip,0.05,0.6875,0.6875,0.0,,,,kvzip / global / int2,kvzip / global / int2
+needles,main,Expected Attention,0.05,0.3125,0.3125,0.0,,,,expected_attention / uniform / int2,expected_attention / uniform / int2
+needles,main,SnapKV-full (whole-document window),0.05,0.25,0.25,0.0,,,,snapkv_full / uniform / int2,snapkv_full / uniform / int2
+needles,main,RDKV-style,0.05,0.125,0.125,0.0,,,,rdkv / rd / mixed,rdkv / rd / mixed
+needles,main,KVzip + RD allocation,0.05,0.1875,0.1875,0.0,,,,kvzip / rd / mixed,kvzip / rd / mixed
+needles,main,best simple rule,0.05,0.1875,0.1875,0.0,,,,random / uniform / int2,random / uniform / int2
+needles,main,oracle (sees the questions),0.05,0.8125,0.8125,0.0,,,,oracle / uniform / int4,oracle / uniform / int4
+needles,main,SnapKV (last 32 tokens),0.05,0.1875,0.1875,0.0,,,,snapkv / uniform / int2,snapkv / uniform / int2
+needles,main,PyramidKV-style layer budgets,0.05,0.25,0.25,0.0,,,,learned / pyramid / int2,learned / pyramid / int2
+needles,ablation,head's per-document layer split + one precision,0.05,0.75,0.75,0.0,,,,learned / head split / int4,learned / head split / int4
+needles,ablation,fixed average layer split + one precision,0.05,0.6875,0.6875,0.0,,,,learned / fixed split / int2,learned / fixed split / int2
+needles,ablation,"head-chosen, equal memory per layer",0.05,0.5,0.5,0.0,,,,learned / head-chosen equal layers / mixed,learned / head-chosen equal layers / mixed
+needles,main,head-chosen (ours),0.1,1.0,1.0,0.0,,,,learned / head-chosen / mixed,learned / head-chosen / mixed
+needles,main,learned ranking + one precision,0.1,0.625,0.6875,0.0625,,,,learned / uniform / int2,learned / uniform / int2
+needles,main,KVzip,0.1,0.875,0.875,0.0,,,,kvzip / global / int4,kvzip / global / int4
+needles,main,Expected Attention,0.1,0.5,0.5,0.0,,,,expected_attention / global / int4,expected_attention / global / int4
+needles,main,SnapKV-full (whole-document window),0.1,0.375,0.375,0.0,,,,snapkv_full / uniform / int2,snapkv_full / uniform / int2
+needles,main,RDKV-style,0.1,0.4375,0.4375,0.0,,,,rdkv / rd / mixed,rdkv / rd / mixed
+needles,main,KVzip + RD allocation,0.1,0.625,0.625,0.0,,,,kvzip / rd / mixed,kvzip / rd / mixed
+needles,main,best simple rule,0.1,0.625,0.625,0.0,,,,recent / uniform / int2,recent / uniform / int2
+needles,main,oracle (sees the questions),0.1,0.9375,0.9375,0.0,,,,oracle / uniform / int4,oracle / uniform / int4
+needles,main,SnapKV (last 32 tokens),0.1,0.5,0.5,0.0,,,,snapkv / uniform / int2,snapkv / uniform / int2
+needles,main,PyramidKV-style layer budgets,0.1,0.5,0.5,0.0,,,,learned / pyramid / int2,learned / pyramid / int2
+needles,ablation,head's per-document layer split + one precision,0.1,0.9375,0.9375,0.0,,,,learned / head split / int4,learned / head split / int4
+needles,ablation,fixed average layer split + one precision,0.1,0.9375,0.9375,0.0,,,,learned / fixed split / int4,learned / fixed split / int4
+needles,ablation,"head-chosen, equal memory per layer",0.1,0.875,0.875,0.0,,,,learned / head-chosen equal layers / mixed,learned / head-chosen equal layers / mixed
+hard_needles,main,head-chosen (ours),0.05,0.6666666666666666,0.6666666666666666,0.0,,,,learned / head-chosen / mixed,learned / head-chosen / mixed
+hard_needles,main,learned ranking + one precision,0.05,0.26666666666666666,0.26666666666666666,0.0,,,,learned / uniform / int2,learned / uniform / int2
+hard_needles,main,KVzip,0.05,0.4666666666666667,0.4666666666666667,0.0,,,,kvzip / global / int4,kvzip / global / int4
+hard_needles,main,Expected Attention,0.05,0.2,0.26666666666666666,0.06666666666666665,,,,expected_attention / uniform / int2,expected_attention / uniform / int2
+hard_needles,main,SnapKV-full (whole-document window),0.05,0.13333333333333333,0.13333333333333333,0.0,,,,snapkv_full / uniform / int2,snapkv_full / uniform / int2
+hard_needles,main,RDKV-style,0.05,0.06666666666666667,0.06666666666666667,0.0,,,,rdkv / rd / mixed,rdkv / rd / mixed
+hard_needles,main,KVzip + RD allocation,0.05,0.2,0.2,0.0,,,,kvzip / rd / mixed,kvzip / rd / mixed
+hard_needles,main,best simple rule,0.05,0.2,0.2,0.0,,,,surprisal / uniform / int2,surprisal / uniform / int2
+hard_needles,main,oracle (sees the questions),0.05,0.8666666666666667,0.8666666666666667,0.0,,,,oracle / uniform / int4,oracle / uniform / int4
+hard_needles,main,SnapKV (last 32 tokens),0.05,0.06666666666666667,0.06666666666666667,0.0,,,,snapkv / uniform / int2,snapkv / uniform / int2
+hard_needles,main,PyramidKV-style layer budgets,0.05,0.3333333333333333,0.3333333333333333,0.0,,,,learned / pyramid / int2,learned / pyramid / int2
+hard_needles,ablation,head's per-document layer split + one precision,0.05,0.6,0.5333333333333333,-0.06666666666666665,,,,learned / head split / int4,learned / head split / int4
+hard_needles,ablation,fixed average layer split + one precision,0.05,0.6666666666666666,0.6666666666666666,0.0,,,,learned / fixed split / int4,learned / fixed split / int4
+hard_needles,ablation,"head-chosen, equal memory per layer",0.05,0.26666666666666666,0.26666666666666666,0.0,,,,learned / head-chosen equal layers / mixed,learned / head-chosen equal layers / mixed
+hard_needles,main,head-chosen (ours),0.1,1.0,1.0,0.0,,,,learned / head-chosen / mixed,learned / head-chosen / mixed
+hard_needles,main,learned ranking + one precision,0.1,0.8,0.8666666666666667,0.06666666666666665,,,,learned / uniform / int4,learned / uniform / int4
+hard_needles,main,KVzip,0.1,0.6666666666666666,0.6666666666666666,0.0,,,,kvzip / global / int4,kvzip / global / int4
+hard_needles,main,Expected Attention,0.1,0.5333333333333333,0.5333333333333333,0.0,,,,expected_attention / uniform / int4,expected_attention / global / int2
+hard_needles,main,SnapKV-full (whole-document window),0.1,0.3333333333333333,0.3333333333333333,0.0,,,,snapkv_full / global / int2,snapkv_full / uniform / int2
+hard_needles,main,RDKV-style,0.1,0.06666666666666667,0.06666666666666667,0.0,,,,rdkv / rd / mixed,rdkv / rd / mixed
+hard_needles,main,KVzip + RD allocation,0.1,0.6,0.6,0.0,,,,kvzip / rd / mixed,kvzip / rd / mixed
+hard_needles,main,best simple rule,0.1,0.3333333333333333,0.3333333333333333,0.0,,,,random / uniform / int2,recent / uniform / int2
+hard_needles,main,oracle (sees the questions),0.1,1.0,1.0,0.0,,,,oracle / uniform / int4,oracle / uniform / int4
+hard_needles,main,SnapKV (last 32 tokens),0.1,0.06666666666666667,0.06666666666666667,0.0,,,,snapkv / uniform / int2,snapkv / uniform / int2
+hard_needles,main,PyramidKV-style layer budgets,0.1,0.6,0.6,0.0,,,,learned / pyramid / int4,learned / pyramid / int4
+hard_needles,ablation,head's per-document layer split + one precision,0.1,1.0,1.0,0.0,,,,learned / head split / int4,learned / head split / int4
+hard_needles,ablation,fixed average layer split + one precision,0.1,0.9333333333333333,1.0,0.06666666666666665,,,,learned / fixed split / int4,learned / fixed split / int4
+hard_needles,ablation,"head-chosen, equal memory per layer",0.1,0.7333333333333333,0.7333333333333333,0.0,,,,learned / head-chosen equal layers / mixed,learned / head-chosen equal layers / mixed

@@ -1,0 +1,17 @@
+type,gold,pred,ok,dataset,seed,doc
+city,Porto, Porto.,True,hard_needles,80038,38
+city,Graz, Graz.,True,hard_needles,80038,38
+color,indigo, indigo.,True,hard_needles,80038,38
+city,Leeds, Leeds.,True,hard_needles,80038,38
+city,Tunis, Tunis.,True,hard_needles,80038,38
+color,teal, teal.,True,hard_needles,80038,38
+code,90586, 90586.,True,hard_needles,80038,38
+code,58849, 58849.,True,hard_needles,80038,38
+city,Perth, Perth.,True,hard_needles,80038,38
+color,ivory, ivory.,True,hard_needles,80038,38
+color,cobalt, cobalt.,True,hard_needles,80038,38
+code,65620, 65620.,True,hard_needles,80038,38
+city,Krakow, Krakow.,True,hard_needles,80038,38
+code,68123, 68123.,True,hard_needles,80038,38
+code,97710, 97710.,True,hard_needles,80038,38
+code,48174, 48174.,True,hard_needles,80038,38

@@ -1,0 +1,8 @@
+type,gold,pred,ok,dataset,seed,doc
+3hop,Tucson Raceway Park," Tucson, Arizona",True,musique,120128,128
+4hop,third-largest, 12th,False,musique,120128,128
+2hop,Palmiro Togliatti, Tolyatti,False,musique,120128,128
+2hop,13 August 1896, 13 August 1896,True,musique,120128,128
+2hop,ADM Michael S. Rogers, The National Security Agency (NSA),False,musique,120128,128
+3hop,Mario Andretti," Phoenix, Arizona",False,musique,120128,128
+4hop,1943–1992, 1861,False,musique,120128,128

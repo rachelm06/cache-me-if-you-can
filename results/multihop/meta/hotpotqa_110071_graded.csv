@@ -1,0 +1,12 @@
+type,gold,pred,ok,dataset,seed,doc
+bridge,Florida, Florida,True,hotpotqa,110071,71
+bridge,SAVE, SAVE,True,hotpotqa,110071,71
+bridge,Five Nights at Freddy's, Five Nights at Freddy's,True,hotpotqa,110071,71
+bridge,Fran, Fran,True,hotpotqa,110071,71
+bridge,"Edward Leonard ""Ed"" O'Neill", Fred Gwynne,False,hotpotqa,110071,71
+bridge,10 January 1920, The League of Nations was founded on 10 January ,False,hotpotqa,110071,71
+bridge,1614, The University of Groningen was founded in 161,False,hotpotqa,110071,71
+bridge,Penniman, Margolyes,False,hotpotqa,110071,71
+bridge,Goldie & Bear, Milk Barn Animation,False,hotpotqa,110071,71
+bridge,Designed by KlingStubbins, The Venetian Hotel in Las Vegas.,False,hotpotqa,110071,71
+bridge,"January 14, 2010", Wedding Dress (film),False,hotpotqa,110071,71

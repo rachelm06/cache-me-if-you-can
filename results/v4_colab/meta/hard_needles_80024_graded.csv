@@ -1,0 +1,17 @@
+type,gold,pred,ok,dataset,seed,doc
+color,maroon, maroon.,True,hard_needles,80024,24
+color,ivory, ivory.,True,hard_needles,80024,24
+city,Kyoto, Kyoto.,True,hard_needles,80024,24
+code,03972, 03972.,True,hard_needles,80024,24
+color,violet, violet.,True,hard_needles,80024,24
+code,89656, 89656.,True,hard_needles,80024,24
+color,scarlet, scarlet.,True,hard_needles,80024,24
+city,Tunis, Tunis.,True,hard_needles,80024,24
+city,Tunis, Tunis.,True,hard_needles,80024,24
+code,16947, 16947.,True,hard_needles,80024,24
+city,Austin, Austin.,True,hard_needles,80024,24
+code,80857, 80857.,True,hard_needles,80024,24
+code,78641, 78641.,True,hard_needles,80024,24
+color,ochre, ochre.,True,hard_needles,80024,24
+color,charcoal, charcoal.,True,hard_needles,80024,24
+color,cobalt, cobalt.,True,hard_needles,80024,24

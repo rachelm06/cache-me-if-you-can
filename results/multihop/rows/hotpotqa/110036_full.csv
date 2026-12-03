@@ -1,0 +1,6 @@
+dataset,doc,seed,scorer,alloc,recipe,budget,mem,kept,tier,secs,q,type,depth,exact,nll,fact
+hotpotqa,36,110036,full,none,fp16,1.0,1.0,1.0,0,0.0,0,bridge,0.4375,True,0.6143237948417664,1
+hotpotqa,36,110036,full,none,fp16,1.0,1.0,1.0,0,0.0,1,bridge,0.5,True,0.07286933064460754,2
+hotpotqa,36,110036,full,none,fp16,1.0,1.0,1.0,0,0.0,2,comparison,0.5625,True,0.13386555016040802,3
+hotpotqa,36,110036,full,none,fp16,1.0,1.0,1.0,0,0.0,3,bridge,0.71875,True,0.05475879833102226,6
+hotpotqa,36,110036,full,none,fp16,1.0,1.0,1.0,0,0.0,4,bridge,0.78125,True,0.5299985408782959,7

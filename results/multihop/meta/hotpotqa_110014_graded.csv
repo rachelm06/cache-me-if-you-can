@@ -1,0 +1,11 @@
+type,gold,pred,ok,dataset,seed,doc
+bridge,eight, eight,True,hotpotqa,110014,14
+comparison,Robert Louis Fosse, Bob Fosse,False,hotpotqa,110014,14
+bridge,2005 season, Barry Alvarez,False,hotpotqa,110014,14
+bridge,"250,000"," 250,000 acres",True,hotpotqa,110014,14
+bridge,"March 13, 2013"," The Red Tour began on March 13, 2",False,hotpotqa,110014,14
+bridge,venue Heaven, G-A-Y moved to Heaven.,False,hotpotqa,110014,14
+bridge,Knowlton Hall, Knowlton Hall,True,hotpotqa,110014,14
+bridge,London, Ninja Tune,False,hotpotqa,110014,14
+bridge,Green Chair, Green Chair,True,hotpotqa,110014,14
+bridge,Mindy Kaling, The Mindy Project,True,hotpotqa,110014,14

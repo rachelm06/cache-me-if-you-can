@@ -1,0 +1,8 @@
+type,gold,pred,ok,dataset,seed,doc
+2hop,Phil Hanseroth, Phil Hanseroth,True,musique,120139,139
+2hop,980–1037, Joel Feinberg (1926–20,False,musique,120139,139
+2hop,Laurence Olivier, Charles Hamilton,False,musique,120139,139
+4hop,1989, 1989,True,musique,120139,139
+2hop,207.77 million people, 207.77 million people,True,musique,120139,139
+3hop,1 December 2010, Birmingham City,False,musique,120139,139
+3hop,January 2015, Republicans,False,musique,120139,139

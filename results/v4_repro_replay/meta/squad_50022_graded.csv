@@ -1,0 +1,17 @@
+type,gold,pred,ok,dataset,seed,doc
+squad,United Methodist Church, The United Methodist Church,True,squad,50022,22
+squad,Mount Kenya, Mount Kenya,True,squad,50022,22
+squad,Cobb Lecture Hall, Cobb Lecture Hall,True,squad,50022,22
+squad,Mesozoic Era, The Triassic Period of the Mesozoic Era,True,squad,50022,22
+squad,the Kenya National Library Service, Kenya National Library Service (KNLS),True,squad,50022,22
+squad,1.6 kilometres, 1.6 kilometers,True,squad,50022,22
+squad,South Coast Metro," Central business districts (CBD) include Downtown Los Angeles, Downtown",False,squad,50022,22
+squad,Article 102, Article 106,True,squad,50022,22
+squad,radial, Radial force,True,squad,50022,22
+squad,a ribosome, The chloroplast polypeptide is synthesized on a ribosome,True,squad,50022,22
+squad,Wales, Southern Europe,False,squad,50022,22
+squad,Horace Walpole, Horace Walpole,True,squad,50022,22
+squad,ENR, Engineering News-Record (ENR),True,squad,50022,22
+squad,method of locomotion, cilia are used as their main method of locomotion.,True,squad,50022,22
+squad,From the late 1340s onwards," From the late 1340s onwards, people",True,squad,50022,22
+squad,electric current, Electric current,True,squad,50022,22

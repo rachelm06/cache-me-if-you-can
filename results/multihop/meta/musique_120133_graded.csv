@@ -1,0 +1,6 @@
+type,gold,pred,ok,dataset,seed,doc
+2hop,1986, 1985,False,musique,120133,133
+3hop,Warner Music Group, Warner Bros. Records,False,musique,120133,133
+4hop,Saxony-Anhalt, Wittenberg,False,musique,120133,133
+2hop,Cordell Walker, Cordell Walker,True,musique,120133,133
+3hop,Medieval Latin, Classical Latin,True,musique,120133,133

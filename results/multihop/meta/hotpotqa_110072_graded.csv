@@ -1,0 +1,15 @@
+type,gold,pred,ok,dataset,seed,doc
+bridge,"Santa Monica, California", Mazzy Star,False,hotpotqa,110072,72
+bridge,Japan, Japan,True,hotpotqa,110072,72
+bridge,British Conservative Party, Conservative Party,True,hotpotqa,110072,72
+bridge,28th, Marcus Grönholm in a Peugeot 206,False,hotpotqa,110072,72
+comparison,Anemopaegma, Anemopaegma,True,hotpotqa,110072,72
+bridge,9 January 18898, 1861,False,hotpotqa,110072,72
+bridge,FIFA World Cup, 1954 FIFA World Cup,True,hotpotqa,110072,72
+bridge,Hawaii County," Hilo, Hawaii",True,hotpotqa,110072,72
+bridge,Harper's Bazaar, Harper's Bazaar,True,hotpotqa,110072,72
+bridge,Roman Kostomarov, Roman Kostomarov,True,hotpotqa,110072,72
+bridge,2002," March 31, 2002",True,hotpotqa,110072,72
+bridge,Washington, West Texas,False,hotpotqa,110072,72
+comparison,China Blue, Hot Girls Wanted,False,hotpotqa,110072,72
+bridge,Westminster system, Westminster system,True,hotpotqa,110072,72

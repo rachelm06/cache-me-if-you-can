@@ -1,0 +1,3 @@
+2026-12-02T19:01:56-05:00 config=multihop   gres=gpu:a100:1 prepare=31400036 score=31400044 eval=31400046 report=31400049
+2026-12-02T19:35:04-05:00 config=multihop   gres=gpu:a100:1 prepare=31403491 score=31403492 eval=31403493 report=31403494
+2026-12-02T21:37:14-05:00 config=multihop   gres=gpu:a100:1 prepare=31417147 score=31417149 eval=31417150 report=31417151

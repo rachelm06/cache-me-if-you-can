@@ -1,0 +1,17 @@
+type,gold,pred,ok,dataset,seed,doc
+squad,2000, 2000,True,squad,50021,21
+squad,liquefied air, Fractional distillation of liquefied air,True,squad,50021,21
+squad,Corliss," Corliss, Joy, and Walschaerts motions",True,squad,50021,21
+squad,Karakorum, Karakorum,True,squad,50021,21
+squad,standard measurement scale," Through experimentation, it is determined that laboratory measurements of forces are",False,squad,50021,21
+squad,Southern, Southern California,True,squad,50021,21
+squad,Bill Clinton, Bill Clinton,True,squad,50021,21
+squad,antagonistic, 247 He was also critical of Einstein's theory,False,squad,50021,21
+squad,high humidity, Extremely high humidity,True,squad,50021,21
+squad,a balance sensor, A statocyst is a balance sensor consisting of a stat,True,squad,50021,21
+squad,San Jose Marriott., San Jose Marriott,True,squad,50021,21
+squad,reciprocating steam engines," reciprocating Diesel engines, and gas turbines",False,squad,50021,21
+squad,very little," The neighborhood has very little retail activity, aside from the area",True,squad,50021,21
+squad,McCrary, The opposing party in the Runyon case was the state of,False,squad,50021,21
+squad,a board of trustees, The Board of Trustees,True,squad,50021,21
+squad,tall palm trees, tall palm trees,True,squad,50021,21

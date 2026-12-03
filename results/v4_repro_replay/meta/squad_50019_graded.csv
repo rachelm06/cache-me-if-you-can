@@ -1,0 +1,17 @@
+type,gold,pred,ok,dataset,seed,doc
+squad,near their current locations, near their current locations,True,squad,50019,19
+squad,age three to five, Preschool targets children from age three to five.,True,squad,50019,19
+squad,nearly $12, nearly $12 globally,True,squad,50019,19
+squad,9," 1, 3, 7, or 9",True,squad,50019,19
+squad,King George's War, King George's War,True,squad,50019,19
+squad,BankAmericard, BankAmericard,True,squad,50019,19
+squad,four, four,True,squad,50019,19
+squad,Zhu Yuanzhang, Zhu Yuanzhang,True,squad,50019,19
+squad,problem instance, Problem instance,True,squad,50019,19
+squad,Émile Girardeau, Émile Girardeau,True,squad,50019,19
+squad,reneged, Genghis supposedly reneged on his surrender terms and,True,squad,50019,19
+squad,reduced consumer demand, reduced consumer demand,True,squad,50019,19
+squad,The Daleks (a.k.a. The Mutants), The Daleks,True,squad,50019,19
+squad,Sainte Foy in Quebec, The British were later defeated at Sainte Foy in Quebec,True,squad,50019,19
+squad,1852, 1852,True,squad,50019,19
+squad,DeMarcus Ware, Mike Tolbert,False,squad,50019,19

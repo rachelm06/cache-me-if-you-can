@@ -1,0 +1,16 @@
+dataset,doc,seed,scorer,alloc,recipe,budget,mem,kept,tier,secs,q,type,depth,exact,nll
+hard_needles,4,80004,full,none,fp16,1.0,1.0,1.0,0,0.0,0,city,0.02,True,0.0035202791914343834
+hard_needles,4,80004,full,none,fp16,1.0,1.0,1.0,0,0.0,1,city,0.06,True,0.0015266549307852983
+hard_needles,4,80004,full,none,fp16,1.0,1.0,1.0,0,0.0,2,city,0.11,True,0.007331229280680418
+hard_needles,4,80004,full,none,fp16,1.0,1.0,1.0,0,0.0,3,code,0.14,True,0.009604017250239849
+hard_needles,4,80004,full,none,fp16,1.0,1.0,1.0,0,0.0,4,code,0.15,True,0.002431238302960992
+hard_needles,4,80004,full,none,fp16,1.0,1.0,1.0,0,0.0,5,code,0.2,True,0.0037488583475351334
+hard_needles,4,80004,full,none,fp16,1.0,1.0,1.0,0,0.0,6,city,0.33,True,0.007417069748044014
+hard_needles,4,80004,full,none,fp16,1.0,1.0,1.0,0,0.0,7,color,0.39,True,0.008691485039889812
+hard_needles,4,80004,full,none,fp16,1.0,1.0,1.0,0,0.0,8,color,0.5,True,0.022196339443325996
+hard_needles,4,80004,full,none,fp16,1.0,1.0,1.0,0,0.0,9,city,0.52,True,0.16157852113246918
+hard_needles,4,80004,full,none,fp16,1.0,1.0,1.0,0,0.0,10,code,0.52,True,0.006755342241376638
+hard_needles,4,80004,full,none,fp16,1.0,1.0,1.0,0,0.0,11,color,0.59,True,0.004556306172162294
+hard_needles,4,80004,full,none,fp16,1.0,1.0,1.0,0,0.0,12,color,0.6,True,0.0007124310359358788
+hard_needles,4,80004,full,none,fp16,1.0,1.0,1.0,0,0.0,13,code,0.69,True,0.00835856981575489
+hard_needles,4,80004,full,none,fp16,1.0,1.0,1.0,0,0.0,14,city,0.86,True,0.005791717208921909

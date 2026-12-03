@@ -1,0 +1,6 @@
+type,gold,pred,ok,dataset,seed,doc
+2hop,Fair Trade Services, Fair Trade Services,True,musique,120073,73
+3hop,February 1989, The troops of the country blamed for the stagnation and failure,False,musique,120073,73
+3hop,five, up to five games per year,True,musique,120073,73
+3hop,the Politburo, In his speech on the UN conference in 196,False,musique,120073,73
+2hop,Sunni, Sunni Hanafi,True,musique,120073,73

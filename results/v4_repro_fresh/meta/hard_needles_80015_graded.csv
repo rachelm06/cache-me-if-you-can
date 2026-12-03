@@ -1,0 +1,17 @@
+type,gold,pred,ok,dataset,seed,doc
+code,80124, 80124.,True,hard_needles,80015,15
+city,Porto, Leeds.,False,hard_needles,80015,15
+city,Hanoi, Hanoi.,True,hard_needles,80015,15
+city,Hanoi, Hanoi.,True,hard_needles,80015,15
+color,cobalt, cobalt.,True,hard_needles,80015,15
+city,Kyoto, Kyoto.,True,hard_needles,80015,15
+color,olive, olive.,True,hard_needles,80015,15
+code,55465, 55465.,True,hard_needles,80015,15
+color,coral, coral.,True,hard_needles,80015,15
+color,scarlet, scarlet.,True,hard_needles,80015,15
+code,00972, 00972.,True,hard_needles,80015,15
+color,indigo, indigo.,True,hard_needles,80015,15
+color,lavender, lavender.,True,hard_needles,80015,15
+city,Kyoto, Kyoto.,True,hard_needles,80015,15
+code,44759, 44759.,True,hard_needles,80015,15
+color,crimson, crimson.,True,hard_needles,80015,15

@@ -1,0 +1,17 @@
+type,gold,pred,ok,dataset,seed,doc
+color,indigo, indigo.,True,needles,70033,33
+city,Leeds, Leeds.,True,needles,70033,33
+code,18754, 18754.,True,needles,70033,33
+color,coral, coral.,True,needles,70033,33
+code,72037, 72037.,True,needles,70033,33
+code,86312, 86312.,True,needles,70033,33
+city,Turin, Turin.,True,needles,70033,33
+code,52909, 52909.,True,needles,70033,33
+code,27328, 27328.,True,needles,70033,33
+city,Dakar, Dakar.,True,needles,70033,33
+city,Hanoi, Hanoi.,True,needles,70033,33
+color,turquoise, turquoise.,True,needles,70033,33
+city,Hanoi, Hanoi.,True,needles,70033,33
+color,turquoise, turquoise.,True,needles,70033,33
+code,74525, 74525.,True,needles,70033,33
+color,magenta, magenta.,True,needles,70033,33

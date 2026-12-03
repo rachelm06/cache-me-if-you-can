@@ -1,0 +1,8 @@
+type,gold,pred,ok,dataset,seed,doc
+3hop,about 400 years, More than two and a half centuries.,False,musique,120159,159
+3hop,the Politburo, Mao Zedong,False,musique,120159,159
+2hop,1898 and 1959, Nottingham Forest became the first team to win the FA Cup via,False,musique,120159,159
+2hop,September 2013," Firefox's version was first made available on the ""Aur",False,musique,120159,159
+2hop,Santa Barbara County, Santa Barbara County,True,musique,120159,159
+2hop,1786, 1786,True,musique,120159,159
+2hop,"October 3, 2018"," October 3, 2018",True,musique,120159,159

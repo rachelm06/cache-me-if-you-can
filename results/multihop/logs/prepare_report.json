@@ -1,0 +1,93 @@
+{
+ "run": "multihop",
+ "config_hash": "65e6d6b8e53cf55f",
+ "roster": 48,
+ "sanity": "passed",
+ "rd_curves": [
+  [
+   1.0,
+   0.0976177230477333,
+   0.0038238477427512407,
+   1.427767983841477e-05,
+   0.0
+  ],
+  [
+   1.0,
+   0.19728192687034607,
+   0.007685082498937845,
+   2.8587553970282897e-05,
+   0.0
+  ]
+ ],
+ "fixed_split_budgets": [
+  0.02,
+  0.035,
+  0.05,
+  0.075,
+  0.1,
+  0.125,
+  0.15,
+  0.1875,
+  0.25,
+  0.3125
+ ],
+ "kvpress_availability": {
+  "DuoAttention": "skipped: no published retrieval-head pattern for this model",
+  "Fast KVzip": "not checked (OfflineModeIsEnabled)",
+  "KVzap": "not checked (OfflineModeIsEnabled)"
+ },
+ "noise_floor": {
+  "batch8_b": {
+   "flips": 0,
+   "flags": 288,
+   "agreement": 1.0
+  },
+  "batch16": {
+   "flips": 0,
+   "flags": 288,
+   "agreement": 1.0
+  }
+ },
+ "per_unit_secs": 0.054547774295012154,
+ "first_pass_secs": 4.847170352935791,
+ "projection": [
+  {
+   "tier": 1,
+   "dataset": "hotpotqa",
+   "docs": 80,
+   "candidates": 120,
+   "gpu_hours": 0.34
+  },
+  {
+   "tier": 1,
+   "dataset": "musique",
+   "docs": 160,
+   "candidates": 240,
+   "gpu_hours": 0.67
+  }
+ ],
+ "memory_gaps": {
+  "uniform/fp16": 0.00022952403962309825,
+  "uniform/int4": 6.946122251749731e-05,
+  "uniform/int2": 3.9260690988168756e-05,
+  "global/fp16": 3.451489317643497e-06,
+  "global/int4": 1.0785904117627254e-06,
+  "global/int2": 7.76585096468746e-07,
+  "pyramid/int2": 2.5028455844969266e-05,
+  "pyramid/int4": 3.91109528951189e-05,
+  "head-chosen/mixed": 0.03697786374522971,
+  "head-chosen equal layers/mixed": 0.06409119500158258,
+  "head split/int2": 2.019206453029304e-05,
+  "head split/int4": 3.882988614141436e-05,
+  "fixed split/int2": 2.3428074084896888e-05,
+  "fixed split/int4": 3.920879685727352e-05,
+  "rd/mixed": 0.0003888318434404625
+ },
+ "under_budget": [
+  "learned/head-chosen equal layers/mixed at 0.15: memory 0.1421, kept 0.502",
+  "learned/head-chosen equal layers/mixed at 0.1875: memory 0.1711, kept 0.591",
+  "learned/head-chosen equal layers/mixed at 0.25: memory 0.2130, kept 0.692",
+  "learned/head-chosen/mixed at 0.3125: memory 0.2755, kept 0.800",
+  "learned/head-chosen equal layers/mixed at 0.3125: memory 0.2484, kept 0.769"
+ ]
+}

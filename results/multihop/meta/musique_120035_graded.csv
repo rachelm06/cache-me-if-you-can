@@ -1,0 +1,9 @@
+type,gold,pred,ok,dataset,seed,doc
+2hop,1216, Henry III,False,musique,120035,35
+2hop,Philip Mountbatten, King Xerxes I of Persia,False,musique,120035,35
+2hop,Benny Beaver, William J. Ripple is a Distinguished Professor of Ecology at,False,musique,120035,35
+2hop,Diana DeGarmo, Ace Young,False,musique,120035,35
+3hop,January 2015, The Republicans picked up 55 seats to win majority control,False,musique,120035,35
+4hop,Rio Linda, Higashiomi,False,musique,120035,35
+2hop,Eddie Argos, Eddie Argos,True,musique,120035,35
+3hop,the country of India, Hindu,False,musique,120035,35

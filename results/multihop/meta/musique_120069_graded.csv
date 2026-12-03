@@ -1,0 +1,9 @@
+type,gold,pred,ok,dataset,seed,doc
+2hop,"75,000 to 100,000"," 75,000 to 100",True,musique,120069,69
+2hop,John D. Loudermilk, Norah Jones,False,musique,120069,69
+2hop,Martin Marietta, Martin Marietta,True,musique,120069,69
+4hop,Pristina, Belgrade,False,musique,120069,69
+3hop,GDR, GDR,True,musique,120069,69
+2hop,American Academy of Dramatic Arts, New York City,True,musique,120069,69
+4hop,2016, 1992 Summer Olympics,False,musique,120069,69
+3hop,the 2010 election, Republicans regained control of the chamber they had lost in the ,False,musique,120069,69

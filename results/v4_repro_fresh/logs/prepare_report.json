@@ -1,0 +1,150 @@
+{
+ "run": "v4_repro_fresh",
+ "config_hash": "81b0fd8eb9fabbfb",
+ "roster": 48,
+ "sanity": "passed",
+ "rd_curves": [
+  [
+   1.0,
+   0.0976177230477333,
+   0.0038238477427512407,
+   1.427767983841477e-05,
+   0.0
+  ],
+  [
+   1.0,
+   0.19728192687034607,
+   0.007685082498937845,
+   2.8587553970282897e-05,
+   0.0
+  ]
+ ],
+ "fixed_split_budgets": [
+  0.02,
+  0.035,
+  0.05,
+  0.075,
+  0.1,
+  0.125,
+  0.15,
+  0.1875,
+  0.25,
+  0.3125
+ ],
+ "kvpress_availability": {
+  "DuoAttention": "skipped: no published retrieval-head pattern for this model",
+  "Fast KVzip": "not checked (OfflineModeIsEnabled)",
+  "KVzap": "not checked (OfflineModeIsEnabled)"
+ },
+ "heads_vs_reference": [
+  {
+   "dataset": "squad",
+   "seed": 50000,
+   "learned_max_abs": 1.6582372188568115,
+   "learned_rank_corr": 0.9998069944976247,
+   "utilities_max_abs": 0.6829745769500732,
+   "utilities_corr": 0.9999771952799302
+  },
+  {
+   "dataset": "squad",
+   "seed": 50001,
+   "learned_max_abs": 0.7357547879219055,
+   "learned_rank_corr": 0.9998496739902022,
+   "utilities_max_abs": 0.17921406030654907,
+   "utilities_corr": 0.9999886881899824
+  },
+  {
+   "dataset": "needles",
+   "seed": 70000,
+   "learned_max_abs": 0.34095293283462524,
+   "learned_rank_corr": 0.9998824678900319,
+   "utilities_max_abs": 0.14308583736419678,
+   "utilities_corr": 0.9999875504153123
+  },
+  {
+   "dataset": "needles",
+   "seed": 70001,
+   "learned_max_abs": 0.46164876222610474,
+   "learned_rank_corr": 0.9999074893996626,
+   "utilities_max_abs": 0.28887179493904114,
+   "utilities_corr": 0.9999850526616862
+  },
+  {
+   "dataset": "hard_needles",
+   "seed": 80000,
+   "learned_max_abs": 0.20388352870941162,
+   "learned_rank_corr": 0.9998862028905916,
+   "utilities_max_abs": 0.11008530855178833,
+   "utilities_corr": 0.999987344514904
+  },
+  {
+   "dataset": "hard_needles",
+   "seed": 80001,
+   "learned_max_abs": 0.14220041036605835,
+   "learned_rank_corr": 0.9999034009336064,
+   "utilities_max_abs": 0.07723687589168549,
+   "utilities_corr": 0.999988248396251
+  }
+ ],
+ "noise_floor": {
+  "batch8_b": {
+   "flips": 0,
+   "flags": 1152,
+   "agreement": 1.0
+  },
+  "batch16": {
+   "flips": 10,
+   "flags": 1152,
+   "agreement": 0.9913194444444444
+  }
+ },
+ "per_unit_secs": 0.09493627399206161,
+ "first_pass_secs": 6.115203380584717,
+ "projection": [
+  {
+   "tier": 1,
+   "dataset": "squad",
+   "docs": 40,
+   "candidates": 40,
+   "gpu_hours": 0.22
+  },
+  {
+   "tier": 1,
+   "dataset": "needles",
+   "docs": 40,
+   "candidates": 40,
+   "gpu_hours": 0.22
+  },
+  {
+   "tier": 1,
+   "dataset": "hard_needles",
+   "docs": 40,
+   "candidates": 40,
+   "gpu_hours": 0.22
+  }
+ ],
+ "memory_gaps": {
+  "uniform/fp16": 0.00022095215649303723,
+  "uniform/int4": 7.070469007777747e-05,
+  "uniform/int2": 3.8298373792128304e-05,
+  "global/fp16": 3.3668900037142624e-06,
+  "global/int4": 9.995454698513706e-07,
+  "global/int2": 6.523349382198118e-07,
+  "pyramid/int2": 2.2746574519075247e-05,
+  "pyramid/int4": 3.8530636537532914e-05,
+  "head-chosen/mixed": 0.042752662533553976,
+  "head-chosen equal layers/mixed": 0.06820976048981894,
+  "head split/int2": 2.0664793869643733e-05,
+  "head split/int4": 2.946105840322122e-05,
+  "fixed split/int2": 2.2242827893651645e-05,
+  "fixed split/int4": 3.8661294505470956e-05,
+  "rd/mixed": 0.0004699836495404286
+ },
+ "under_budget": [
+  "learned/head-chosen equal layers/mixed at 0.15: memory 0.1399, kept 0.492",
+  "learned/head-chosen equal layers/mixed at 0.1875: memory 0.1687, kept 0.581",
+  "learned/head-chosen equal layers/mixed at 0.25: memory 0.2098, kept 0.681",
+  "learned/head-chosen/mixed at 0.3125: memory 0.2697, kept 0.787",
+  "learned/head-chosen equal layers/mixed at 0.3125: memory 0.2443, kept 0.758"
+ ]
+}

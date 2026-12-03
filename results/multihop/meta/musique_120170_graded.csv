@@ -1,0 +1,6 @@
+type,gold,pred,ok,dataset,seed,doc
+4hop,Green Bay, Brown County,False,musique,120170,170
+3hop,South Central Coast, Quebec,False,musique,120170,170
+2hop,74th, 74th in the Top 200 World,True,musique,120170,170
+3hop,the Politburo, Truman,False,musique,120170,170
+4hop,Mario Andretti, Indianapolis,False,musique,120170,170

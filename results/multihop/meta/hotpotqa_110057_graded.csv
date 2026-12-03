@@ -1,0 +1,12 @@
+type,gold,pred,ok,dataset,seed,doc
+bridge,Tampa, Tampa,True,hotpotqa,110057,57
+bridge,Philadelphia, Philadelphia,True,hotpotqa,110057,57
+bridge,Canadian, Canadian,True,hotpotqa,110057,57
+bridge,Mitchell Block and Michael Sarnoski, Steve Tisch,False,hotpotqa,110057,57
+bridge,Hertz, Sixt,False,hotpotqa,110057,57
+bridge,Regional Rural Bank, Regional Rural Bank,True,hotpotqa,110057,57
+bridge,Philadelphia, Philadelphia,True,hotpotqa,110057,57
+bridge,Rivington Moor, Dean Mills Reservoir is on the slopes of the hill located,False,hotpotqa,110057,57
+bridge,Václav Havel Airport, Václav Havel Airport Prague,True,hotpotqa,110057,57
+bridge,politician," ""Khilona""",False,hotpotqa,110057,57
+bridge,Franc Roddam, Pete Townshend,False,hotpotqa,110057,57

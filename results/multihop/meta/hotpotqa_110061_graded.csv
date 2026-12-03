@@ -1,0 +1,12 @@
+type,gold,pred,ok,dataset,seed,doc
+bridge,Big Machine Records, Taylor Swift,False,hotpotqa,110061,61
+bridge,"Helsinki, Finland"," Helsinki, Finland",True,hotpotqa,110061,61
+bridge,Bulgaria, Bulgaria,True,hotpotqa,110061,61
+bridge,Koninklijke Ahold N.V., Albert Heijn merged with Delhaize Group.,False,hotpotqa,110061,61
+bridge,The State of Nevada, The State of Nevada assisted in bond financing.,True,hotpotqa,110061,61
+bridge,Kal Ho Naa Ho, Kal Ho Naa Ho,True,hotpotqa,110061,61
+bridge,Alan Tudyk, Russell Crowe,False,hotpotqa,110061,61
+comparison,Mimosa, Mimosa,True,hotpotqa,110061,61
+bridge,Lord Byron, George Gordon Byron,False,hotpotqa,110061,61
+bridge,lieutenant general, Lieutenant General,True,hotpotqa,110061,61
+bridge,"August 11, 1946"," John Conlee, born August 11, 1",False,hotpotqa,110061,61

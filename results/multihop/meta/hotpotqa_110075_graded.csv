@@ -1,0 +1,13 @@
+type,gold,pred,ok,dataset,seed,doc
+bridge,"""Complex"" magazine", Ecko Unlimited,False,hotpotqa,110075,75
+comparison,film, Film industry,True,hotpotqa,110075,75
+bridge,Mandarin Airlines, Mandarin Airlines,True,hotpotqa,110075,75
+bridge,2016, 2016,True,hotpotqa,110075,75
+bridge,Conscription, requiring only men to register for the draft,False,hotpotqa,110075,75
+bridge,Ang Lee," Heath Ledger was in the movie Brokeback Mountain, directed",False,hotpotqa,110075,75
+comparison,South Dakota v. Dole, Rogers v. Okin,False,hotpotqa,110075,75
+bridge,U.S. Bancorp, U.S. Bancorp,True,hotpotqa,110075,75
+bridge,Salzkammergut, Salzkammergut,True,hotpotqa,110075,75
+comparison,Chantal Claret, Chantal Claret is older than Max Green.,True,hotpotqa,110075,75
+bridge,Rensselaer County, New York County,False,hotpotqa,110075,75
+bridge,Victoria Peak, Victoria Peak,True,hotpotqa,110075,75

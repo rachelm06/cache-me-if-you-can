@@ -1,0 +1,6 @@
+type,gold,pred,ok,dataset,seed,doc
+4hop,2013," Santa Monica, California",False,musique,120083,83
+4hop,Saxony-Anhalt, Wittenberg (district),False,musique,120083,83
+3hop,1981, 1985,False,musique,120083,83
+2hop,Lena Olin, Stig Olin,True,musique,120083,83
+3hop,about 400 years, 1998,False,musique,120083,83

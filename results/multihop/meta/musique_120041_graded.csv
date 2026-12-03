@@ -1,0 +1,7 @@
+type,gold,pred,ok,dataset,seed,doc
+2hop,James Howard Meredith, James Meredith,True,musique,120041,41
+2hop,Hancock County," Greenfield, Indiana",False,musique,120041,41
+2hop,1216, 1245 and 1253,False,musique,120041,41
+3hop,1952, Marchese Camillo Serafini from the foundation of,False,musique,120041,41
+4hop,1932, The region immediately north of the region where Israel is located and,False,musique,120041,41
+2hop,John Kukuzelis, John Kukuzelis introduced a system of notation widely,True,musique,120041,41

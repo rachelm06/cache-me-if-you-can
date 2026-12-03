@@ -1,0 +1,11 @@
+type,gold,pred,ok,dataset,seed,doc
+bridge,Juilliard School, Juilliard School,True,hotpotqa,110033,33
+bridge,Wembley, Wembley Stadium,True,hotpotqa,110033,33
+bridge,Marktown, Marktown,True,hotpotqa,110033,33
+bridge,Patriots Day, Patriots Day,True,hotpotqa,110033,33
+bridge,multiple awards," Television series, police sitcom, drama film",False,hotpotqa,110033,33
+comparison,building, office building,True,hotpotqa,110033,33
+comparison,James Stanley Brakhage, Stan Brakhage,False,hotpotqa,110033,33
+bridge,Mercury Seven, Mercury Seven astronaut Alan Shepard,True,hotpotqa,110033,33
+bridge,dinosaur, The silhouette of a large green dinosaur.,True,hotpotqa,110033,33
+bridge,2009, The Imaginarium of Doctor Parnassus,False,hotpotqa,110033,33

@@ -1,0 +1,17 @@
+type,gold,pred,ok,dataset,seed,doc
+squad,The isolated subdivision, Brookhaven,False,squad,50032,32
+squad,380 years, 380 years,True,squad,50032,32
+squad,steady growth, steady growth,True,squad,50032,32
+squad,E. W. Scripps Company, The E. W. Scripps Company,True,squad,50032,32
+squad,Wahhabi/Salafi jihadist extremist militant, Wahhabi/Salafi jihadist extremist militant group,True,squad,50032,32
+squad,"100,000"," 100,000",True,squad,50032,32
+squad,1.4 times normal, 30 kPa (1.4 times normal),True,squad,50032,32
+squad,phagolysosome, Phagolysosome,True,squad,50032,32
+squad,April 20," April 20, Kennedy sent a memo to Vice President",True,squad,50032,32
+squad,Victoria Department of Education, The Victoria Department of Education,True,squad,50032,32
+squad,Apollo 8, Apollo 8,True,squad,50032,32
+squad,proteins, FtsZ1 and FtsZ2 assemble into fil,False,squad,50032,32
+squad,12, 12 research institutes,True,squad,50032,32
+squad,complex silicates," silicon, aluminum, iron, calcium carbonate",False,squad,50032,32
+squad,"833,500"," 833,500",True,squad,50032,32
+squad,nolo contendere, nolo contendere,True,squad,50032,32

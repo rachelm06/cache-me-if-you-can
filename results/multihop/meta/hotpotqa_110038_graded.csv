@@ -1,0 +1,10 @@
+type,gold,pred,ok,dataset,seed,doc
+bridge,Suffolk," Holbrook, Holtsville and Farmingville, as",False,hotpotqa,110038,38
+comparison,Fun and Fancy Free, Fun and Fancy Free,True,hotpotqa,110038,38
+bridge,Valhalla Highlands Historic District, Greater Newport Rural Historic District,False,hotpotqa,110038,38
+bridge,Boston Celtics," Marcus Morris, now plays for the Boston Celtics.",True,hotpotqa,110038,38
+bridge,"November 1, 2000", The Simpsons' twelfth season originally aired between November 2,False,hotpotqa,110038,38
+bridge,1864, 1836,False,hotpotqa,110038,38
+bridge,"""Dr. Death"" Steve Williams", Steve Williams,True,hotpotqa,110038,38
+bridge,the sixth and ninth centuries, The Romance languages of Slovenia evolved from Vulgar Latin between the,False,hotpotqa,110038,38
+comparison,flowering plants, flowering plants,True,hotpotqa,110038,38

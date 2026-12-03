@@ -1,0 +1,8 @@
+type,gold,pred,ok,dataset,seed,doc
+3hop,"October 7, 2008", The Real Housewives of Atlanta (RHOA) premiered,False,musique,120090,90
+3hop,6 million," 227,258",False,musique,120090,90
+4hop,the first Sunday in April, New Zealand Daylight Time (NZDT) is 1,False,musique,120090,90
+3hop,1952, 3 June 1963,False,musique,120090,90
+3hop,the 2010 election, Republicans gained control of the chamber they had lost in the ,False,musique,120090,90
+4hop,Presque Isle County, Wayne County,False,musique,120090,90
+3hop,Casa Loma, Casa Loma,True,musique,120090,90

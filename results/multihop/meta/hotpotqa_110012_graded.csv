@@ -1,0 +1,12 @@
+type,gold,pred,ok,dataset,seed,doc
+bridge,Kurt Vonnegut, Kurt Vonnegut,True,hotpotqa,110012,12
+bridge,Wal-Mart Canada Corp., Wal-Mart Canada,True,hotpotqa,110012,12
+bridge,Russia, Sergey Sirotkin,False,hotpotqa,110012,12
+bridge,"August 10, 1933", Joey Hawthorne,False,hotpotqa,110012,12
+bridge,Take That, Take That,True,hotpotqa,110012,12
+bridge,Len Wiseman, Doyle Brunson,False,hotpotqa,110012,12
+bridge,Isla de Xativa, Isla de Xativa,True,hotpotqa,110012,12
+bridge,Towards the Sun," ""Four Minute Warning""",False,hotpotqa,110012,12
+bridge,United Arab Emirates, Freetown,False,hotpotqa,110012,12
+bridge,a body of water, Landsman Kill,False,hotpotqa,110012,12
+bridge,Paper Trail," ""Paper Trail""",True,hotpotqa,110012,12

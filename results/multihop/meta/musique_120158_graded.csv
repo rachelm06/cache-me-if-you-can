@@ -1,0 +1,7 @@
+type,gold,pred,ok,dataset,seed,doc
+2hop,"""Archibald, certainly not!"""," ""Archibald, certainly not!""",True,musique,120158,158
+3hop,March Constitution of Poland, Dissolution of the Soviet Union,False,musique,120158,158
+3hop,built in the 15th century, 15th century,True,musique,120158,158
+2hop,Maria Shriver, Arnold Schwarzenegger,False,musique,120158,158
+3hop,Soviet flag," On February 26, 1989,",False,musique,120158,158
+3hop,"Sea, Air, and Land"," Destroyer, NC",False,musique,120158,158

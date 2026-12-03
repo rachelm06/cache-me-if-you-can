@@ -1,0 +1,17 @@
+type,gold,pred,ok,dataset,seed,doc
+color,maroon, maroon.,True,hard_needles,80033,33
+color,indigo, indigo.,True,hard_needles,80033,33
+code,02025, 02025.,True,hard_needles,80033,33
+code,21424, 21424.,True,hard_needles,80033,33
+color,crimson, crimson.,True,hard_needles,80033,33
+city,Malmo, Malmo.,True,hard_needles,80033,33
+city,Porto, Porto.,True,hard_needles,80033,33
+city,Denver, Denver.,True,hard_needles,80033,33
+color,ochre, ochre.,True,hard_needles,80033,33
+city,Seoul, Seoul.,True,hard_needles,80033,33
+code,11994, 11994.,True,hard_needles,80033,33
+color,magenta, magenta.,True,hard_needles,80033,33
+code,62110, 62110.,True,hard_needles,80033,33
+color,lavender, lavender.,True,hard_needles,80033,33
+city,Cusco, Cusco.,True,hard_needles,80033,33
+code,61267, 61267.,True,hard_needles,80033,33

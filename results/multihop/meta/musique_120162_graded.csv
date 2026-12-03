@@ -1,0 +1,7 @@
+type,gold,pred,ok,dataset,seed,doc
+2hop,100, 100,True,musique,120162,162
+4hop,Green Bay, Olsztyn,False,musique,120162,162
+2hop,Fort Davis," Fort Davis, Texas",True,musique,120162,162
+2hop,Peace Corps, George Packer,False,musique,120162,162
+3hop,the country of India, Hindu,False,musique,120162,162
+3hop,1981, 1973,False,musique,120162,162

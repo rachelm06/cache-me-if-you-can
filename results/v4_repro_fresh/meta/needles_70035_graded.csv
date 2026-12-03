@@ -1,0 +1,17 @@
+type,gold,pred,ok,dataset,seed,doc
+city,Lisbon, Lisbon.,True,needles,70035,35
+code,73352, 73352.,True,needles,70035,35
+color,charcoal, charcoal.,True,needles,70035,35
+city,Cusco, Cusco.,True,needles,70035,35
+city,Seoul, Seoul.,True,needles,70035,35
+city,Lisbon, Lisbon.,True,needles,70035,35
+color,mustard, mustard.,True,needles,70035,35
+code,25339, 25339.,True,needles,70035,35
+city,Porto, Porto.,True,needles,70035,35
+code,25714, 25714.,True,needles,70035,35
+code,00521, 00521.,True,needles,70035,35
+color,crimson, crimson.,True,needles,70035,35
+code,38937, 38937.,True,needles,70035,35
+color,mustard, mustard.,True,needles,70035,35
+color,amber, amber.,True,needles,70035,35
+code,28343, 28343.,True,needles,70035,35

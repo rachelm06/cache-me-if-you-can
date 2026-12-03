@@ -1,0 +1,8 @@
+type,gold,pred,ok,dataset,seed,doc
+2hop,Amy Poehler, Will Arnett,False,musique,120143,143
+3hop,"Sea, Air, and Land", SEALs,False,musique,120143,143
+2hop,Bell County, Falls County,True,musique,120143,143
+4hop,about 400 years, 21 miles (34 km),False,musique,120143,143
+2hop,Tom Hood, Thomas Hood,True,musique,120143,143
+3hop,New York Yankees, New York Yankees,True,musique,120143,143
+2hop,Hewlett Packard, Hewlett-Packard,True,musique,120143,143

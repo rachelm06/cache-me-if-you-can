@@ -1,0 +1,17 @@
+type,gold,pred,ok,dataset,seed,doc
+squad,Chur," Near Chur, the Alpine Rhine makes a distinctive turn",True,squad,50009,9
+squad,BBC, The BBC was given the highlights of most of the matches.,True,squad,50009,9
+squad,Besançon Hugues, Besançon Hugues,True,squad,50009,9
+squad,Renmin University, Renmin University's campus,True,squad,50009,9
+squad,unknown, The degree to which these flags retain their original colors remains unknown,True,squad,50009,9
+squad,Fred Silverman, Fred Silverman,True,squad,50009,9
+squad,1997, 1997,True,squad,50009,9
+squad,Satyagraha, Satyagraha,True,squad,50009,9
+squad,productivity gap, Inequality,False,squad,50009,9
+squad,internal combustion engines, Electric motors,False,squad,50009,9
+squad,William Smith, William Smith,True,squad,50009,9
+squad,April 1970, April 1970,True,squad,50009,9
+squad,1973, Skylab was launched in 1973.,True,squad,50009,9
+squad,at elevated partial pressures, Partial pressures more than 50 kilopascals (,False,squad,50009,9
+squad,the Gaussian integers Z[i], The Gaussian integers Z[i],True,squad,50009,9
+squad,fast forwarding of accessed content, Fast forwarding of accessed content.,True,squad,50009,9

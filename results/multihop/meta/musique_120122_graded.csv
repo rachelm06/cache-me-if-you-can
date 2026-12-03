@@ -1,0 +1,10 @@
+type,gold,pred,ok,dataset,seed,doc
+2hop,30% to 65%, 65% to 150%,True,musique,120122,122
+2hop,Chen Zheng, Chen Zheng and Chen Yuanguang,True,musique,120122,122
+2hop,15 February 1942, 1347 and 1350,False,musique,120122,122
+3hop,Toronto Coach Terminal, Toronto Coach Terminal,True,musique,120122,122
+3hop,Toronto Coach Terminal, Charlotte,False,musique,120122,122
+2hop,Josh McDowell, Blaise Pascal,False,musique,120122,122
+2hop,sports league, Major League Lacrosse,True,musique,120122,122
+2hop,Johan Remkes, Johan Remkes,True,musique,120122,122
+3hop,Toronto Coach Terminal, Toronto,True,musique,120122,122

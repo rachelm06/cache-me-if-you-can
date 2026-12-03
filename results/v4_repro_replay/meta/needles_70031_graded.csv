@@ -1,0 +1,17 @@
+type,gold,pred,ok,dataset,seed,doc
+color,indigo, indigo.,True,needles,70031,31
+city,Bergen, Bergen.,True,needles,70031,31
+color,lavender, lavender.,True,needles,70031,31
+city,Porto, Porto.,True,needles,70031,31
+code,28905, 28905.,True,needles,70031,31
+city,Nairobi, Nairobi.,True,needles,70031,31
+color,magenta, magenta.,True,needles,70031,31
+code,88543, 88543.,True,needles,70031,31
+code,37815, 37815.,True,needles,70031,31
+color,charcoal, charcoal.,True,needles,70031,31
+code,35190, 35190.,True,needles,70031,31
+color,violet, violet.,True,needles,70031,31
+code,11083, 11083.,True,needles,70031,31
+city,Porto, Porto.,True,needles,70031,31
+city,Porto, Porto.,True,needles,70031,31
+code,50039, 50039.,True,needles,70031,31

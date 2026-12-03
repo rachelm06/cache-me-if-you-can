@@ -1,0 +1,7 @@
+type,gold,pred,ok,dataset,seed,doc
+3hop,1 December 2010, 1960-61,False,musique,120008,8
+3hop,Oriole Records., CBS,False,musique,120008,8
+3hop,"Thursday, March 29", 12 October 1988,False,musique,120008,8
+3hop,five, up to five games per year,True,musique,120008,8
+2hop,1848, 1857,False,musique,120008,8
+2hop,John D. Loudermilk, John D. Loudermilk,True,musique,120008,8

@@ -1,0 +1,17 @@
+type,gold,pred,ok,dataset,seed,doc
+code,99846, 99846.,True,needles,70003,3
+code,21910, 21910.,True,needles,70003,3
+color,ochre, ochre.,True,needles,70003,3
+code,41768, 41768.,True,needles,70003,3
+code,34723, 34723.,True,needles,70003,3
+code,12216, 12216.,True,needles,70003,3
+city,Ghent, Ghent.,True,needles,70003,3
+color,salmon, salmon.,True,needles,70003,3
+city,Tunis, Tunis.,True,needles,70003,3
+city,Porto, Porto.,True,needles,70003,3
+code,36111, 36111.,True,needles,70003,3
+color,olive, olive.,True,needles,70003,3
+city,Nairobi, Nairobi.,True,needles,70003,3
+city,Dublin, Dublin.,True,needles,70003,3
+color,beige, beige.,True,needles,70003,3
+color,charcoal, charcoal.,True,needles,70003,3

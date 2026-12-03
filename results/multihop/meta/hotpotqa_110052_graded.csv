@@ -1,0 +1,12 @@
+type,gold,pred,ok,dataset,seed,doc
+bridge,English-language, Italian,False,hotpotqa,110052,52
+bridge,"August 21, 1995", Rocket Rods closed permanently in September 2000,False,hotpotqa,110052,52
+bridge,South African, South African cricketer,True,hotpotqa,110052,52
+bridge,England, England,True,hotpotqa,110052,52
+bridge,You Can Be a Star," ""American Idol""",False,hotpotqa,110052,52
+comparison,Keisuke Kuwata, Keisuke Kuwata is younger than Moya Brennan,True,hotpotqa,110052,52
+bridge,Purdue University, Dwyane Wade,False,hotpotqa,110052,52
+bridge,George Cayley, Sir George Cayley,True,hotpotqa,110052,52
+comparison,Costa, Steve Denton began playing at the age of five.,False,hotpotqa,110052,52
+comparison,Adventist World, Adventist World,True,hotpotqa,110052,52
+bridge,"January 19, 1962", Jeff Van Gundy,False,hotpotqa,110052,52

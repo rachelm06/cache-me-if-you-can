@@ -1,0 +1,8 @@
+type,gold,pred,ok,dataset,seed,doc
+2hop,al-Razi, The theological interpretation championed by those such as al-Razi,True,musique,120067,67
+3hop,the country of India, Hindu,False,musique,120067,67
+2hop,10-year, 10-year bilateral pact,True,musique,120067,67
+4hop,"Thursday, March 29", The 2011 season,False,musique,120067,67
+3hop,built in the 15th century, 15th century,True,musique,120067,67
+2hop,Het Scheur, The Nieuwe Waterweg (New Waterway),False,musique,120067,67
+2hop,5am, 5am to 1am each day of the week,True,musique,120067,67

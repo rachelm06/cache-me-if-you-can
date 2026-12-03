@@ -1,0 +1,10 @@
+type,gold,pred,ok,dataset,seed,doc
+2hop,in the fourth season, Pam and Jim get together in the season's 4th,False,musique,120085,85
+2hop,a Western District uniformed officer, Bobby Brown,False,musique,120085,85
+2hop,"October 4, 2017"," October 4, 2017",True,musique,120085,85
+3hop,1984, Oregon,False,musique,120085,85
+2hop,Vito Corleone, Robert De Niro,False,musique,120085,85
+2hop,11 September 1962, Mauro Scocco (born 11 September 1,False,musique,120085,85
+2hop,11 September 1962, Mauro Scocco,False,musique,120085,85
+2hop,Walt Disney, Walt Disney,True,musique,120085,85
+4hop,1930," The Arabian Peninsula was created before the modern era, which divided",False,musique,120085,85

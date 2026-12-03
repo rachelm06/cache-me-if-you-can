@@ -1,0 +1,9 @@
+type,gold,pred,ok,dataset,seed,doc
+2hop,18th, 18th century,True,musique,120156,156
+2hop,Rockland County," Montebello, New York",True,musique,120156,156
+3hop,Casa Loma, Casa Loma,True,musique,120156,156
+3hop,Warner Music Group, Warner Bros. Records,False,musique,120156,156
+2hop,Association for Computing Machinery, ACM,True,musique,120156,156
+2hop,Greg Oden, Greg Oden,True,musique,120156,156
+2hop,1786, Warren Hastings,False,musique,120156,156
+3hop,January 2015, The New York Times provided a comparative summary of the features of,False,musique,120156,156

@@ -1,0 +1,5 @@
+type,gold,pred,ok,dataset,seed,doc
+4hop,Presque Isle County, Benton County,False,musique,120100,100
+2hop,Robert Oppenheimer, Robert Oppenheimer,True,musique,120100,100
+4hop,Saxony-Anhalt, Wittenberg,False,musique,120100,100
+4hop,Treaty of Paris, Treaty of Paris (1783),True,musique,120100,100

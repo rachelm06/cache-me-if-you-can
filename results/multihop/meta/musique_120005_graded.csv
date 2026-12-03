@@ -1,0 +1,9 @@
+type,gold,pred,ok,dataset,seed,doc
+2hop,Garson Kanin, Jeff Gourson,False,musique,120005,5
+3hop,1952, 22 February 2001,False,musique,120005,5
+2hop,Bombardier Inc., Bombardier Aerospace,True,musique,120005,5
+2hop,Hollywood Records, Disney Records,True,musique,120005,5
+4hop,Saxony-Anhalt, Berlin,False,musique,120005,5
+2hop,1738, 1929,False,musique,120005,5
+2hop,Sherry Boucher, George Peppard,False,musique,120005,5
+4hop,third-largest, San Diego,False,musique,120005,5

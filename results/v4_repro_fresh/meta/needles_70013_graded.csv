@@ -1,0 +1,17 @@
+type,gold,pred,ok,dataset,seed,doc
+code,10223, 10223.,True,needles,70013,13
+city,Dublin, Dublin.,True,needles,70013,13
+code,00512, 00512.,True,needles,70013,13
+color,maroon, maroon.,True,needles,70013,13
+city,Ghent, Ghent.,True,needles,70013,13
+color,salmon, salmon.,True,needles,70013,13
+city,Bergen, Bergen.,True,needles,70013,13
+color,cobalt, cobalt.,True,needles,70013,13
+code,75483, 75483.,True,needles,70013,13
+color,lavender, lavender.,True,needles,70013,13
+city,Dublin, Dublin.,True,needles,70013,13
+code,52489, 52489.,True,needles,70013,13
+city,Nairobi, Nairobi.,True,needles,70013,13
+code,07610, 07610.,True,needles,70013,13
+color,cobalt, cobalt.,True,needles,70013,13
+code,08243, 08243.,True,needles,70013,13

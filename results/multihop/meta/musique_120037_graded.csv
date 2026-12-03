@@ -1,0 +1,7 @@
+type,gold,pred,ok,dataset,seed,doc
+3hop,22, 25 times,False,musique,120037,37
+2hop,CFJC-TV in Kamloops, CFJC,False,musique,120037,37
+2hop,Marie de' Medici, Anne of Austria,False,musique,120037,37
+3hop,Ko Phi Phi Leh, Ko Phi Phi Leh,True,musique,120037,37
+2hop,Fred O'Bannion, Ben Affleck,False,musique,120037,37
+2hop,Chiang Hsiao-wu, Hsiao-wen,False,musique,120037,37

@@ -1,0 +1,7 @@
+type,gold,pred,ok,dataset,seed,doc
+2hop,Matthew Lawrence, Joey Lawrence,True,musique,120077,77
+3hop,Khawlah bint Ja'far, Fatimah,True,musique,120077,77
+3hop,11 February 1929, 1959,False,musique,120077,77
+3hop,1981, 2012,False,musique,120077,77
+2hop,323 BC, The image of Alexander the Great was also an important artistic theme,False,musique,120077,77
+2hop,429 Records, 429 Records,True,musique,120077,77

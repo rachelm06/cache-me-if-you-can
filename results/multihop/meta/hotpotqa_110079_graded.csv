@@ -1,0 +1,13 @@
+type,gold,pred,ok,dataset,seed,doc
+bridge,London Coliseum, The London Coliseum,True,hotpotqa,110079,79
+bridge,Martin O'Malley, Martin O'Malley,True,hotpotqa,110079,79
+bridge,Laysan, Laysan,True,hotpotqa,110079,79
+comparison,The Whitewater Canal, Washington City Canal,False,hotpotqa,110079,79
+bridge,International Association of Athletics Federations, The International Amateur Radio Union,False,hotpotqa,110079,79
+bridge,Graham Payn, Noël Coward,False,hotpotqa,110079,79
+bridge,Araminta Ross, Harriet Tubman,False,hotpotqa,110079,79
+bridge,Ann, Bacha,False,hotpotqa,110079,79
+bridge,largest country, Saint Petersburg,False,hotpotqa,110079,79
+comparison,public use airport, general aviation,False,hotpotqa,110079,79
+bridge,Cartoon Network, Courage the Cowardly Dog,False,hotpotqa,110079,79
+bridge,homebrewer, Flying Fish Brewing Company,False,hotpotqa,110079,79

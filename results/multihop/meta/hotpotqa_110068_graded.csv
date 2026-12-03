@@ -1,0 +1,12 @@
+type,gold,pred,ok,dataset,seed,doc
+bridge,Austria, Italy,False,hotpotqa,110068,68
+bridge,"276,170 inhabitants"," 276,170",True,hotpotqa,110068,68
+bridge,Charles Eugène, Charles Nungesser,True,hotpotqa,110068,68
+bridge,Rawhide, Clint Eastwood,False,hotpotqa,110068,68
+bridge,Revolution Studios, Premium Picture Productions,False,hotpotqa,110068,68
+comparison,Strange Synergy, Strange Synergy,True,hotpotqa,110068,68
+bridge,World Health Organization, Gro Harlem Brundtland,False,hotpotqa,110068,68
+bridge,Daniel Craig, Brian Bosworth,False,hotpotqa,110068,68
+bridge,1959," The Second City was founded on December 16, ",False,hotpotqa,110068,68
+bridge,Steven Selling, Steven Selling,True,hotpotqa,110068,68
+bridge,Zenne, Zenne valley,True,hotpotqa,110068,68

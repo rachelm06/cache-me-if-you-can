@@ -1,0 +1,17 @@
+type,gold,pred,ok,dataset,seed,doc
+squad,Gerhard. Lessing, Franz Pieper,False,squad,50029,29
+squad,norm gets smaller, The norm gets smaller.,True,squad,50029,29
+squad,applied, The applied force.,True,squad,50029,29
+squad,Joy, Poppet valve gears,False,squad,50029,29
+squad,carbon dioxide, Carbon dioxide (CO2),True,squad,50029,29
+squad,solid economic growth," Solid economic growth, increased foreign investment, and funding from the",True,squad,50029,29
+squad,Fresno, Fresno,True,squad,50029,29
+squad,1957, 1957,True,squad,50029,29
+squad,Guilt implies wrong-doing," Pleading not guilty sends a message of, ""Guilt",False,squad,50029,29
+squad,equality, Health problems were lower in countries like Japan and Finland and states,False,squad,50029,29
+squad,mesoglea, mesoglea,True,squad,50029,29
+squad,creates immunological memory," Adaptive immunity creates immunological memory, leading to enhanced responses to",True,squad,50029,29
+squad,Competition amongst workers, Competition amongst employers tends to drive up wages due to the nature,False,squad,50029,29
+squad,Voters outside the city limits, Voters outside the city limits rejected annexation plans in six refer,True,squad,50029,29
+squad,Song, Song dynasty and the Yuan dynasty,True,squad,50029,29
+squad,electronic consoles on their desks, Each MSP has a unique access card with a microchip which,False,squad,50029,29

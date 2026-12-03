@@ -1,0 +1,14 @@
+type,gold,pred,ok,dataset,seed,doc
+bridge,8 miles, 20 mi northwest,False,hotpotqa,110049,49
+bridge,four operas, 8,False,hotpotqa,110049,49
+bridge,Tsavo East National Park, Tsavo East National Park,True,hotpotqa,110049,49
+bridge,Europop," ""Blue (Da Ba Dee)""",False,hotpotqa,110049,49
+bridge,"books, films and other media", The Red Baron in popular culture,False,hotpotqa,110049,49
+bridge,Lawrence of Arabia, Thomas Edward Lawrence,False,hotpotqa,110049,49
+bridge,1990, 1990,True,hotpotqa,110049,49
+bridge,Cooking, Tui Flower: pioneering New Zealand food writer. Julia Child,False,hotpotqa,110049,49
+comparison,Brown University," University of California, Berkeley",False,hotpotqa,110049,49
+bridge,Las Vegas Strip in Paradise," Las Vegas, Nevada",True,hotpotqa,110049,49
+bridge,1000 Elm Street," 1000 Elm Street, Manchester, New Hampshire",True,hotpotqa,110049,49
+bridge,Fifty Pills," ""Fifty Pills""",True,hotpotqa,110049,49
+bridge,Steve Jobs, Both are American actresses.,False,hotpotqa,110049,49

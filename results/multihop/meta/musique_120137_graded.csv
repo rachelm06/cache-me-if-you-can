@@ -1,0 +1,7 @@
+type,gold,pred,ok,dataset,seed,doc
+4hop,1932, 1986,False,musique,120137,137
+4hop,1930, The Kingdom of Saudi Arabia was founded in 193,False,musique,120137,137
+2hop,Simon Farnaby, James Trainer,False,musique,120137,137
+2hop,Helen Pitts Douglass, Frederick Douglass,False,musique,120137,137
+4hop,1989, 1989,True,musique,120137,137
+2hop,Crockett County, Pecos County,True,musique,120137,137

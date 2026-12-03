@@ -1,0 +1,17 @@
+type,gold,pred,ok,dataset,seed,doc
+squad,President, President,True,squad,50013,13
+squad,Dale Chihuly, Dale Chihuly,True,squad,50013,13
+squad,1599, 1599,True,squad,50013,13
+squad,Prussia, Prussia,True,squad,50013,13
+squad,less than $1.25 a day, 17.7% of Kenyans lived on,False,squad,50013,13
+squad,a report," The Ear Institute at the University College London and Widex,",False,squad,50013,13
+squad,undermining the communist ideology, undermining the communist ideology,True,squad,50013,13
+squad,.6-million-year-old, 1.6-million-year-old,True,squad,50013,13
+squad,constant flooding, To counteract the constant flooding and strong sedimentation in the,True,squad,50013,13
+squad,foot of the mast, at the foot of the mast,True,squad,50013,13
+squad,the Conservative, Conservative,True,squad,50013,13
+squad,bounding, bounding,True,squad,50013,13
+squad,eight, eight,True,squad,50013,13
+squad,destructive, Much more destructive,True,squad,50013,13
+squad,two, two,True,squad,50013,13
+squad,African-American, African-American students,True,squad,50013,13

@@ -1,0 +1,7 @@
+type,gold,pred,ok,dataset,seed,doc
+3hop,about 400 years, 333 BC,False,musique,120150,150
+2hop,92 percent, Ashkenazi Jews,False,musique,120150,150
+2hop,Maricopa County," Carefree, Arizona",False,musique,120150,150
+2hop,Colin Firth, Colin Firth,True,musique,120150,150
+4hop,"August 3, 1769", Santa Monica was long inhabited by the Tongva people.,False,musique,120150,150
+3hop,the country of India, Hindu,False,musique,120150,150

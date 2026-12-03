@@ -1,0 +1,8 @@
+type,gold,pred,ok,dataset,seed,doc
+2hop,Doctor De Soto, Doctor De Soto,True,musique,120011,11
+2hop,Thomas Bach, Thomas Bach,True,musique,120011,11
+3hop,the Politburo, Korea was invaded by the People's Republic of China.,False,musique,120011,11
+2hop,Monmouth County, Vermont,False,musique,120011,11
+2hop,17.037 square miles, 17.037 square miles (44,True,musique,120011,11
+3hop,Francisco Guterres, Susilo Bambang Yudhoyono,False,musique,120011,11
+2hop,15 February 1942, The Royal Dutch Shell oil refineries at nearby Pladju,False,musique,120011,11

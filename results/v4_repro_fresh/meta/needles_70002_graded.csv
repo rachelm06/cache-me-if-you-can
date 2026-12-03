@@ -1,0 +1,17 @@
+type,gold,pred,ok,dataset,seed,doc
+color,ochre, ochre.,True,needles,70002,2
+code,50067, 50067.,True,needles,70002,2
+city,Prague, Prague.,True,needles,70002,2
+city,Malmo, Malmo.,True,needles,70002,2
+code,51829, 51829.,True,needles,70002,2
+color,maroon, maroon.,True,needles,70002,2
+city,Prague, Prague.,True,needles,70002,2
+color,mustard, mustard.,True,needles,70002,2
+code,01992, 01992.,True,needles,70002,2
+code,23352, 23352.,True,needles,70002,2
+color,coral, violet.,False,needles,70002,2
+color,violet, violet.,True,needles,70002,2
+city,Krakow, Krakow.,True,needles,70002,2
+code,79292, 79292.,True,needles,70002,2
+code,74377, 74377.,True,needles,70002,2
+city,Graz, Graz.,True,needles,70002,2

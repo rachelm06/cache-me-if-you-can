@@ -1,0 +1,7 @@
+type,gold,pred,ok,dataset,seed,doc
+2hop,Claudia Wells, Michael J. Fox,False,musique,120045,45
+3hop,Treaty of Paris, Treaty of Paris after the Revolution,True,musique,120045,45
+3hop,Warner Music Group, Warner Bros. Records,False,musique,120045,45
+2hop,Jennifer Connelly, Michael J. Fox,False,musique,120045,45
+4hop,Mario Andretti, Mario Andretti,True,musique,120045,45
+4hop,1839," Minneapolis lies on both banks of the Mississippi River, just north",False,musique,120045,45

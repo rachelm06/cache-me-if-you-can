@@ -1,0 +1,11 @@
+type,gold,pred,ok,dataset,seed,doc
+bridge,Peter Nowalk, ABC Studios,False,hotpotqa,110056,56
+bridge,"16,116"," 16,116",True,hotpotqa,110056,56
+bridge,the Simpson family, Troy McClure,False,hotpotqa,110056,56
+bridge,25 April, November 2016,False,hotpotqa,110056,56
+bridge,Deftones, Deftones,True,hotpotqa,110056,56
+bridge,CBS Corporation, CBS,True,hotpotqa,110056,56
+comparison,director," Sarah Price is a filmmaker, and Rob Schneider is an actor",False,hotpotqa,110056,56
+comparison,Mosè in Egitto, Mosè in Egitto has 3 acts.,True,hotpotqa,110056,56
+bridge,Brooklyn, The Wannabe,False,hotpotqa,110056,56
+bridge,"Heywood ""Woody"" Allen", Woody Allen,True,hotpotqa,110056,56

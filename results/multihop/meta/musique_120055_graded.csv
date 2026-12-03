@@ -1,0 +1,10 @@
+type,gold,pred,ok,dataset,seed,doc
+2hop,1986, Burroughs bought Sperry for $4. 8,False,musique,120055,55
+2hop,74th, 74th in the Top 200 World,True,musique,120055,55
+2hop,Thaba Putsoa, Lesotho,False,musique,120055,55
+2hop,Philip Mountbatten, Elizabeth II,False,musique,120055,55
+2hop,551-600, 74th,False,musique,120055,55
+3hop,1948, 1922,False,musique,120055,55
+2hop,River Thames, Thames River,True,musique,120055,55
+3hop,Warner Music Group, Warner Bros. Records,False,musique,120055,55
+2hop,Harold Stanley, Morgan Stanley,True,musique,120055,55

@@ -1,0 +1,7 @@
+type,gold,pred,ok,dataset,seed,doc
+2hop,Meghan McCain, John McCain,True,musique,120105,105
+2hop,Tracy McConnell, The Mother,True,musique,120105,105
+4hop,1932, The Kingdom of Saudi Arabia was founded in 193,False,musique,120105,105
+4hop,University of South Carolina, Columbia University; 10,False,musique,120105,105
+4hop,Pete Rose, Pete Rose,True,musique,120105,105
+2hop,Vitor Constâncio, Vitor Constâncio,True,musique,120105,105

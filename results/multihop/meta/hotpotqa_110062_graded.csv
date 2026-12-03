@@ -1,0 +1,13 @@
+type,gold,pred,ok,dataset,seed,doc
+bridge,Flaw, Flaw,True,hotpotqa,110062,62
+bridge,Archie Andrews, Archie Andrews,True,hotpotqa,110062,62
+bridge,Douglas Jackson, Barbara Niven,False,hotpotqa,110062,62
+bridge,1978, 1978,True,hotpotqa,110062,62
+bridge,Afghanistan, modern Afghanistan,True,hotpotqa,110062,62
+bridge,ten years of probation, 10 years of probation,True,hotpotqa,110062,62
+bridge,PPG Paints Arena," PPG Paints Arena in Pittsburgh, Pennsylvania.",True,hotpotqa,110062,62
+bridge,Dutch, Netherlands,False,hotpotqa,110062,62
+bridge,"September 8, 2017", Current Mood,False,hotpotqa,110062,62
+comparison,Wolfgang Becker, Wolfgang Becker,True,hotpotqa,110062,62
+bridge,England, England,True,hotpotqa,110062,62
+bridge,"December 31, 2015"," December 31, 2015",True,hotpotqa,110062,62

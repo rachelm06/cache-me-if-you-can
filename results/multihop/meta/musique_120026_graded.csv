@@ -1,0 +1,8 @@
+type,gold,pred,ok,dataset,seed,doc
+4hop,Katharina von Bora, Martin Luther,False,musique,120026,26
+3hop,1970s, New Orleans elected its first black mayor in the 19,False,musique,120026,26
+4hop,26," The Chicago Cubs franchise has won 21 games twice,",False,musique,120026,26
+3hop,Casa Loma, Forest Acres,False,musique,120026,26
+4hop,Richland County, Richland County,True,musique,120026,26
+2hop,Snapper Foster, David Hasselhoff,False,musique,120026,26
+3hop,Casa Loma, Rococo - era France,False,musique,120026,26

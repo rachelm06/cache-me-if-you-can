@@ -1,0 +1,17 @@
+type,gold,pred,ok,dataset,seed,doc
+code,10701, 10701.,True,needles,70009,9
+city,Prague, Prague.,True,needles,70009,9
+city,Leeds, Leeds.,True,needles,70009,9
+city,Bergen, Bergen.,True,needles,70009,9
+color,maroon, maroon.,True,needles,70009,9
+color,magenta, magenta.,True,needles,70009,9
+color,magenta, magenta.,True,needles,70009,9
+code,78179, 78179.,True,needles,70009,9
+code,56362, 56362.,True,needles,70009,9
+city,Perth, Perth.,True,needles,70009,9
+city,Hanoi, Hanoi.,True,needles,70009,9
+code,63625, 63625.,True,needles,70009,9
+color,emerald, emerald.,True,needles,70009,9
+color,charcoal, charcoal.,True,needles,70009,9
+code,95021, 95021.,True,needles,70009,9
+code,02885, 02885.,True,needles,70009,9

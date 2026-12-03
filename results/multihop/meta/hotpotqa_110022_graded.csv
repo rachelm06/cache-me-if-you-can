@@ -1,0 +1,10 @@
+type,gold,pred,ok,dataset,seed,doc
+bridge,two Golden Globe Awards, 2,False,hotpotqa,110022,22
+bridge,128 pages, 128 pages,True,hotpotqa,110022,22
+bridge,Eleanor of Aquitaine, Henry II of England married Eleanor of Aquitaine.,True,hotpotqa,110022,22
+bridge,Intelligent Design, The Design Inference,True,hotpotqa,110022,22
+bridge,Madam C. J. Walker, Madam C. J. Walker Medal,True,hotpotqa,110022,22
+bridge,Seoul, South Korea,False,hotpotqa,110022,22
+bridge,Richmond, Richmond,True,hotpotqa,110022,22
+bridge,"Lee County, Mississippi", Pontotoc,False,hotpotqa,110022,22
+bridge,Henry Moseley, Henry Gwyn Jeffreys Moseley,True,hotpotqa,110022,22

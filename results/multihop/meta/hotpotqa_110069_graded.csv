@@ -1,0 +1,12 @@
+type,gold,pred,ok,dataset,seed,doc
+bridge,"16,825"," 16,825",True,hotpotqa,110069,69
+bridge,Protestantism, Lutheranism,False,hotpotqa,110069,69
+bridge,Tonde Burin, Taeko Ikeda,False,hotpotqa,110069,69
+bridge,The Frost Report, John Cleese got his start on The Frost Report.,True,hotpotqa,110069,69
+bridge,Australian Supercars Championship, Australian Supercars Championship,True,hotpotqa,110069,69
+bridge,originated in the United Kingdom., Monty Python,False,hotpotqa,110069,69
+bridge,Minnesota, Minnesota,True,hotpotqa,110069,69
+bridge,Dubai International Stadium, Dubai International Cricket Stadium,True,hotpotqa,110069,69
+bridge,Stroh's, Stroh's beer,True,hotpotqa,110069,69
+bridge,Emilia Fox, Emilia Fox,True,hotpotqa,110069,69
+bridge,1945, Roy Rogers and his third wife starred in a film directed by,False,hotpotqa,110069,69

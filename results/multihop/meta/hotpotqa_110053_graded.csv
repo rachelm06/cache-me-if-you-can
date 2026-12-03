@@ -1,0 +1,11 @@
+type,gold,pred,ok,dataset,seed,doc
+bridge,England, John Alexander: England,True,hotpotqa,110053,53
+bridge,Missouri, Carrie Coon plays Margo Dunne in a 2,False,hotpotqa,110053,53
+bridge,50 JJB Sports Fitness Clubs, 50 JJB Sports Fitness Clubs and the attached retail,True,hotpotqa,110053,53
+bridge,1885, Keith Murdoch,False,hotpotqa,110053,53
+bridge,Australian, Australia,False,hotpotqa,110053,53
+bridge,EBSCO Information Services, EBSCO Information Services,True,hotpotqa,110053,53
+bridge,Andy García, Laurence Fishburne,False,hotpotqa,110053,53
+bridge,"Wollongong, Australia"," Thirroul, New South Wales",False,hotpotqa,110053,53
+bridge,Clark County," Paradise, Nevada",False,hotpotqa,110053,53
+bridge,Preston," Harris Museum, Harris Institute or Art School, Harris Technical School",False,hotpotqa,110053,53

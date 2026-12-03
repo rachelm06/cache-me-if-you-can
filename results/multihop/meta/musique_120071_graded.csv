@@ -1,0 +1,7 @@
+type,gold,pred,ok,dataset,seed,doc
+2hop,Mount Laurel Township, Alice Paul,False,musique,120071,71
+3hop,Pristina, Belgrade,False,musique,120071,71
+2hop,modern-day Italians, Italians,True,musique,120071,71
+3hop,Toronto Coach Terminal, The Toronto Coach Terminal,True,musique,120071,71
+3hop,Francisco Guterres, Francisco Guterres,True,musique,120071,71
+2hop,Derrty Entertainment, Roxy Recordings,False,musique,120071,71

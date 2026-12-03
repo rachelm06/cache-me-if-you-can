@@ -1,0 +1,17 @@
+type,gold,pred,ok,dataset,seed,doc
+city,Bergen, Bergen.,True,hard_needles,80007,7
+color,ivory, ivory.,True,hard_needles,80007,7
+code,39657, 39657.,True,hard_needles,80007,7
+city,Porto, Porto.,True,hard_needles,80007,7
+color,turquoise, turquoise.,True,hard_needles,80007,7
+code,87914, 87914.,True,hard_needles,80007,7
+color,indigo, indigo.,True,hard_needles,80007,7
+color,charcoal, charcoal.,True,hard_needles,80007,7
+code,20840, 20840.,True,hard_needles,80007,7
+color,maroon, maroon.,True,hard_needles,80007,7
+city,Prague, Prague.,True,hard_needles,80007,7
+color,maroon, maroon.,True,hard_needles,80007,7
+city,Bergen, Bergen.,True,hard_needles,80007,7
+code,42126, 42126.,True,hard_needles,80007,7
+code,38063, 38063.,True,hard_needles,80007,7
+color,turquoise, turquoise.,True,hard_needles,80007,7

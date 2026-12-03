@@ -1,0 +1,12 @@
+type,gold,pred,ok,dataset,seed,doc
+bridge,"October 5, 1930", Harry Emerson Fosdick was called to serve as pastor,False,hotpotqa,110077,77
+bridge,"March 9, 1961", Mike Leach (American football coach): Michael Charles Leach,False,hotpotqa,110077,77
+comparison,The The, The The,False,hotpotqa,110077,77
+bridge,tenure, Texas Tech Red Raiders football team,False,hotpotqa,110077,77
+bridge,4, 4,True,hotpotqa,110077,77
+bridge,Australia, Australia,True,hotpotqa,110077,77
+bridge,Captain Cook's Landing Place, Captain Cook's Landing Place,True,hotpotqa,110077,77
+bridge,Hohenstaufen, House of Hohenstaufen,True,hotpotqa,110077,77
+bridge,Thored, Ælfgifu of York,False,hotpotqa,110077,77
+bridge,4th, Type 10,False,hotpotqa,110077,77
+bridge,Hugh Dowding, Hugh Dowding,True,hotpotqa,110077,77

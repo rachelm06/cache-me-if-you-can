@@ -1,0 +1,13 @@
+type,gold,pred,ok,dataset,seed,doc
+bridge,Kevin Peter Hall, Kevin Peter Hall,True,hotpotqa,110020,20
+comparison,Candlelight Red, The Telescopes,False,hotpotqa,110020,20
+comparison,Werner Herzog Eats His Shoe, Life After People,False,hotpotqa,110020,20
+comparison,plants, Both Tabernaemontana and Crinum are flowering,False,hotpotqa,110020,20
+bridge,1972, Sandy Koufax,False,hotpotqa,110020,20
+comparison,Muzzle, Muzzle,True,hotpotqa,110020,20
+bridge,12 mi southeast of Rome, Alba Longa,False,hotpotqa,110020,20
+bridge,business district, Historic business district,True,hotpotqa,110020,20
+bridge,YouTube, ArsenalFanTV,False,hotpotqa,110020,20
+bridge,novelty songs, Dr. Demento,False,hotpotqa,110020,20
+comparison,Splendor, Splendor,True,hotpotqa,110020,20
+comparison,Pagliacci, Pagliacci,True,hotpotqa,110020,20

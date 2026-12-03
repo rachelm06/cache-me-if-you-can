@@ -1,0 +1,10 @@
+type,gold,pred,ok,dataset,seed,doc
+bridge,Big 12, Big 12 Conference,True,hotpotqa,110018,18
+bridge,June 2003, 2007,False,hotpotqa,110018,18
+bridge,leg injury, Joel Embiid was not available due to a leg injury.,True,hotpotqa,110018,18
+bridge,cat, The three stories are connected only by the presence of a traveling,False,hotpotqa,110018,18
+bridge,Violet, Sarah Vowell,False,hotpotqa,110018,18
+bridge,"Perth, Western Australia"," Perth, Western Australia",True,hotpotqa,110018,18
+comparison,712 5th Avenue, 712 Fifth Avenue is taller.,True,hotpotqa,110018,18
+bridge,Charlie Murphy, Ike Barinholtz,False,hotpotqa,110018,18
+bridge,Urijah Christopher Faber, Urijah Faber,True,hotpotqa,110018,18

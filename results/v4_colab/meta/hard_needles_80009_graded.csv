@@ -1,0 +1,17 @@
+type,gold,pred,ok,dataset,seed,doc
+color,coral, coral.,True,hard_needles,80009,9
+code,93840, 93840.,True,hard_needles,80009,9
+city,Kyoto, Kyoto.,True,hard_needles,80009,9
+color,turquoise, turquoise.,True,hard_needles,80009,9
+city,Austin, Nairobi.,False,hard_needles,80009,9
+city,Seoul, Seoul.,True,hard_needles,80009,9
+city,Tunis, Tunis.,True,hard_needles,80009,9
+color,charcoal, charcoal.,True,hard_needles,80009,9
+color,violet, violet.,True,hard_needles,80009,9
+color,crimson, crimson.,True,hard_needles,80009,9
+color,scarlet, scarlet.,True,hard_needles,80009,9
+color,crimson, crimson.,True,hard_needles,80009,9
+city,Austin, Austin.,True,hard_needles,80009,9
+color,ivory, ivory.,True,hard_needles,80009,9
+city,Hanoi, Hanoi.,True,hard_needles,80009,9
+color,emerald, emerald.,True,hard_needles,80009,9

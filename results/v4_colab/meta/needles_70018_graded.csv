@@ -1,0 +1,17 @@
+type,gold,pred,ok,dataset,seed,doc
+code,42123, 42123.,True,needles,70018,18
+city,Cusco, Cusco.,True,needles,70018,18
+color,coral, coral.,True,needles,70018,18
+city,Nairobi, Nairobi.,True,needles,70018,18
+city,Denver, Denver.,True,needles,70018,18
+color,beige, beige.,True,needles,70018,18
+color,coral, coral.,True,needles,70018,18
+city,Cusco, Cusco.,True,needles,70018,18
+code,73491, 73491.,True,needles,70018,18
+color,ivory, ivory.,True,needles,70018,18
+code,23572, 23572.,True,needles,70018,18
+city,Hanoi, Hanoi.,True,needles,70018,18
+code,81482, 81482.,True,needles,70018,18
+color,emerald, emerald.,True,needles,70018,18
+code,82464, 82464.,True,needles,70018,18
+code,09849, 09849.,True,needles,70018,18

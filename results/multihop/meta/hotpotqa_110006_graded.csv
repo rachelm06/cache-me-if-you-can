@@ -1,0 +1,10 @@
+type,gold,pred,ok,dataset,seed,doc
+bridge,Johnny D. Bright, Mike Pringle,False,hotpotqa,110006,6
+bridge,Clement Richard Attlee, Clement Attlee,True,hotpotqa,110006,6
+comparison,The Agronomist, The Agronomist,True,hotpotqa,110006,6
+bridge,1898, 1898,True,hotpotqa,110006,6
+bridge,"September 13, 1994", Ready to Die,False,hotpotqa,110006,6
+bridge,"February 26, 1948"," November 4, 1994",False,hotpotqa,110006,6
+bridge,American, Annemarie Moser-Pröll,False,hotpotqa,110006,6
+bridge,Ariel Ramírez, Ariel Ramirez,True,hotpotqa,110006,6
+bridge,Plies," Algernod Lanier Washington, better known as Plies",True,hotpotqa,110006,6

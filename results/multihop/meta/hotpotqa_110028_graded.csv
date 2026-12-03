@@ -1,0 +1,13 @@
+type,gold,pred,ok,dataset,seed,doc
+bridge,Levittown," Levittown, New York",True,hotpotqa,110028,28
+comparison,Walt Disney Productions, Walt Disney Productions,True,hotpotqa,110028,28
+bridge,Viglen, Viglen,True,hotpotqa,110028,28
+comparison,Laurus, Liriodendron has more species.,False,hotpotqa,110028,28
+bridge,1959, Hugh Laurie,False,hotpotqa,110028,28
+bridge,"La Scala, Milan", La Scala,True,hotpotqa,110028,28
+comparison,Paul Hindemith, Paul Hindemith lived longer.,True,hotpotqa,110028,28
+bridge,pro-Confederate, Quantrill's Raiders,False,hotpotqa,110028,28
+bridge,16 March 1987, 1988,False,hotpotqa,110028,28
+comparison,John H. Garabedian, John Garabedian,True,hotpotqa,110028,28
+bridge,Czech Republic, Austria,False,hotpotqa,110028,28
+bridge,post–World War II, Theatre of the Absurd,False,hotpotqa,110028,28

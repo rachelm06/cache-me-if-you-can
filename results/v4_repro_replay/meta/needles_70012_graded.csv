@@ -1,0 +1,17 @@
+type,gold,pred,ok,dataset,seed,doc
+city,Leeds, Leeds.,True,needles,70012,12
+city,Nairobi, Nairobi.,True,needles,70012,12
+code,15610, 15610.,True,needles,70012,12
+code,60855, 60855.,True,needles,70012,12
+color,indigo, indigo.,True,needles,70012,12
+city,Tunis, Tunis.,True,needles,70012,12
+color,cobalt, cobalt.,True,needles,70012,12
+color,teal, teal.,True,needles,70012,12
+color,magenta, magenta.,True,needles,70012,12
+color,ochre, ochre.,True,needles,70012,12
+code,64539, 64539.,True,needles,70012,12
+code,12635, 12635.,True,needles,70012,12
+city,Porto, Porto.,True,needles,70012,12
+code,18730, 18730.,True,needles,70012,12
+city,Hanoi, Hanoi.,True,needles,70012,12
+code,73762, 73762.,True,needles,70012,12

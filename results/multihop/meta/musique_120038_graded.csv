@@ -1,0 +1,9 @@
+type,gold,pred,ok,dataset,seed,doc
+2hop,38, 10,False,musique,120038,38
+3hop,Walter Sabo, Cristine Phoebe,False,musique,120038,38
+3hop,Casa Loma, Knobs region of Kentucky,False,musique,120038,38
+3hop,New York City FC, New York Cosmos,True,musique,120038,38
+2hop,U.S. Marshal Rooster Cogburn, John Wayne,False,musique,120038,38
+3hop,"1,400 years"," Islam arrived 1,400 years ago in Z",True,musique,120038,38
+2hop,Sydney Harbour, Werribee,False,musique,120038,38
+2hop,Benny Beaver, Memorial Union (MU) is the student activity center at Oregon,False,musique,120038,38

@@ -1,0 +1,17 @@
+type,gold,pred,ok,dataset,seed,doc
+code,64743, 64743.,True,hard_needles,80018,18
+color,mustard, mustard.,True,hard_needles,80018,18
+color,scarlet, scarlet.,True,hard_needles,80018,18
+color,ivory, ivory.,True,hard_needles,80018,18
+code,12070, 12070.,True,hard_needles,80018,18
+city,Dublin, Dublin.,True,hard_needles,80018,18
+color,beige, beige.,True,hard_needles,80018,18
+color,cobalt, cobalt.,True,hard_needles,80018,18
+code,97653, 97653.,True,hard_needles,80018,18
+city,Prague, Prague.,True,hard_needles,80018,18
+city,Porto, Porto.,True,hard_needles,80018,18
+code,52912, 52912.,True,hard_needles,80018,18
+code,06863, 06863.,True,hard_needles,80018,18
+city,Malmo, Malmo.,True,hard_needles,80018,18
+color,mustard, mustard.,True,hard_needles,80018,18
+code,70449, 70449.,True,hard_needles,80018,18

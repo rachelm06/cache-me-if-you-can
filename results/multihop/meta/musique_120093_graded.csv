@@ -1,0 +1,5 @@
+type,gold,pred,ok,dataset,seed,doc
+4hop,Saxony-Anhalt, Wittenberg (district),False,musique,120093,93
+4hop,1932, The region immediately north of the region home to Israel and the,False,musique,120093,93
+3hop,the Mississippi River Delta, Mississippi River,True,musique,120093,93
+2hop,United Kingdom and Prussia," Switzerland, Austria, Germany",False,musique,120093,93

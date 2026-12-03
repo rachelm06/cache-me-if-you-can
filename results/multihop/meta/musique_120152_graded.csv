@@ -1,0 +1,11 @@
+type,gold,pred,ok,dataset,seed,doc
+2hop,Royal Borough of Greenwich, Greenwich,True,musique,120152,152
+2hop,Clifton College, London,False,musique,120152,152
+2hop,Queen dowager Clarisse Renaldi, Anne Hathaway,False,musique,120152,152
+2hop,sports league, Sports league ranking,True,musique,120152,152
+2hop,Benny Beaver, Corny Rooster,False,musique,120152,152
+2hop,Lyons' death in 1939, Lyons' death in 1939 saw Robert Men,True,musique,120152,152
+2hop,Martin Marietta, Glenn L. Martin Company,False,musique,120152,152
+4hop,2013, Santa Monica,False,musique,120152,152
+2hop,International Tennis Federation, Fed Cup,False,musique,120152,152
+3hop,22, 1466,False,musique,120152,152

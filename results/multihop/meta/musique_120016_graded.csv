@@ -1,0 +1,9 @@
+type,gold,pred,ok,dataset,seed,doc
+2hop,"March 11, 2011"," May 25, 2013",False,musique,120016,16
+2hop,Hamadan," Balkh, Khwarezm, Gorgan, Rey,",False,musique,120016,16
+2hop,northeastern Africa, Nile,False,musique,120016,16
+2hop,1848," November 6, 1861",False,musique,120016,16
+2hop,13 August 1896," May 3, 2008",False,musique,120016,16
+2hop,Charles University, Ernst Mach,False,musique,120016,16
+3hop,upper 40s–lower 50s °F, 23 °C (73 °F),False,musique,120016,16
+3hop,for the conclave in Rome, He left Venice for the conclave in Rome.,True,musique,120016,16

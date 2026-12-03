@@ -1,0 +1,8 @@
+type,gold,pred,ok,dataset,seed,doc
+2hop,Apple Corps, Apple Records,True,musique,120048,48
+4hop,2016, 1992,False,musique,120048,48
+2hop,a communist government," North Korean, Chinese and Soviet forces.",False,musique,120048,48
+4hop,75% of the world's teak, Teak,False,musique,120048,48
+3hop,South Central Coast, Sa Thầy is a rural district of Kon Tum Province,False,musique,120048,48
+2hop,Digital First Media, MediaNews Group,True,musique,120048,48
+3hop,January 2015, 1994 midterm elections,False,musique,120048,48

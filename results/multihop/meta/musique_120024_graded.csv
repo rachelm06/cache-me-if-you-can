@@ -1,0 +1,8 @@
+type,gold,pred,ok,dataset,seed,doc
+2hop,Rebecca Sugar, Joe Johnston and Jeff Liu,False,musique,120024,24
+2hop,48.8 percent, 45.5%,False,musique,120024,24
+3hop,"$59,039"," $59,039",True,musique,120024,24
+4hop,1932, The Persian Gulf,False,musique,120024,24
+3hop,Oriole Records., CBS,False,musique,120024,24
+2hop,Mr. Lawrence, Tom Kenny,False,musique,120024,24
+2hop,Northwestern Catalan and Valencian, Western Catalan,False,musique,120024,24

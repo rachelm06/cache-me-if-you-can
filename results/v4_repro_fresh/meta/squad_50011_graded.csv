@@ -1,0 +1,17 @@
+type,gold,pred,ok,dataset,seed,doc
+squad,Construction, Construction is one of the most dangerous occupations in the world.,True,squad,50011,11
+squad,Chevron, Apple,False,squad,50011,11
+squad,"""Formal imperialism""", Formal imperialism,True,squad,50011,11
+squad,"6,000 square kilometres"," More than 6,000 square kilometres (2",True,squad,50011,11
+squad,"around 300,000"," 300,000",True,squad,50011,11
+squad,more expensive, Australian private schools are more expensive than public schools.,True,squad,50011,11
+squad,force, force,True,squad,50011,11
+squad,Ealy, Ealy,True,squad,50011,11
+squad,magnitude, Equal in magnitude and opposite in direction.,True,squad,50011,11
+squad,"21,000"," 21,000 years",True,squad,50011,11
+squad,Paul Samuelson, Paul Samuelson,True,squad,50011,11
+squad,13, up to 13 years old,True,squad,50011,11
+squad,103 miles, 103 miles (166 km),True,squad,50011,11
+squad,an electrical exhibition, Walt Disney Presents,False,squad,50011,11
+squad,1844, 1844,True,squad,50011,11
+squad,licensed local pastor, Local pastors are not required to have advanced degrees but are required,False,squad,50011,11

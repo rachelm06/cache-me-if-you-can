@@ -1,0 +1,6 @@
+type,gold,pred,ok,dataset,seed,doc
+3hop,Francisco Guterres, Francisco Guterres,True,musique,120151,151
+2hop,1898 and 1959, 1969,False,musique,120151,151
+2hop,"Sir Robert Peel, 1st Baronet", Robert Peel,True,musique,120151,151
+2hop,551-600, 1st,False,musique,120151,151
+2hop,King Cheng of Zhou, Sir Robert Peel,False,musique,120151,151

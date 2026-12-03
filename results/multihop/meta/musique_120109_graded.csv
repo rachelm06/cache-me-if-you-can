@@ -1,0 +1,9 @@
+type,gold,pred,ok,dataset,seed,doc
+2hop,Apple Corps, Apple Records,True,musique,120109,109
+3hop,1984, Oregon abolished the death penalty through an overwhelming majority in a ,False,musique,120109,109
+3hop,January 2015, The Republicans regained the majority of the Senate in the 1,False,musique,120109,109
+4hop,2013, 2014,False,musique,120109,109
+2hop,New Renaissance Records, Capitol Records,False,musique,120109,109
+2hop,Aeson, Pelias,False,musique,120109,109
+2hop,1986, Unisys,False,musique,120109,109
+2hop,"1,438,159"," 1,244",False,musique,120109,109

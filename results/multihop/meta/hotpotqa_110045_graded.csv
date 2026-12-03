@@ -1,0 +1,13 @@
+type,gold,pred,ok,dataset,seed,doc
+bridge,bioelectromagnetics, bioelectricity,False,hotpotqa,110045,45
+bridge,Danish, Danish,True,hotpotqa,110045,45
+comparison,American Scientist, American Scientist,True,hotpotqa,110045,45
+bridge,over 600 stores, Spencer Gifts,False,hotpotqa,110045,45
+comparison,TV Guide, Nautilus,False,hotpotqa,110045,45
+bridge,Thriller, Thriller,True,hotpotqa,110045,45
+bridge,Big Machine Records, Taylor Swift,False,hotpotqa,110045,45
+bridge,Dutch, English,False,hotpotqa,110045,45
+comparison,William Michael Albert Broad, Billy Idol,False,hotpotqa,110045,45
+bridge,Murcia, Murcia,True,hotpotqa,110045,45
+bridge,"""Time""", David Brock,False,hotpotqa,110045,45
+bridge,Mineola, Mineola,True,hotpotqa,110045,45

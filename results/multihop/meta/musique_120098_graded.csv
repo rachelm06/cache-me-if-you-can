@@ -1,0 +1,9 @@
+type,gold,pred,ok,dataset,seed,doc
+2hop,International Federation of Association Football, FIFA,True,musique,120098,98
+3hop,Casa Loma, Casa Loma,True,musique,120098,98
+3hop,the Politburo," ""American aggression in the guise of the UN.""",False,musique,120098,98
+2hop,Johan Remkes," Since 2015, Alkmaar.",False,musique,120098,98
+3hop,11 February 1929, Vatican City,False,musique,120098,98
+2hop,Winter War, Finnish Navy,False,musique,120098,98
+4hop,Mario Andretti, Indianapolis.,False,musique,120098,98
+4hop,Mario Andretti, Mario Andretti,True,musique,120098,98

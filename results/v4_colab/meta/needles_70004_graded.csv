@@ -1,0 +1,17 @@
+type,gold,pred,ok,dataset,seed,doc
+code,75700, 75700.,True,needles,70004,4
+city,Tunis, Tunis.,True,needles,70004,4
+code,56974, 56974.,True,needles,70004,4
+code,54713, 54713.,True,needles,70004,4
+code,49138, 49138.,True,needles,70004,4
+city,Quito, Quito.,True,needles,70004,4
+city,Bergen, Bergen.,True,needles,70004,4
+code,45203, 45203.,True,needles,70004,4
+city,Malmo, Malmo.,True,needles,70004,4
+color,scarlet, scarlet.,True,needles,70004,4
+color,violet, indigo.,False,needles,70004,4
+color,indigo, indigo.,True,needles,70004,4
+color,crimson, crimson.,True,needles,70004,4
+color,lavender, lavender.,True,needles,70004,4
+city,Perth, Perth.,True,needles,70004,4
+code,60900, 60900.,True,needles,70004,4

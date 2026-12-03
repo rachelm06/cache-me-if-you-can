@@ -1,0 +1,11 @@
+type,gold,pred,ok,dataset,seed,doc
+comparison,screenwriter, Director,False,hotpotqa,110026,26
+bridge,Santa Fe, Clemens family owned several tracts of land in the area,False,hotpotqa,110026,26
+comparison,Laura's Star, Laura's Star,True,hotpotqa,110026,26
+bridge,iPhone 5, The iPhone 5,True,hotpotqa,110026,26
+bridge,1987, 1987,True,hotpotqa,110026,26
+bridge,1978, The Airline Deregulation Act of 197,False,hotpotqa,110026,26
+bridge,Swan Lake, Black Swan,True,hotpotqa,110026,26
+bridge,"1,800", Parker Brothers,False,hotpotqa,110026,26
+bridge,the North Atlantic Conference, North Atlantic Conference,True,hotpotqa,110026,26
+bridge,Kentucky Fried Chicken (KFC), Kentucky Fried Chicken (KFC),True,hotpotqa,110026,26

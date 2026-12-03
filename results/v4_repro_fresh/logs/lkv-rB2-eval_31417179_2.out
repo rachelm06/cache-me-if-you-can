@@ -1,0 +1,41 @@
+=== 2026-12-03T05:03:50-05:00 job=31451740 array=31417179_2 attempt=0 host=node3901 cmd=eval --shard 2/4 -c v4_repro_fresh git=d563638
+NVIDIA A100 80GB PCIe, 595.112.07, 81920 MiB
+Qwen/Qwen2.5-1.5B-Instruct: 28 layers, 12 query heads, 2 KV heads; heads read layer 14; 8 questions per forward pass
+Using the latest cached version of the dataset since rajpurkar/squad couldn't be found on the Hugging Face Hub (offline mode is enabled).
+Found the latest cached dataset configuration 'plain_text' at ~/orcd/pool/hf/datasets/rajpurkar___squad/plain_text/0.0.0/7b6d24c440a36b6815f21b70d25016731768db1f (last modified on Wed Dec  2 18:48:31 2026).
+[tier 1 | squad] document 1/10 (seed 50002): 144 runs | 0 min so far, ~3 min left
+[tier 1 | squad] document 2/10 (seed 50006): 144 runs | 1 min so far, ~3 min left
+[tier 1 | squad] document 3/10 (seed 50010): 144 runs | 1 min so far, ~2 min left
+[tier 1 | squad] document 4/10 (seed 50014): 144 runs | 1 min so far, ~2 min left
+[tier 1 | squad] document 5/10 (seed 50018): 144 runs | 1 min so far, ~1 min left
+[tier 1 | squad] document 6/10 (seed 50022): 144 runs | 2 min so far, ~1 min left
+[tier 1 | squad] document 7/10 (seed 50026): 144 runs | 2 min so far, ~1 min left
+[tier 1 | squad] document 8/10 (seed 50030): 144 runs | 2 min so far, ~1 min left
+[tier 1 | squad] document 9/10 (seed 50034): 144 runs | 3 min so far, ~0 min left
+[tier 1 | squad] document 10/10 (seed 50038): 144 runs | 3 min so far, ~0 min left
+[tier 1 | squad] shard 2/4 finished: 10 documents (170s)
+Using the latest cached version of the dataset since Salesforce/wikitext couldn't be found on the Hugging Face Hub (offline mode is enabled).
+Found the latest cached dataset configuration 'wikitext-103-raw-v1' at ~/orcd/pool/hf/datasets/Salesforce___wikitext/wikitext-103-raw-v1/0.0.0/b08601e04326c79dfdd32d625aee71d232d685c3 (last modified on Wed Dec  2 18:48:36 2026).
+[tier 1 | needles] document 1/10 (seed 70002): 144 runs | 1 min so far, ~5 min left
+[tier 1 | needles] document 2/10 (seed 70006): 144 runs | 1 min so far, ~3 min left
+[tier 1 | needles] document 3/10 (seed 70010): 144 runs | 1 min so far, ~3 min left
+[tier 1 | needles] document 4/10 (seed 70014): 144 runs | 1 min so far, ~2 min left
+[tier 1 | needles] document 5/10 (seed 70018): 144 runs | 2 min so far, ~2 min left
+[tier 1 | needles] document 6/10 (seed 70022): 144 runs | 2 min so far, ~1 min left
+[tier 1 | needles] document 7/10 (seed 70026): 144 runs | 2 min so far, ~1 min left
+[tier 1 | needles] document 8/10 (seed 70030): 144 runs | 3 min so far, ~1 min left
+[tier 1 | needles] document 9/10 (seed 70034): 144 runs | 3 min so far, ~0 min left
+[tier 1 | needles] document 10/10 (seed 70038): 144 runs | 3 min so far, ~0 min left
+[tier 1 | needles] shard 2/4 finished: 10 documents (187s)
+[tier 1 | hard_needles] document 1/10 (seed 80002): 144 runs | 1 min so far, ~5 min left
+[tier 1 | hard_needles] document 2/10 (seed 80006): 144 runs | 1 min so far, ~3 min left
+[tier 1 | hard_needles] document 3/10 (seed 80010): 144 runs | 1 min so far, ~3 min left
+[tier 1 | hard_needles] document 4/10 (seed 80014): 144 runs | 1 min so far, ~2 min left
+[tier 1 | hard_needles] document 5/10 (seed 80018): 144 runs | 2 min so far, ~2 min left
+[tier 1 | hard_needles] document 6/10 (seed 80022): 144 runs | 2 min so far, ~1 min left
+[tier 1 | hard_needles] document 7/10 (seed 80026): 144 runs | 2 min so far, ~1 min left
+[tier 1 | hard_needles] document 8/10 (seed 80030): 144 runs | 3 min so far, ~1 min left
+[tier 1 | hard_needles] document 9/10 (seed 80034): 144 runs | 3 min so far, ~0 min left
+[tier 1 | hard_needles] document 10/10 (seed 80038): 144 runs | 3 min so far, ~0 min left
+[tier 1 | hard_needles] shard 2/4 finished: 10 documents (184s)
+=== 2026-12-03T05:13:03-05:00 eval exited with 0

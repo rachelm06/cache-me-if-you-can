@@ -1,0 +1,17 @@
+type,gold,pred,ok,dataset,seed,doc
+city,Ghent, Ghent.,True,needles,70025,25
+code,67409, 67409.,True,needles,70025,25
+code,59963, 59963.,True,needles,70025,25
+color,charcoal, charcoal.,True,needles,70025,25
+city,Oslo, Oslo.,True,needles,70025,25
+code,56261, 56261.,True,needles,70025,25
+color,maroon, maroon.,True,needles,70025,25
+color,indigo, indigo.,True,needles,70025,25
+code,92184, 92184.,True,needles,70025,25
+color,turquoise, turquoise.,True,needles,70025,25
+code,09123, 09123.,True,needles,70025,25
+city,Ghent, Ghent.,True,needles,70025,25
+city,Porto, Porto.,True,needles,70025,25
+color,violet, violet.,True,needles,70025,25
+code,72486, 72486.,True,needles,70025,25
+city,Ghent, Ghent.,True,needles,70025,25

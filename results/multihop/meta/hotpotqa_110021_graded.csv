@@ -1,0 +1,13 @@
+type,gold,pred,ok,dataset,seed,doc
+comparison,Bengt Mikael Stanne, Chester Bennington,False,hotpotqa,110021,21
+bridge,Dragon TV, Li Yitong made her television debut on Dragon TV in,True,hotpotqa,110021,21
+bridge,Gambaga, Gambaga,True,hotpotqa,110021,21
+bridge,Jim Davis, Jim Davis,True,hotpotqa,110021,21
+comparison,Basset Bleu de Gascogne, The Basset Bleu de Gascogne is native to,True,hotpotqa,110021,21
+bridge,Perfume, Perfume,True,hotpotqa,110021,21
+bridge,the best known globetrotters, Luz Pfannenstiel is best known as a retired,False,hotpotqa,110021,21
+bridge,45th, 2021,False,hotpotqa,110021,21
+bridge,Chow Tai Fook Enterprises, Alinta Energy,False,hotpotqa,110021,21
+bridge,Curtis Martin, Curtis Martin,True,hotpotqa,110021,21
+bridge,Emmitt H. Ford, Emmitt Ford,True,hotpotqa,110021,21
+bridge,Canadian comedian, Michael Hazen James McIntyre,False,hotpotqa,110021,21

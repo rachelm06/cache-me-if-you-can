@@ -1,0 +1,7 @@
+type,gold,pred,ok,dataset,seed,doc
+2hop,38, 38 games,True,musique,120127,127
+2hop,Nissan Altima, Nissan Altima,True,musique,120127,127
+2hop,1191, 1191,True,musique,120127,127
+3hop,Warner Music Group, Warner Bros. Records,False,musique,120127,127
+3hop,22, 22,True,musique,120127,127
+3hop,the Politburo, Mao Zedong,False,musique,120127,127

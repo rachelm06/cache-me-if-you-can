@@ -1,0 +1,70 @@
+=== 2026-12-02T22:16:43-05:00 job=31420692 array=31417150_1 attempt=0 host=node2102 cmd=eval --shard 1/4 -c multihop git=0f1801b
+NVIDIA A100-SXM4-80GB, 595.112.07, 81920 MiB
+Qwen/Qwen2.5-1.5B-Instruct: 28 layers, 12 query heads, 2 KV heads; heads read layer 14; 8 questions per forward pass
+Using the latest cached version of the dataset since hotpotqa/hotpot_qa couldn't be found on the Hugging Face Hub (offline mode is enabled).
+Found the latest cached dataset configuration 'distractor' at ~/orcd/pool/hf/datasets/hotpotqa___hotpot_qa/distractor/0.0.0/1908d6afbbead072334abe2965f91bd2709910ab (last modified on Wed Dec  2 18:48:41 2026).
+[tier 1 | hotpotqa] document 1/20 (seed 110001): 144 runs | 0 min so far, ~5 min left
+[tier 1 | hotpotqa] document 2/20 (seed 110005): 144 runs | 0 min so far, ~4 min left
+[tier 1 | hotpotqa] document 3/20 (seed 110009): 144 runs | 1 min so far, ~4 min left
+[tier 1 | hotpotqa] document 4/20 (seed 110013): 144 runs | 1 min so far, ~3 min left
+[tier 1 | hotpotqa] document 5/20 (seed 110017): 144 runs | 1 min so far, ~3 min left
+[tier 1 | hotpotqa] document 6/20 (seed 110021): 144 runs | 1 min so far, ~3 min left
+[tier 1 | hotpotqa] document 7/20 (seed 110025): 144 runs | 1 min so far, ~3 min left
+[tier 1 | hotpotqa] document 8/20 (seed 110029): 144 runs | 2 min so far, ~2 min left
+[tier 1 | hotpotqa] document 9/20 (seed 110033): 144 runs | 2 min so far, ~2 min left
+[tier 1 | hotpotqa] document 10/20 (seed 110037): 144 runs | 2 min so far, ~2 min left
+[tier 1 | hotpotqa] document 11/20 (seed 110041): 144 runs | 2 min so far, ~2 min left
+[tier 1 | hotpotqa] document 12/20 (seed 110045): 144 runs | 2 min so far, ~2 min left
+[tier 1 | hotpotqa] document 13/20 (seed 110049): 144 runs | 3 min so far, ~1 min left
+[tier 1 | hotpotqa] document 14/20 (seed 110053): 144 runs | 3 min so far, ~1 min left
+[tier 1 | hotpotqa] document 15/20 (seed 110057): 144 runs | 3 min so far, ~1 min left
+[tier 1 | hotpotqa] document 16/20 (seed 110061): 144 runs | 3 min so far, ~1 min left
+[tier 1 | hotpotqa] document 17/20 (seed 110065): 144 runs | 3 min so far, ~1 min left
+[tier 1 | hotpotqa] document 18/20 (seed 110069): 144 runs | 4 min so far, ~0 min left
+[tier 1 | hotpotqa] document 19/20 (seed 110073): 144 runs | 4 min so far, ~0 min left
+[tier 1 | hotpotqa] document 20/20 (seed 110077): 144 runs | 4 min so far, ~0 min left
+[tier 1 | hotpotqa] shard 1/4 finished: 20 documents (234s)
+Using the latest cached version of the dataset since bdsaglam/musique couldn't be found on the Hugging Face Hub (offline mode is enabled).
+Found the latest cached dataset configuration 'answerable' at ~/orcd/pool/hf/datasets/bdsaglam___musique/answerable/0.0.0/22873a405dd809893b22ada0b499299fb612d2df (last modified on Wed Dec  2 18:48:44 2026).
+[tier 1 | musique] document 1/40 (seed 120001): 144 runs | 0 min so far, ~8 min left
+[tier 1 | musique] document 2/40 (seed 120006): 144 runs | 0 min so far, ~7 min left
+[tier 1 | musique] document 3/40 (seed 120010): 144 runs | 1 min so far, ~7 min left
+[tier 1 | musique] document 4/40 (seed 120015): 144 runs | 1 min so far, ~7 min left
+[tier 1 | musique] document 5/40 (seed 120019): 144 runs | 1 min so far, ~6 min left
+[tier 1 | musique] document 6/40 (seed 120024): 144 runs | 1 min so far, ~6 min left
+[tier 1 | musique] document 7/40 (seed 120028): 144 runs | 1 min so far, ~6 min left
+[tier 1 | musique] document 8/40 (seed 120033): 144 runs | 1 min so far, ~6 min left
+[tier 1 | musique] document 9/40 (seed 120037): 144 runs | 2 min so far, ~5 min left
+[tier 1 | musique] document 10/40 (seed 120041): 144 runs | 2 min so far, ~5 min left
+[tier 1 | musique] document 11/40 (seed 120046): 144 runs | 2 min so far, ~5 min left
+[tier 1 | musique] document 12/40 (seed 120052): 144 runs | 2 min so far, ~5 min left
+[tier 1 | musique] document 13/40 (seed 120056): 144 runs | 2 min so far, ~5 min left
+[tier 1 | musique] document 14/40 (seed 120061): 144 runs | 2 min so far, ~5 min left
+[tier 1 | musique] document 15/40 (seed 120065): 144 runs | 3 min so far, ~4 min left
+[tier 1 | musique] document 16/40 (seed 120069): 144 runs | 3 min so far, ~4 min left
+[tier 1 | musique] document 17/40 (seed 120073): 144 runs | 3 min so far, ~4 min left
+[tier 1 | musique] document 18/40 (seed 120078): 144 runs | 3 min so far, ~4 min left
+[tier 1 | musique] document 19/40 (seed 120082): 144 runs | 3 min so far, ~4 min left
+[tier 1 | musique] document 20/40 (seed 120086): 144 runs | 4 min so far, ~4 min left
+[tier 1 | musique] document 21/40 (seed 120090): 144 runs | 4 min so far, ~3 min left
+[tier 1 | musique] document 22/40 (seed 120094): 144 runs | 4 min so far, ~3 min left
+[tier 1 | musique] document 23/40 (seed 120099): 144 runs | 4 min so far, ~3 min left
+[tier 1 | musique] document 24/40 (seed 120103): 144 runs | 4 min so far, ~3 min left
+[tier 1 | musique] document 25/40 (seed 120107): 144 runs | 5 min so far, ~3 min left
+[tier 1 | musique] document 26/40 (seed 120111): 144 runs | 5 min so far, ~3 min left
+[tier 1 | musique] document 27/40 (seed 120115): 144 runs | 5 min so far, ~2 min left
+[tier 1 | musique] document 28/40 (seed 120120): 144 runs | 5 min so far, ~2 min left
+[tier 1 | musique] document 29/40 (seed 120124): 144 runs | 5 min so far, ~2 min left
+[tier 1 | musique] document 30/40 (seed 120128): 144 runs | 5 min so far, ~2 min left
+[tier 1 | musique] document 31/40 (seed 120133): 144 runs | 6 min so far, ~2 min left
+[tier 1 | musique] document 32/40 (seed 120137): 144 runs | 6 min so far, ~1 min left
+[tier 1 | musique] document 33/40 (seed 120141): 144 runs | 6 min so far, ~1 min left
+[tier 1 | musique] document 34/40 (seed 120145): 144 runs | 6 min so far, ~1 min left
+[tier 1 | musique] document 35/40 (seed 120149): 144 runs | 6 min so far, ~1 min left
+[tier 1 | musique] document 36/40 (seed 120153): 144 runs | 7 min so far, ~1 min left
+[tier 1 | musique] document 37/40 (seed 120157): 144 runs | 7 min so far, ~1 min left
+[tier 1 | musique] document 38/40 (seed 120161): 144 runs | 7 min so far, ~0 min left
+[tier 1 | musique] document 39/40 (seed 120165): 144 runs | 7 min so far, ~0 min left
+[tier 1 | musique] document 40/40 (seed 120169): 144 runs | 7 min so far, ~0 min left
+[tier 1 | musique] shard 1/4 finished: 40 documents (434s)
+=== 2026-12-02T22:28:16-05:00 eval exited with 0

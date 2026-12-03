@@ -1,0 +1,7 @@
+type,gold,pred,ok,dataset,seed,doc
+3hop,Medieval Latin, Classical Latin,True,musique,120107,107
+3hop,Josh Beckett, Cleveland Cavaliers,False,musique,120107,107
+2hop,John Kukuzelis, John Kukuzelis introduced a system of notation widely,True,musique,120107,107
+4hop,13 December 1642, The Dutch were also the first non-natives to explore and,False,musique,120107,107
+2hop,Julie Dawn Cole, Veruca Salt,False,musique,120107,107
+3hop,"July 22, 1864", Battle of Atlanta,False,musique,120107,107

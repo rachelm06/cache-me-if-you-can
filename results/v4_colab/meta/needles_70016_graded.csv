@@ -1,0 +1,17 @@
+type,gold,pred,ok,dataset,seed,doc
+color,scarlet, scarlet.,True,needles,70016,16
+code,27024, 27024.,True,needles,70016,16
+city,Denver, Denver.,True,needles,70016,16
+color,magenta, magenta.,True,needles,70016,16
+color,violet, violet.,True,needles,70016,16
+city,Porto, Porto.,True,needles,70016,16
+code,44524, 44524.,True,needles,70016,16
+code,46534, 46534.,True,needles,70016,16
+city,Perth, Perth.,True,needles,70016,16
+color,indigo, indigo.,True,needles,70016,16
+color,lavender, lavender.,True,needles,70016,16
+code,76796, 76796.,True,needles,70016,16
+code,48358, 48358.,True,needles,70016,16
+code,04486, 04486.,True,needles,70016,16
+city,Quito, Quito.,True,needles,70016,16
+city,Tunis, Tunis.,True,needles,70016,16

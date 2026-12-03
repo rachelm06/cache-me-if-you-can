@@ -1,0 +1,11 @@
+type,gold,pred,ok,dataset,seed,doc
+2hop,45, 45 miles (72 km),True,musique,120111,111
+2hop,Stanford University, Thurgood Marshall College,False,musique,120111,111
+2hop,Kicking Mule Records, Delta Hardware was released on Real World Records.,True,musique,120111,111
+3hop,Jenna - Louise Coleman, Peter Coyote,False,musique,120111,111
+4hop,1235, 1827,False,musique,120111,111
+2hop,Jennifer Connelly, Paul Bettany,False,musique,120111,111
+2hop,"October 3, 2018"," October 3, 2018",True,musique,120111,111
+2hop,The African Queen, Humphrey Bogart,False,musique,120111,111
+2hop,"11,900", 14,False,musique,120111,111
+4hop,Rio Linda," Sacramento, California",False,musique,120111,111

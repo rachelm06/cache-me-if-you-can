@@ -1,0 +1,13 @@
+type,gold,pred,ok,dataset,seed,doc
+bridge,Animorphs, Animorphs,True,hotpotqa,110055,55
+bridge,The Shins, The Shins,True,hotpotqa,110055,55
+bridge,Texas Longhorns men's basketball team, Texas Longhorns men's basketball,True,hotpotqa,110055,55
+bridge,the Darling River, Darling River,True,hotpotqa,110055,55
+bridge,Hennepin County, Minneapolis,False,hotpotqa,110055,55
+comparison,Noel Mason Smith, Noel M. Smith,True,hotpotqa,110055,55
+bridge,1986, 1957,False,hotpotqa,110055,55
+bridge,Ashley Jensen, Reenie Branning,False,hotpotqa,110055,55
+bridge,Todd McFarlane, Todd McFarlane,True,hotpotqa,110055,55
+bridge,Mark Andrew Brayshaw, Mark Brayshaw,True,hotpotqa,110055,55
+bridge,London, Fulham,False,hotpotqa,110055,55
+bridge,"photographs, film and television", Eilean Donan Castle,False,hotpotqa,110055,55

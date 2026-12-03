@@ -1,0 +1,7 @@
+type,gold,pred,ok,dataset,seed,doc
+2hop,James Howard Meredith, James Howard Meredith,True,musique,120118,118
+2hop,Sanjib Chandra, Catherine of Pfalz-Zweibrücken,False,musique,120118,118
+3hop,"July 11, 2017", The 2017 Major League Baseball All-Star Game,False,musique,120118,118
+2hop,November 5, 1949,False,musique,120118,118
+4hop,Saxony-Anhalt, Ohio,False,musique,120118,118
+4hop,Mario Andretti, The Indianapolis 500,False,musique,120118,118

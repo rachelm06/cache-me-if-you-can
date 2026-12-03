@@ -1,0 +1,13 @@
+type,gold,pred,ok,dataset,seed,doc
+bridge,Taylor Swift, Taylor Swift,True,hotpotqa,110031,31
+bridge,Jillian Belk, Bryan Cranston,False,hotpotqa,110031,31
+bridge,"689,775"," 5,457",False,hotpotqa,110031,31
+comparison,Saint Louis University," University of California, Berkeley",False,hotpotqa,110031,31
+comparison,American musician," Tom Johnston is an American musician, and Daryl Palumbo",True,hotpotqa,110031,31
+bridge,World's Best Goalkeeper, World's Best Goalkeeper,True,hotpotqa,110031,31
+comparison,Wild Hearts Can’t Be Broken, The Young Black Stallion,False,hotpotqa,110031,31
+comparison,board game, board game,True,hotpotqa,110031,31
+comparison,Letters to Cleo, Letters to Cleo,True,hotpotqa,110031,31
+bridge,Indian, Ishqbaaaz,False,hotpotqa,110031,31
+bridge,Jaffrey, Jaffrey,True,hotpotqa,110031,31
+bridge,black nationalism, The Black Panther Party,False,hotpotqa,110031,31

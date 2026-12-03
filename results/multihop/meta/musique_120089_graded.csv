@@ -1,0 +1,7 @@
+type,gold,pred,ok,dataset,seed,doc
+2hop,Egypt national football team, Manchester City,False,musique,120089,89
+3hop,the Politburo, Gorbachev,False,musique,120089,89
+3hop,the Politburo," In 1960, Gorbachev announced",False,musique,120089,89
+4hop,5am, Alcohol may be sold between the hours of 5am and,True,musique,120089,89
+2hop,Louis Chedid, Matthieu Chedid,True,musique,120089,89
+3hop,13 December 1642, 1609,False,musique,120089,89

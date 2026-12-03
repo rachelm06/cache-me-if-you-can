@@ -1,0 +1,17 @@
+type,gold,pred,ok,dataset,seed,doc
+squad,chromalveolates, Apicomplexans are a type of chromalveolate,False,squad,50018,18
+squad,God's resting place," ""God's resting place"" in Kikuyu,",True,squad,50018,18
+squad,four, four,True,squad,50018,18
+squad,two, two parts,True,squad,50018,18
+squad,1976, 1976,True,squad,50018,18
+squad,over 50 letters, 50 letters,True,squad,50018,18
+squad,Iran, Iran,True,squad,50018,18
+squad,"494,665"," 494,665",True,squad,50018,18
+squad,np≡n (mod p), Fermat's little theorem,False,squad,50018,18
+squad,3600, 3600 cubic meters.,True,squad,50018,18
+squad,Grey Street, Mosley Street,True,squad,50018,18
+squad,the historical era, The 16th century is the beginning of the historical,False,squad,50018,18
+squad,North Sea, The North Sea,True,squad,50018,18
+squad,photosynthesis, Photosynthesis,True,squad,50018,18
+squad,"George, Margrave of Brandenburg-Ansbach"," George, Margrave of Brandenburg-Ansbach",True,squad,50018,18
+squad,150 Nobel laureates, 150 Nobel laureates,True,squad,50018,18

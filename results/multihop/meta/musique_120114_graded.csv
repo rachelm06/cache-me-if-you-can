@@ -1,0 +1,7 @@
+type,gold,pred,ok,dataset,seed,doc
+2hop,Food Safety Modernization Act (FSMA), FDA Food Safety Modernization Act,True,musique,120114,114
+3hop,LZX, Brotli,False,musique,120114,114
+2hop,30 November 1999, The Lordship of Frisia was abolished as a relic of,False,musique,120114,114
+3hop,"Sea, Air, and Land", SEALs,False,musique,120114,114
+4hop,1905, 1905 with 24. 1,True,musique,120114,114
+3hop,Medieval Latin, Medieval Latin,True,musique,120114,114

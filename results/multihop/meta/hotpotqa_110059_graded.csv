@@ -1,0 +1,14 @@
+type,gold,pred,ok,dataset,seed,doc
+comparison,The Happiest Millionaire, The Happiest Millionaire,True,hotpotqa,110059,59
+bridge,Australian, Australian,True,hotpotqa,110059,59
+bridge,Bank of China Building, Bank of China Building,True,hotpotqa,110059,59
+bridge,rhyme, Irony,False,hotpotqa,110059,59
+bridge,Macaronesia, Tenerife is the largest and most populated island of the,False,hotpotqa,110059,59
+bridge,Southern State Parkway, Southern State Parkway,True,hotpotqa,110059,59
+comparison,director, Actor,False,hotpotqa,110059,59
+comparison,documentary film, documentary film,True,hotpotqa,110059,59
+bridge,Liguria, Liguria,True,hotpotqa,110059,59
+bridge,John Lennon/Plastic Ono Band, Imagine,False,hotpotqa,110059,59
+bridge,78.5 mi long, Watauga River,False,hotpotqa,110059,59
+bridge,Oregon Ducks football, Philadelphia Eagles,False,hotpotqa,110059,59
+bridge,the sarod, sarod,True,hotpotqa,110059,59

@@ -1,0 +1,8 @@
+type,gold,pred,ok,dataset,seed,doc
+3hop,11 February 1929, Vatican City,False,musique,120056,56
+2hop,North Atlantic Treaty Organization," Korea, Communism and corruption.",False,musique,120056,56
+2hop,La Goulette, Montpellier,False,musique,120056,56
+4hop,1930, The Arabian Sea is a region of the northern Indian Ocean.,False,musique,120056,56
+4hop,Presque Isle County, Montmorency County,False,musique,120056,56
+3hop,Windows 8, Windows Server 2012,False,musique,120056,56
+2hop,City University of New York, City University of New York,True,musique,120056,56

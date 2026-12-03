@@ -1,0 +1,17 @@
+type,gold,pred,ok,dataset,seed,doc
+color,lavender, lavender.,True,hard_needles,80039,39
+color,magenta, lavender.,False,hard_needles,80039,39
+code,84257, 84257.,True,hard_needles,80039,39
+color,ivory, ivory.,True,hard_needles,80039,39
+city,Ghent, Ghent.,True,hard_needles,80039,39
+code,53492, 53492.,True,hard_needles,80039,39
+city,Hanoi, Hanoi.,True,hard_needles,80039,39
+code,25206, 25206.,True,hard_needles,80039,39
+color,teal, teal.,True,hard_needles,80039,39
+code,31645, 31645.,True,hard_needles,80039,39
+color,teal, teal.,True,hard_needles,80039,39
+color,teal, teal.,True,hard_needles,80039,39
+code,78473, 78473.,True,hard_needles,80039,39
+city,Cusco, Cusco.,True,hard_needles,80039,39
+city,Ghent, Ghent.,True,hard_needles,80039,39
+code,06387, 06387.,True,hard_needles,80039,39

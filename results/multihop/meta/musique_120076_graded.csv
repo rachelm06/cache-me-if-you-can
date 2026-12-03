@@ -1,0 +1,8 @@
+type,gold,pred,ok,dataset,seed,doc
+2hop,national cycling route network, National Cycle Network,True,musique,120076,76
+2hop,Gmina Gaworzyce, Minsk Region,False,musique,120076,76
+2hop,Vienna Secession, The Castaways on Gilligan's Island,False,musique,120076,76
+4hop,University of South Carolina, University of South Carolina,True,musique,120076,76
+4hop,two cities," Paco Godia was from Barcelona, Spain, while Real",False,musique,120076,76
+3hop,Tualatin Mountains," Mount Tabor, Powell Butte, Rocky Butte",False,musique,120076,76
+4hop,Mario Andretti, Real Madrid,False,musique,120076,76

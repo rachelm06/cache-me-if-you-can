@@ -1,0 +1,12 @@
+type,gold,pred,ok,dataset,seed,doc
+bridge,American supernatural psychological horror film, Rings,False,hotpotqa,110034,34
+comparison,Obsession, Obsession,True,hotpotqa,110034,34
+bridge,City of Newcastle, Newcastle,True,hotpotqa,110034,34
+bridge,Ian Paisley, Ivan Foster is older than Ian Paisley.,True,hotpotqa,110034,34
+comparison,"British Columbia, Canada", Catcha Lake is in Nova Scotia's Halifax Regional Municipality,False,hotpotqa,110034,34
+bridge,one live album, 10,False,hotpotqa,110034,34
+bridge,Hopi, Hopi tribe,True,hotpotqa,110034,34
+bridge,Christina Aguilera, Adam Levine,False,hotpotqa,110034,34
+bridge,Gian Carlo Menotti, Gian Carlo Menotti,True,hotpotqa,110034,34
+bridge,Constantine," The first three ""Pirates of the Caribbean"" films",False,hotpotqa,110034,34
+bridge,Nobel Prize, Nobel Prize in Physics,True,hotpotqa,110034,34

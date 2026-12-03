@@ -1,0 +1,7 @@
+type,gold,pred,ok,dataset,seed,doc
+2hop,"March 11, 2011"," Best Day Ever was released online March 11, ",False,musique,120086,86
+2hop,1912, 2004,False,musique,120086,86
+4hop,Rio Linda, Santa Monica,False,musique,120086,86
+3hop,22, 25 times,False,musique,120086,86
+4hop,Medieval Latin, Medieval Latin,True,musique,120086,86
+4hop,2013, Santa Monica,False,musique,120086,86

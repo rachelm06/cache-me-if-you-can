@@ -1,0 +1,11 @@
+type,gold,pred,ok,dataset,seed,doc
+comparison,Woodbridge Strong Van Dyke II, W. S. Van Dyke,False,hotpotqa,110037,37
+bridge,Mickey's PhilharMagic, Mickey's Twice Upon a Christmas,False,hotpotqa,110037,37
+bridge,dancer, Writer,False,hotpotqa,110037,37
+bridge,My Beautiful Dark Twisted Fantasy, My Beautiful Dark Twisted Fantasy,True,hotpotqa,110037,37
+comparison,Lantana, Silybum,False,hotpotqa,110037,37
+bridge,"Sarah Hurst in ""Easy Virtue""", Rebecca,False,hotpotqa,110037,37
+comparison,Pennsylvania State University, Pennsylvania State University,True,hotpotqa,110037,37
+bridge,New Jewel Movement, New Jewel Movement,True,hotpotqa,110037,37
+bridge,Des O'Connor," ""The Comedians""",False,hotpotqa,110037,37
+bridge,Spain, Thomas Parker Sanborn was a model for the protagonist in the,False,hotpotqa,110037,37

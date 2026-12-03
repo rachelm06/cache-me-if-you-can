@@ -1,0 +1,6 @@
+type,gold,pred,ok,dataset,seed,doc
+2hop,Christa Miller, Drew Carey,False,musique,120039,39
+3hop,1981, 1984,False,musique,120039,39
+2hop,Genesis 3:15, the doctrine of justification by faith alone (sola fide,False,musique,120039,39
+3hop,Medieval Latin, Latin,True,musique,120039,39
+4hop,two cities, The team for the city he moved to in 19,False,musique,120039,39

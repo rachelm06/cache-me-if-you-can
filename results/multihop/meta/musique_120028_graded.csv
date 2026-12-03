@@ -1,0 +1,9 @@
+type,gold,pred,ok,dataset,seed,doc
+3hop,"December 14, 1814", 2006,False,musique,120028,28
+2hop,Honorable Justice Abiodun Smith, Fred Aghogho Brume is the chief judge of,False,musique,120028,28
+2hop,"April 28, 1952", The Allied occupation of Japan at the end of World War II,False,musique,120028,28
+2hop,Thomas Bach, Julio Maglione is located in Uruguay.,False,musique,120028,28
+2hop,10 June 1819, The Painter's Studio: The Painter's Studio: A real,False,musique,120028,28
+2hop,Matt Bennett, Matt Bennett,True,musique,120028,28
+3hop,Warner Music Group, Warner Bros. Records,False,musique,120028,28
+2hop,Cologne," Ulrich Walter's employer headquarters is Lausanne, Switzerland",False,musique,120028,28

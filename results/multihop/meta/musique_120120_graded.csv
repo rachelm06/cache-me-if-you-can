@@ -1,0 +1,10 @@
+type,gold,pred,ok,dataset,seed,doc
+3hop,General Edward Pakenham, Andrew Jackson,False,musique,120120,120
+3hop,Casa Loma, Katzenstein Castle,False,musique,120120,120
+2hop,Cordell Walker, Chuck Norris,False,musique,120120,120
+2hop,"nearly 25,000"," Wayne University, Detroit Institute of Cancer Research",False,musique,120120,120
+2hop,"nearly 25,000"," nearly 25,000 students",True,musique,120120,120
+2hop,Scottish clan, Clan Gordon,True,musique,120120,120
+2hop,ancient Egyptian religion, Osiris,False,musique,120120,120
+4hop,third-largest, 3rd,False,musique,120120,120
+4hop,75% of the world's teak, Teak,False,musique,120120,120

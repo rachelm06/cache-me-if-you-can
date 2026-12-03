@@ -1,0 +1,17 @@
+type,gold,pred,ok,dataset,seed,doc
+city,Oslo, Oslo.,True,hard_needles,80026,26
+code,73056, 73056.,True,hard_needles,80026,26
+code,65540, 65540.,True,hard_needles,80026,26
+color,cobalt, cobalt.,True,hard_needles,80026,26
+color,lavender, lavender.,True,hard_needles,80026,26
+color,ochre, ochre.,True,hard_needles,80026,26
+code,39168, 39168.,True,hard_needles,80026,26
+city,Graz, Graz.,True,hard_needles,80026,26
+code,92343, 92343.,True,hard_needles,80026,26
+color,charcoal, charcoal.,True,hard_needles,80026,26
+color,crimson, crimson.,True,hard_needles,80026,26
+code,46271, 46271.,True,hard_needles,80026,26
+city,Oslo, Oslo.,True,hard_needles,80026,26
+code,61155, 61155.,True,hard_needles,80026,26
+city,Hanoi, Hanoi.,True,hard_needles,80026,26
+city,Austin, Austin.,True,hard_needles,80026,26

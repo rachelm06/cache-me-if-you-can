@@ -1,0 +1,10 @@
+type,gold,pred,ok,dataset,seed,doc
+2hop,June 1982, June 1982,True,musique,120115,115
+2hop,Cordell Walker, Bob Thiele Jr.,False,musique,120115,115
+2hop,Claudia Wells, Alexandra Cahill,False,musique,120115,115
+2hop,Chad Basin, Chad,True,musique,120115,115
+3hop,Tualatin Mountains," Tualatin Mountains, Oregon Coast Range, Cascade Range",True,musique,120115,115
+2hop,15 February 1942," Muhammad Shobran was born on July 6, ",False,musique,120115,115
+3hop,Warner Bros. Records, MCA Nashville,False,musique,120115,115
+2hop,Bay County," Lynn Haven, Florida",False,musique,120115,115
+3hop,built in the 15th century, 15th century,True,musique,120115,115

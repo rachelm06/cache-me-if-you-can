@@ -1,0 +1,17 @@
+type,gold,pred,ok,dataset,seed,doc
+squad,Ohio Company, Ohio Company,True,squad,50025,25
+squad,the phycobilin phycoerytherin, The red phycoerytherin pigment is an adaptation to,False,squad,50025,25
+squad,American attack on Iraq, Osama bin Laden,False,squad,50025,25
+squad,their Annual Conference, Annual Conference,True,squad,50025,25
+squad,Vinogradov's theorem, Vinogradov's theorem,True,squad,50025,25
+squad,Algeria, France won the war in Algeria.,True,squad,50025,25
+squad,president and CEO, Woods retained his position as president and CEO of ABC until December,True,squad,50025,25
+squad,Roy Strong, Roy Strong,True,squad,50025,25
+squad,Alpha Phi Omega, Seven,False,squad,50025,25
+squad,only justified against governmental entities, Civil disobedience is justified against governmental entities.,True,squad,50025,25
+squad,Tolui, Tolui,True,squad,50025,25
+squad,Orthodox Christians, Jewish,False,squad,50025,25
+squad,the Franklin Institute, Franklin Institute,True,squad,50025,25
+squad,everyday Germans, the heart of Church practices,False,squad,50025,25
+squad,ramification in geometry, Ramification in geometry,True,squad,50025,25
+squad,summer of 1521, Luther widened his target from individual pieties like indulgences,False,squad,50025,25

@@ -1,0 +1,7 @@
+type,gold,pred,ok,dataset,seed,doc
+4hop,Saxony-Anhalt, Wittenberg,False,musique,120169,169
+2hop,Kenton County," Fort Mitchell, Kentucky",False,musique,120169,169
+2hop,Genesis 3:15," ""My bone cleaveth to my skin and to my",False,musique,120169,169
+3hop,"Sea, Air, and Land"," Sea, Air, and Land",True,musique,120169,169
+2hop,Richard Stallman, Free Software Foundation (FSF),False,musique,120169,169
+4hop,Alfredo Stroessner's Paraguay," Minsk, Belarus",False,musique,120169,169

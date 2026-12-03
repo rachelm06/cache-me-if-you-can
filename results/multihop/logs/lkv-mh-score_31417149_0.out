@@ -1,0 +1,99 @@
+=== 2026-12-02T22:00:16-05:00 job=31419045 array=31417149_0 attempt=0 host=node2102 cmd=score --shard 0/4 -c multihop git=0f1801b
+NVIDIA A100-SXM4-80GB, 595.112.07, 81920 MiB
+Using the latest cached version of the dataset since hotpotqa/hotpot_qa couldn't be found on the Hugging Face Hub (offline mode is enabled).
+Found the latest cached dataset configuration 'distractor' at ~/orcd/pool/hf/datasets/hotpotqa___hotpot_qa/distractor/0.0.0/1908d6afbbead072334abe2965f91bd2709910ab (last modified on Wed Dec  2 18:48:41 2026).
+KVzipPress requires multiple forward passes for chunked context reconstruction, resulting in a computational overhead of 2–3 times the initial prefilling cost. This significantly increases the overall prefilling time compared to other compression methods, which is inherent to the KVzip algorithm design.
+[score | hotpotqa] seed 110004: 4133 tokens, 6/9 questions kept | 8s for 1 documents
+[score | hotpotqa] seed 110008: 4128 tokens, 11/13 questions kept | 11s for 2 documents
+[score | hotpotqa] seed 110012: 4138 tokens, 5/11 questions kept | 14s for 3 documents
+[score | hotpotqa] seed 110016: 4223 tokens, 4/11 questions kept | 17s for 4 documents
+[score | hotpotqa] seed 110020: 4125 tokens, 5/12 questions kept | 20s for 5 documents
+[score | hotpotqa] seed 110024: 4145 tokens, 7/11 questions kept | 23s for 6 documents
+[score | hotpotqa] seed 110028: 4259 tokens, 6/12 questions kept | 26s for 7 documents
+[score | hotpotqa] seed 110032: 4118 tokens, 6/12 questions kept | 28s for 8 documents
+[score | hotpotqa] seed 110036: 4091 tokens, 5/11 questions kept | 31s for 9 documents
+[score | hotpotqa] seed 110040: 4139 tokens, 2/11 questions kept | 34s for 10 documents
+[score | hotpotqa] seed 110044: 4139 tokens, 5/9 questions kept | 37s for 11 documents
+[score | hotpotqa] seed 110048: 4186 tokens, 5/11 questions kept | 40s for 12 documents
+[score | hotpotqa] seed 110052: 4130 tokens, 5/11 questions kept | 43s for 13 documents
+[score | hotpotqa] seed 110056: 4274 tokens, 5/10 questions kept | 46s for 14 documents
+[score | hotpotqa] seed 110060: 4084 tokens, 5/13 questions kept | 50s for 15 documents
+[score | hotpotqa] seed 110064: 4111 tokens, 7/10 questions kept | 53s for 16 documents
+[score | hotpotqa] seed 110068: 4142 tokens, 5/11 questions kept | 55s for 17 documents
+[score | hotpotqa] seed 110072: 4070 tokens, 9/14 questions kept | 59s for 18 documents
+[score | hotpotqa] seed 110076: 4227 tokens, 6/10 questions kept | 62s for 19 documents
+[score | hotpotqa] seed 110080: 4130 tokens, 5/11 questions kept | 64s for 20 documents
+[score | hotpotqa] seed 110084: 4339 tokens, 4/10 questions kept | 67s for 21 documents
+[score | hotpotqa] seed 110088: 4197 tokens, 9/13 questions kept | 70s for 22 documents
+[score | hotpotqa] seed 110092: 4095 tokens, 6/11 questions kept | 73s for 23 documents
+[score | hotpotqa] seed 110096: 4119 tokens, 5/12 questions kept | 76s for 24 documents
+[score | hotpotqa] seed 110100: 4191 tokens, 6/12 questions kept | 79s for 25 documents
+[score | hotpotqa] seed 110104: 4178 tokens, 8/11 questions kept | 82s for 26 documents
+[score | hotpotqa] seed 110108: 4108 tokens, 6/11 questions kept | 84s for 27 documents
+[score | hotpotqa] seed 110112: 4108 tokens, 3/10 questions kept | 87s for 28 documents
+[score | hotpotqa] seed 110116: 4151 tokens, 5/10 questions kept | 90s for 29 documents
+[score | hotpotqa] shard 0/4 done: 30 candidates
+Using the latest cached version of the dataset since bdsaglam/musique couldn't be found on the Hugging Face Hub (offline mode is enabled).
+Found the latest cached dataset configuration 'answerable' at ~/orcd/pool/hf/datasets/bdsaglam___musique/answerable/0.0.0/22873a405dd809893b22ada0b499299fb612d2df (last modified on Wed Dec  2 18:48:44 2026).
+[score | musique] seed 120000: 4098 tokens, 1/8 questions kept | 3s for 1 documents
+[score | musique] seed 120004: 4126 tokens, 0/5 questions kept | 4s for 2 documents
+[score | musique] seed 120008: 4114 tokens, 2/6 questions kept | 7s for 3 documents
+[score | musique] seed 120012: 4112 tokens, 0/4 questions kept | 7s for 4 documents
+[score | musique] seed 120016: 4201 tokens, 1/8 questions kept | 11s for 5 documents
+[score | musique] seed 120020: 4080 tokens, 2/6 questions kept | 13s for 6 documents
+[score | musique] seed 120024: 4081 tokens, 1/7 questions kept | 15s for 7 documents
+[score | musique] seed 120028: 4086 tokens, 1/8 questions kept | 17s for 8 documents
+[score | musique] seed 120032: 4156 tokens, 4/8 questions kept | 20s for 9 documents
+[score | musique] seed 120036: 4299 tokens, 1/8 questions kept | 22s for 10 documents
+[score | musique] seed 120040: 4097 tokens, 1/7 questions kept | 24s for 11 documents
+[score | musique] seed 120044: 4072 tokens, 4/7 questions kept | 27s for 12 documents
+[score | musique] seed 120048: 4152 tokens, 2/7 questions kept | 29s for 13 documents
+[score | musique] seed 120052: 4154 tokens, 3/8 questions kept | 32s for 14 documents
+[score | musique] seed 120056: 4079 tokens, 1/7 questions kept | 34s for 15 documents
+[score | musique] seed 120060: 4121 tokens, 3/8 questions kept | 36s for 16 documents
+[score | musique] seed 120064: 4129 tokens, 3/5 questions kept | 38s for 17 documents
+[score | musique] seed 120068: 4141 tokens, 1/4 questions kept | 40s for 18 documents
+[score | musique] seed 120072: 4142 tokens, 2/9 questions kept | 43s for 19 documents
+[score | musique] seed 120076: 4111 tokens, 2/7 questions kept | 45s for 20 documents
+[score | musique] seed 120080: 4079 tokens, 1/6 questions kept | 47s for 21 documents
+[score | musique] seed 120084: 4090 tokens, 4/8 questions kept | 50s for 22 documents
+[score | musique] seed 120088: 4061 tokens, 3/9 questions kept | 52s for 23 documents
+[score | musique] seed 120092: 4184 tokens, 2/7 questions kept | 54s for 24 documents
+[score | musique] seed 120096: 4080 tokens, 0/7 questions kept | 55s for 25 documents
+[score | musique] seed 120100: 4206 tokens, 2/4 questions kept | 57s for 26 documents
+[score | musique] seed 120104: 4137 tokens, 1/2 questions kept | 59s for 27 documents
+[score | musique] seed 120108: 4198 tokens, 3/6 questions kept | 61s for 28 documents
+[score | musique] seed 120112: 4125 tokens, 2/6 questions kept | 64s for 29 documents
+[score | musique] seed 120116: 4084 tokens, 3/7 questions kept | 66s for 30 documents
+[score | musique] seed 120120: 4159 tokens, 2/9 questions kept | 69s for 31 documents
+[score | musique] seed 120124: 4089 tokens, 3/5 questions kept | 71s for 32 documents
+[score | musique] seed 120128: 4063 tokens, 2/7 questions kept | 73s for 33 documents
+[score | musique] seed 120132: 4119 tokens, 2/8 questions kept | 75s for 34 documents
+[score | musique] seed 120136: 4154 tokens, 2/9 questions kept | 78s for 35 documents
+[score | musique] seed 120140: 4343 tokens, 1/6 questions kept | 80s for 36 documents
+[score | musique] seed 120144: 4120 tokens, 4/8 questions kept | 82s for 37 documents
+[score | musique] seed 120148: 4504 tokens, 2/7 questions kept | 85s for 38 documents
+[score | musique] seed 120152: 4193 tokens, 3/10 questions kept | 87s for 39 documents
+[score | musique] seed 120156: 4087 tokens, 5/8 questions kept | 90s for 40 documents
+[score | musique] seed 120160: 4110 tokens, 2/6 questions kept | 92s for 41 documents
+[score | musique] seed 120164: 4086 tokens, 4/6 questions kept | 94s for 42 documents
+[score | musique] seed 120168: 4090 tokens, 1/5 questions kept | 95s for 43 documents
+[score | musique] seed 120172: 4101 tokens, 3/9 questions kept | 98s for 44 documents
+[score | musique] seed 120176: 4196 tokens, 4/10 questions kept | 100s for 45 documents
+[score | musique] seed 120180: 4184 tokens, 4/7 questions kept | 103s for 46 documents
+[score | musique] seed 120184: 4061 tokens, 0/8 questions kept | 104s for 47 documents
+[score | musique] seed 120188: 4255 tokens, 1/4 questions kept | 106s for 48 documents
+[score | musique] seed 120192: 4079 tokens, 3/7 questions kept | 108s for 49 documents
+[score | musique] seed 120196: 4175 tokens, 2/6 questions kept | 111s for 50 documents
+[score | musique] seed 120200: 4105 tokens, 3/9 questions kept | 114s for 51 documents
+[score | musique] seed 120204: 4109 tokens, 2/7 questions kept | 116s for 52 documents
+[score | musique] seed 120208: 4390 tokens, 0/5 questions kept | 117s for 53 documents
+[score | musique] seed 120212: 4111 tokens, 4/6 questions kept | 119s for 54 documents
+[score | musique] seed 120216: 4263 tokens, 2/4 questions kept | 121s for 55 documents
+[score | musique] seed 120220: 4141 tokens, 1/8 questions kept | 124s for 56 documents
+[score | musique] seed 120224: 4264 tokens, 2/10 questions kept | 126s for 57 documents
+[score | musique] seed 120228: 4247 tokens, 2/6 questions kept | 129s for 58 documents
+[score | musique] seed 120232: 4097 tokens, 0/6 questions kept | 130s for 59 documents
+[score | musique] seed 120236: 4080 tokens, 3/7 questions kept | 132s for 60 documents
+[score | musique] shard 0/4 done: 60 candidates
+=== 2026-12-02T22:04:53-05:00 score exited with 0

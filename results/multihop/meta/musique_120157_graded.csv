@@ -1,0 +1,8 @@
+type,gold,pred,ok,dataset,seed,doc
+2hop,"16,801", University of Miami,False,musique,120157,157
+2hop,Russian troops, Imperial Russian troops,True,musique,120157,157
+3hop,1 December 2010, 2015,False,musique,120157,157
+2hop,Philip Mountbatten, Queen Elizabeth II,False,musique,120157,157
+2hop,Jamie Murray, Steve Davis,False,musique,120157,157
+2hop,PowerShare, PowerShare,True,musique,120157,157
+2hop,U.S. Marshal Rooster Cogburn, John Wayne,False,musique,120157,157

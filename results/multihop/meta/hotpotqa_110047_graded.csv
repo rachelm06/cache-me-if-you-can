@@ -1,0 +1,14 @@
+type,gold,pred,ok,dataset,seed,doc
+bridge,Pedieos, River Pedieos,True,hotpotqa,110047,47
+bridge,Dirt track racing, Dirt track racing,True,hotpotqa,110047,47
+bridge,Hall & Oates, Tom Wolk,False,hotpotqa,110047,47
+bridge,Ibrium, Ibbi-Sipish,False,hotpotqa,110047,47
+bridge,Camille Saint-Saëns," Camille Saint-Saëns's ""Le Cygne",False,hotpotqa,110047,47
+bridge,Bill McCutcheon, Bill McCutcheon,True,hotpotqa,110047,47
+bridge,Jyothika Saravanan, Jyothika Saravanan starred in the 2,True,hotpotqa,110047,47
+bridge,Shery, Shery,True,hotpotqa,110047,47
+bridge,2008, Barack Obama,False,hotpotqa,110047,47
+bridge,5, 5,True,hotpotqa,110047,47
+bridge,1599, Lion Gardiner,False,hotpotqa,110047,47
+bridge,New York City, Fordham University,False,hotpotqa,110047,47
+bridge,1979, 1979,True,hotpotqa,110047,47

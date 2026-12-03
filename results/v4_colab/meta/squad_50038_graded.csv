@@ -1,0 +1,17 @@
+type,gold,pred,ok,dataset,seed,doc
+squad,Vision 2030, Vision 2030,True,squad,50038,38
+squad,lower, Steam plant has a lower power-to-weight ratio compared to internal,True,squad,50038,38
+squad,Ryan Seacrest, Ryan Seacrest,True,squad,50038,38
+squad,Isaac Bashevis Singer, Isaac Bashevis Singer,True,squad,50038,38
+squad,April, April,True,squad,50038,38
+squad,pedagogy, Pedagogy,True,squad,50038,38
+squad,Kitab Rudjdjar, Kitab Rudjdjar,True,squad,50038,38
+squad,Paramount Pictures, Paramount Pictures,True,squad,50038,38
+squad,research, the sake of research,True,squad,50038,38
+squad,The Chase, The Chase,True,squad,50038,38
+squad,Niels Jerne, Niels Jerne,True,squad,50038,38
+squad,War of Currents," ""War of Currents""",True,squad,50038,38
+squad,Robert Zimmer, Daniel Diermeier,False,squad,50038,38
+squad,2007, 2007,True,squad,50038,38
+squad,'tuition-free, Tuition-free schools,True,squad,50038,38
+squad,captive import policy, captive import policy ended.,True,squad,50038,38

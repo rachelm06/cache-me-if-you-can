@@ -1,0 +1,7 @@
+type,gold,pred,ok,dataset,seed,doc
+2hop,Arthur Peel, Robert Peel,True,musique,120110,110
+3hop,the country of India, Hindu.,False,musique,120110,110
+3hop,Denver," Denver, Colorado",True,musique,120110,110
+4hop,third-largest," 3,095,313",False,musique,120110,110
+2hop,551-600, 360,False,musique,120110,110
+3hop,"Sea, Air, and Land"," Sea, Air, and Land",True,musique,120110,110

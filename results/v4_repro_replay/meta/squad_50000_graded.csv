@@ -1,0 +1,17 @@
+type,gold,pred,ok,dataset,seed,doc
+squad,Subutai, Genghis Khan's plan called for the Mongolian army,False,squad,50000,0
+squad,Architects, Architects,True,squad,50000,0
+squad,17, 17 million,True,squad,50000,0
+squad,an estimated 25 million, 25 million,True,squad,50000,0
+squad,Emperor Chengzong, Temür Khan,False,squad,50000,0
+squad,the malaria parasite," Plasmodium, the malaria parasite.",True,squad,50000,0
+squad,King Charles III, King Charles III of West Francia,True,squad,50000,0
+squad,"tea, horticultural produce, and coffee"," tea, horticultural produce, and coffee",True,squad,50000,0
+squad,governmental entities, governmental entities,True,squad,50000,0
+squad,Tower District, The Tower District is the center of Fresno's LGBT and hip,True,squad,50000,0
+squad,7:00 to 9:00 a.m. weekdays, 7:00 to 9:00 a,True,squad,50000,0
+squad,The Book of Discipline, The Book of Discipline directs the local church to offer membership preparation,True,squad,50000,0
+squad,30–60% of Europe's total population, 30–60% of Europe's total population,True,squad,50000,0
+squad,the Paramount Building," The merged company, renamed American Broadcasting-Paramount Theat",False,squad,50000,0
+squad,Mike Figgis, Mike Figgis,True,squad,50000,0
+squad,glowed even when turned off, Light bulbs within 100 feet of the lab gl,False,squad,50000,0

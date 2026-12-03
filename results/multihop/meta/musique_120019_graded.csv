@@ -1,0 +1,7 @@
+type,gold,pred,ok,dataset,seed,doc
+2hop,two alliances, Two,True,musique,120019,19
+2hop,"$59,039"," $59,039",True,musique,120019,19
+4hop,2016, 1992,False,musique,120019,19
+2hop,College of Charles Towne, College of Charles Towne,True,musique,120019,19
+2hop,406, 409,False,musique,120019,19
+3hop,fleur - de-lis, Sazerac Company,False,musique,120019,19

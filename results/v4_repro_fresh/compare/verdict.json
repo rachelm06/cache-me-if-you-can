@@ -1,0 +1,10 @@
+{
+ "per_question_agreement": 0.9403289798194256,
+ "max_abs_curve_diff": 0.028829839636582533,
+ "cells_over_5_points": 0,
+ "claims_changed": 1,
+ "noise_floor": 0.9913194444444444,
+ "agreement_pass": false,
+ "curves_pass": true,
+ "claims_pass": false
+}

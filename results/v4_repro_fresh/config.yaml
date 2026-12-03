@@ -1,0 +1,149 @@
+model: Qwen/Qwen2.5-1.5B-Instruct
+stop_tokens:
+- <|im_end|>
+dtype: bfloat16
+doc_tokens: 4096
+questions_per_doc: 16
+window: 32
+sink: 4
+pool: 7
+feat_layer: null
+hidden: 256
+budget_tiers:
+  1:
+  - 0.05
+  - 0.1
+  - 0.15
+  2:
+  - 0.035
+  - 0.075
+  - 0.125
+  - 0.1875
+  3:
+  - 0.02
+  - 0.25
+  - 0.3125
+head_train_range:
+- 0.04
+- 0.16
+n_test_docs: 40
+spare_docs: 0
+pyramid_beta: 0.8
+fixed_split_docs: 15
+rd_cal_docs: 8
+ask_batch_size: 8
+legacy_cuda_rng: true
+no_doc_control: true
+heads_dir: checkpoints
+runs_dir: runs
+seed: 0
+train:
+  rank_train_docs: 300
+  rank_val_docs: 30
+  rank_epochs: 4
+  rank_lr: 0.001
+  alloc_train_docs: 800
+  alloc_budget_range:
+  - 0.04
+  - 0.16
+  alloc_tau:
+  - 1.0
+  - 0.3
+  alloc_hard_frac: 0.2
+  alloc_aux: 1.0
+  alloc_lr: 0.0003
+  alloc_clip: 1.0
+  curve_points:
+  - 50
+  - 100
+  - 200
+  - 300
+  - 400
+  - 600
+  - 800
+  curve_docs: 15
+  curve_budget: 0.1
+config_path: <repo>/configs/experiments/v4_repro_fresh.yaml
+run_name: v4_repro_fresh
+datasets:
+- squad
+- needles
+- hard_needles
+tiers:
+- 1
+roster: full
+reference_run: v4_colab
+tasks:
+  squad:
+    name: squad
+    label: SQuAD (in distribution)
+    seed_base: 50000
+    grading: lenient
+  needles:
+    name: needles
+    label: Needles (OOD)
+    seed_base: 70000
+    grading: lenient
+  hard_needles:
+    name: hard_needles
+    label: Hard needles (OOD)
+    seed_base: 80000
+    grading: lenient
+    n_facts: 96
+    asked: 16
+    digits: true
+roster_units:
+- scorer:
+  - random
+  - recent
+  - snapkv
+  - snapkv_full
+  - surprisal
+  - expected_attention
+  - kvzip
+  - learned
+  - oracle
+  alloc: uniform
+  recipe:
+  - fp16
+  - int4
+  - int2
+- scorer:
+  - kvzip
+  - expected_attention
+  - snapkv_full
+  alloc: global
+  recipe:
+  - fp16
+  - int4
+  - int2
+- scorer:
+  - snapkv
+  - learned
+  alloc: pyramid
+  recipe:
+  - int2
+  - int4
+- scorer: learned
+  alloc: head-chosen
+  recipe: mixed
+- scorer: learned
+  alloc: head-chosen equal layers
+  recipe: mixed
+- scorer: learned
+  alloc: head split
+  recipe:
+  - int2
+  - int4
+- scorer: learned
+  alloc: fixed split
+  recipe:
+  - int2
+  - int4
+- scorer: rdkv
+  alloc: rd
+  recipe: mixed
+- scorer: kvzip
+  alloc: rd
+  recipe: mixed
+smoke: false

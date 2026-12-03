@@ -1,0 +1,10 @@
+type,gold,pred,ok,dataset,seed,doc
+2hop,Egypt national football team, VfB Stuttgart,False,musique,120034,34
+2hop,only about half, 15,False,musique,120034,34
+3hop,"7,531"," 7,531",True,musique,120034,34
+3hop,Tucson Raceway Park, Tucson Raceway Park,True,musique,120034,34
+2hop,MGM Records, Jasmine Records,True,musique,120034,34
+4hop,Alfredo Stroessner's Paraguay, Czechoslovakia,False,musique,120034,34
+3hop,built in the 15th century, 15th century,True,musique,120034,34
+2hop,Hewlett Packard, Sud Aviation,False,musique,120034,34
+2hop,Manhattan Project, James Chadwick,False,musique,120034,34

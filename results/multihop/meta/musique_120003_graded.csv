@@ -1,0 +1,10 @@
+type,gold,pred,ok,dataset,seed,doc
+2hop,Sheila Hancock, John Thaw,False,musique,120003,3
+2hop,in Northern Florida," Ocala, Florida",True,musique,120003,3
+3hop,January 2015, Republicans regained the majority in the 114th Congress,False,musique,120003,3
+3hop,Oriole Records., CBS,False,musique,120003,3
+2hop,Matthew Lawrence, Peter Aykroyd,False,musique,120003,3
+2hop,54.7%, 54.7%,True,musique,120003,3
+3hop,48%, 48%,True,musique,120003,3
+4hop,Richland County, Pasco County,True,musique,120003,3
+2hop,Lucy Mack Smith, Lucy Mack Smith,True,musique,120003,3

@@ -1,0 +1,9 @@
+type,gold,pred,ok,dataset,seed,doc
+2hop,ancient Egyptian religion, Osiris is a part of the Osirian pantheon,False,musique,120095,95
+2hop,Benny Beaver, The Billiken,False,musique,120095,95
+2hop,Oklahoma City Thunder, Kevin Durant,False,musique,120095,95
+4hop,Mario Andretti, South Carolina defeated Mississippi State to win the championship.,False,musique,120095,95
+4hop,Richland County, Pima County,True,musique,120095,95
+4hop,Richland County," Forest Acres, South Carolina",True,musique,120095,95
+3hop,four-year, Four-year terms,True,musique,120095,95
+2hop,Cordell Walker, Chuck Norris,False,musique,120095,95

@@ -1,0 +1,9 @@
+type,gold,pred,ok,dataset,seed,doc
+2hop,Kalb, Jacobite Christians,False,musique,120166,166
+2hop,Bethesda," Bethesda, MD",True,musique,120166,166
+3hop,11 February 1929, The Vatican City was established in 1929.,False,musique,120166,166
+4hop,Mario Andretti, Byron Sully,False,musique,120166,166
+3hop,built in the 15th century, 15th century,True,musique,120166,166
+2hop,Erick Sermon, Def Squad,False,musique,120166,166
+2hop,June," In Chile, for instance, they encounter a penniless and",False,musique,120166,166
+3hop,48%, 40%,False,musique,120166,166

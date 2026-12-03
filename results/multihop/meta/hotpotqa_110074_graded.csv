@@ -1,0 +1,13 @@
+type,gold,pred,ok,dataset,seed,doc
+bridge,Macomb County," Warren, Michigan",False,hotpotqa,110074,74
+bridge,world's 16th largest city," 134,056",False,hotpotqa,110074,74
+bridge,FLDS Church, Fundamentalist Church of Jesus Christ of Latter Day Saints,False,hotpotqa,110074,74
+bridge,Antrim, Ballymena United,False,hotpotqa,110074,74
+bridge,Illinois 's 15 congressional district, Illinois's 15th congressional district,False,hotpotqa,110074,74
+bridge,drummer, Rock musician,False,hotpotqa,110074,74
+bridge,stoneware, stein mug,False,hotpotqa,110074,74
+bridge,Mossad, Mossad,True,hotpotqa,110074,74
+comparison,Dino Buzzati-Traverso, Dino Buzzati,True,hotpotqa,110074,74
+bridge,A1 Recordings, Epic Records,False,hotpotqa,110074,74
+bridge,extensive use of segues, extensive use of segues in their live performances,True,hotpotqa,110074,74
+comparison,Otto Ludwig Preminger, Edward Dmytryk,False,hotpotqa,110074,74

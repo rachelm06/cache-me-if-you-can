@@ -1,0 +1,6 @@
+type,gold,pred,ok,dataset,seed,doc
+2hop,John Kukuzelis, John Kukuzelis introduced a system of notation widely,True,musique,120064,64
+3hop,about 400 years, Since 2007,False,musique,120064,64
+3hop,Walter Sabo, Walter Sabo,True,musique,120064,64
+2hop,207.77 million people, 207.77 million people,True,musique,120064,64
+4hop,Rio Linda, California,False,musique,120064,64

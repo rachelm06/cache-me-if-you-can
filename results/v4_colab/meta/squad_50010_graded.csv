@@ -1,0 +1,17 @@
+type,gold,pred,ok,dataset,seed,doc
+squad,22 October 2006, Torchwood premiered on BBC Three on 22 October ,False,squad,50010,10
+squad,bacteriophages, bacteriophages,True,squad,50010,10
+squad,specific," He encourages a distinction between lawful protest demonstration, nonviolent civil",False,squad,50010,10
+squad,OneDrive for Business, OneDrive for Business,True,squad,50010,10
+squad,photosynthesis, The most important role of chloroplasts is their role in,False,squad,50010,10
+squad,Acute oxygen toxicity, Acute oxygen toxicity (causing seizures),True,squad,50010,10
+squad,Korean, Korean,True,squad,50010,10
+squad,glasses with one darkened lens, darkened lenses,False,squad,50010,10
+squad,infected corpses, infected corpses,True,squad,50010,10
+squad,chlorophyll a and phycobilins, chlorophyll a and phycobilins,True,squad,50010,10
+squad,December 1963, December 1963,True,squad,50010,10
+squad,yellow fever virus, yellow fever virus,True,squad,50010,10
+squad,Blaydon Race, The Great North Run,False,squad,50010,10
+squad,incapacitation, Bringing in deterrence at the level of justification,False,squad,50010,10
+squad,NL and NC, NL and NC,True,squad,50010,10
+squad,Oneida Carry, Fort Bull,False,squad,50010,10

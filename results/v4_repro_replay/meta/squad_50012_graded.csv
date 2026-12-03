@@ -1,0 +1,17 @@
+type,gold,pred,ok,dataset,seed,doc
+squad,friend, Tesla's friend,True,squad,50012,12
+squad,"40,000"," 40,000 people died of the plague",True,squad,50012,12
+squad,previously separated specialties, integration of previously separated specialties,True,squad,50012,12
+squad,Sweden v. Russia and allies, Sweden v. Russia and allies,True,squad,50012,12
+squad,Apostles' Creed, Wir glauben all an einen Gott (We All Believe,False,squad,50012,12
+squad,Warsaw University of Technology building, Warsaw University of Technology building,True,squad,50012,12
+squad,X-Rays," Radiant energy of ""invisible"" kinds",False,squad,50012,12
+squad,Religious and spiritual teachers, Religious and spiritual teachers,True,squad,50012,12
+squad,Dundee, V&A Dundee,True,squad,50012,12
+squad,Aston Webb, Aston Webb,True,squad,50012,12
+squad,bioluminescence, photocytes produce bioluminescence.,True,squad,50012,12
+squad,the need for alliances, The need for alliances.,True,squad,50012,12
+squad,the problem, problem,True,squad,50012,12
+squad,global, Radiance coming from vegetation canopies in those bands,False,squad,50012,12
+squad,Board Certified Ambulatory Care Pharmacist, Board Certified Ambulatory Care Pharmacist,True,squad,50012,12
+squad,bad publicity, Potential bad publicity,True,squad,50012,12

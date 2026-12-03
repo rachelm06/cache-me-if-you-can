@@ -1,0 +1,17 @@
+type,gold,pred,ok,dataset,seed,doc
+squad,next day, The next day,True,squad,50037,37
+squad,conservative, Conservative force,True,squad,50037,37
+squad,"more than 53,000"," over 53,000 examples",False,squad,50037,37
+squad,13, 13%,True,squad,50037,37
+squad,Jazdów, Jazdów,True,squad,50037,37
+squad,independent, Independent schools,True,squad,50037,37
+squad,1869, 1869,True,squad,50037,37
+squad,opened the gates," The city leaders opened the gates to the Mongols, though",True,squad,50037,37
+squad,punt, The Panthers could not gain any yards with their possession and had,False,squad,50037,37
+squad,Jean Ribault, Jean Ribault,True,squad,50037,37
+squad,liquid nitrogen, Liquid nitrogen,True,squad,50037,37
+squad,Khwarezmian and Xia controlled lands, Khwarezmian and Xia controlled lands.,True,squad,50037,37
+squad,John Houghton, John Houghton responded to Lindzen's criticisms.,True,squad,50037,37
+squad,Word and Image department, Word and Image department,True,squad,50037,37
+squad,Best Supporting Actress, Best Supporting Actress nomination,True,squad,50037,37
+squad,2001, 2001,True,squad,50037,37

@@ -1,0 +1,11 @@
+type,gold,pred,ok,dataset,seed,doc
+bridge,Easter Rising of 1916, Easter Rising,True,hotpotqa,110010,10
+bridge,1958, 1958,True,hotpotqa,110010,10
+bridge,Miller Brewing, Miller Brewing,True,hotpotqa,110010,10
+bridge,Sir Ranulph Twisleton-Wykeham-Fiennes, Ranulph Fiennes,False,hotpotqa,110010,10
+bridge,Cashin' In, Cashin' In,True,hotpotqa,110010,10
+bridge,The Panther, Panther tank,True,hotpotqa,110010,10
+bridge,Linda Maria Ronstadt, Linda Maria Ronstadt,True,hotpotqa,110010,10
+bridge,SBS, SBS,True,hotpotqa,110010,10
+bridge,Danny Elfman, Danny Elfman,True,hotpotqa,110010,10
+comparison,Farrell, James Gordon Farrell wrote of the political and human consequences of British,True,hotpotqa,110010,10

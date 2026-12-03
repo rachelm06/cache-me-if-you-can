@@ -1,0 +1,9 @@
+type,gold,pred,ok,dataset,seed,doc
+2hop,``Hey Jude '', Hey Jude,True,musique,120018,18
+2hop,in Northern Florida," Ocala, Florida",True,musique,120018,18
+2hop,Will Arnett, Amy Poehler,False,musique,120018,18
+2hop,National War College, John Kerry,False,musique,120018,18
+2hop,Starkville, Clayton Village,False,musique,120018,18
+2hop,Greg Oden, Greg Oden,True,musique,120018,18
+4hop,Alex Bregman, American League,False,musique,120018,18
+3hop,"March 29, 2018", The New York Yankees are an American professional baseball team based in,False,musique,120018,18

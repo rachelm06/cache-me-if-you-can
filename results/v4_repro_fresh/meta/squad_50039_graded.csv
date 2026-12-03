@@ -1,0 +1,17 @@
+type,gold,pred,ok,dataset,seed,doc
+squad,Enrique Pérez de Guzmán," Enrique Pérez de Guzmán, 2nd Count",True,squad,50039,39
+squad,Worldvision Enterprises, Worldvision Enterprises,True,squad,50039,39
+squad,rules that conflict with morality, Necessary to disobey is that it must be done in a,False,squad,50039,39
+squad,Chen's theorem, Chen's theorem says that every sufficiently large even integer can be,True,squad,50039,39
+squad,22 miles, 22 miles (35 km),True,squad,50039,39
+squad,Mark Twain, Mark Twain,True,squad,50039,39
+squad,teaching," Enthusiasm about teaching, enthusiasm about the students, and",True,squad,50039,39
+squad,Get Carter, Get Carter,True,squad,50039,39
+squad,It expanded, The rainforest spanned a relatively narrow band during the Middle,False,squad,50039,39
+squad,CRISPR, CRISPR sequences,True,squad,50039,39
+squad,"""We Love TV"" image campaign"," ""We Love TV""",True,squad,50039,39
+squad,children, the children who served as messengers and frontline troops in the,True,squad,50039,39
+squad,multi-member proportional, Multi-member proportional representation system.,True,squad,50039,39
+squad,Thursday, The elections are held on the first Thursday in May every four,True,squad,50039,39
+squad,"$100,000"," $100,000",True,squad,50039,39
+squad,9–88 cm, 9–88 cm,True,squad,50039,39

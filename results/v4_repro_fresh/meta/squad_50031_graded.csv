@@ -1,0 +1,17 @@
+type,gold,pred,ok,dataset,seed,doc
+squad,life expectancy is lower, Life expectancy is lower in more unequal countries.,True,squad,50031,31
+squad,the instance, The size of the instance.,True,squad,50031,31
+squad,beneficial, Useful teacher-to-student interactions are crucial.,False,squad,50031,31
+squad,James Watt, James Watt,True,squad,50031,31
+squad,electric, Electric heating element,True,squad,50031,31
+squad,Dominic Glynn, American composer John Debney created a new arrangement of Ron Gr,False,squad,50031,31
+squad,Michael Eisner, Michael Eisner,True,squad,50031,31
+squad,Northern Europe and the Mid-Atlantic, Northern Europe and the Mid-Atlantic temperate climate,True,squad,50031,31
+squad,Anabaptists," Anabaptists, Zwinglianism, and the",True,squad,50031,31
+squad,April through October," April through October, 6am to 10pm",True,squad,50031,31
+squad,"10,000"," About 10,000 earthquakes.",True,squad,50031,31
+squad,EAT!, EAT! NewcastleGateshead,True,squad,50031,31
+squad,regulatory T cells, Regulatory T cells,True,squad,50031,31
+squad,one hundred, around one hundred,True,squad,50031,31
+squad,catechism, The catechism,True,squad,50031,31
+squad,School of Social Service Administration, a building designed by Ludwig Mies van der Rohe for,False,squad,50031,31

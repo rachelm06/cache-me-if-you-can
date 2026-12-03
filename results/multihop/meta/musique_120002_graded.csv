@@ -1,0 +1,4 @@
+type,gold,pred,ok,dataset,seed,doc
+2hop,2 million, 2 million,True,musique,120002,2
+2hop,"Hephthalite Empire,", Islam,False,musique,120002,2
+3hop,Chris Harrison, Meredith Vieira,False,musique,120002,2

@@ -1,0 +1,5 @@
+type,gold,pred,ok,dataset,seed,doc
+3hop,the country of India, Hindu,False,musique,120155,155
+4hop,1932, The Kingdom of Saudi Arabia was founded in 193,False,musique,120155,155
+2hop,A.P.J. Abdul Kalam, A.P.J. Abdul Kalam,True,musique,120155,155
+3hop,1952," No successor was appointed, and the post itself was not mentioned",False,musique,120155,155

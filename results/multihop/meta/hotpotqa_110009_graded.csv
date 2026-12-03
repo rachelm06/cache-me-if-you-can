@@ -1,0 +1,12 @@
+type,gold,pred,ok,dataset,seed,doc
+bridge,American, British-American,False,hotpotqa,110009,9
+bridge,1827, 1827,True,hotpotqa,110009,9
+bridge,early 20s, 15 to the early 20s,True,hotpotqa,110009,9
+bridge,Hans Jørgensen Wegner, Hans Wegner,True,hotpotqa,110009,9
+bridge,Wright brothers, The Wright brothers,True,hotpotqa,110009,9
+bridge,"June 22, 1953"," Cyndi Lauper, born June 22,",True,hotpotqa,110009,9
+comparison,Manglietia, Manglietia,True,hotpotqa,110009,9
+bridge,upon his son's death, The monarchy was officially abolished on 28 May 2,False,hotpotqa,110009,9
+bridge,Anderson Silva, Luke Rockhold defeated the MMA fighter who was the first to,False,hotpotqa,110009,9
+comparison,The Futureheads, The Futureheads,True,hotpotqa,110009,9
+bridge,Puyallup School District of Washington, Puyallup School District,True,hotpotqa,110009,9

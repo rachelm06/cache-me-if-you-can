@@ -1,0 +1,8 @@
+type,gold,pred,ok,dataset,seed,doc
+2hop,Philip Mountbatten, Queen Elizabeth II,False,musique,120101,101
+3hop,16th - century, 16th - century,True,musique,120101,101
+2hop,Laurence Olivier, Vivien Leigh,False,musique,120101,101
+4hop,1839, Springfield,False,musique,120101,101
+2hop,Peter Marc Jacobson, Richard Brantley York,False,musique,120101,101
+2hop,"£23,755"," Burma's academic system was created by the government agency, the",False,musique,120101,101
+3hop,the 2009 season, 2012,False,musique,120101,101

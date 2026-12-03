@@ -1,0 +1,11 @@
+type,gold,pred,ok,dataset,seed,doc
+bridge,Amii Anne J. Grove, The Sun,False,hotpotqa,110050,50
+comparison,singer, Musician,False,hotpotqa,110050,50
+bridge,YouTube, Through YouTube.,True,hotpotqa,110050,50
+bridge,PlayStation 4, PlayStation 3 and PlayStation 4,True,hotpotqa,110050,50
+bridge,Max Rufus Mosley, Max Mosley,True,hotpotqa,110050,50
+bridge,rhythm guitar, rhythm guitar part,True,hotpotqa,110050,50
+bridge,"""Lonely"""," ""Lonely""",True,hotpotqa,110050,50
+bridge,show's 500th episode," The 500th episode of ""The Simpsons.""",True,hotpotqa,110050,50
+bridge,Beatrice Tinsley, Beatrice Muriel Hill Tinsley,True,hotpotqa,110050,50
+bridge,South America, Brazil,False,hotpotqa,110050,50

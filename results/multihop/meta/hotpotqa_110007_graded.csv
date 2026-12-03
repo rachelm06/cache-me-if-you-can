@@ -1,0 +1,12 @@
+type,gold,pred,ok,dataset,seed,doc
+comparison,Scott Treleaven, Edmund Mortimer,False,hotpotqa,110007,7
+bridge,Hampton University, Hampton University,True,hotpotqa,110007,7
+bridge,"Robert Ian ""Rob"" Sitch", Rob Sitch,True,hotpotqa,110007,7
+comparison,"singer, songwriter, and multi-instrumentalist"," Singer, songwriter",True,hotpotqa,110007,7
+bridge,1978, Tunisia national football team,False,hotpotqa,110007,7
+bridge,the Big 12 Conference, Kansas Jayhawks,False,hotpotqa,110007,7
+bridge,Dissection, Dissection,True,hotpotqa,110007,7
+bridge,20th-century, 1960s,False,hotpotqa,110007,7
+bridge,Dara Grace Torres, Mary Wayte,False,hotpotqa,110007,7
+bridge,Zambia, Zambia,True,hotpotqa,110007,7
+bridge,"""The Big Bang Theory"""," ""The Big Bang Theory""",True,hotpotqa,110007,7

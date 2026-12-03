@@ -1,0 +1,6 @@
+type,gold,pred,ok,dataset,seed,doc
+2hop,Great American Bash, The author of A Lion's Tale: Around the World in,False,musique,120161,161
+3hop,Francisco Guterres, Dacko,False,musique,120161,161
+3hop,fourteen, 14,False,musique,120161,161
+2hop,Nightwing / Dick Grayson, Bruce Wayne / Batman,True,musique,120161,161
+4hop,Walter Sabo, Noel Estrada,False,musique,120161,161

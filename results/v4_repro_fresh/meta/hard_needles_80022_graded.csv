@@ -1,0 +1,17 @@
+type,gold,pred,ok,dataset,seed,doc
+color,charcoal, salmon.,False,hard_needles,80022,22
+city,Bergen, Bergen.,True,hard_needles,80022,22
+color,beige, beige.,True,hard_needles,80022,22
+code,44481, 44481.,True,hard_needles,80022,22
+code,83167, 83167.,True,hard_needles,80022,22
+city,Lisbon, Lisbon.,True,hard_needles,80022,22
+code,51786, 51786.,True,hard_needles,80022,22
+code,10203, 10203.,True,hard_needles,80022,22
+color,maroon, maroon.,True,hard_needles,80022,22
+color,beige, scarlet.,False,hard_needles,80022,22
+city,Graz, Graz.,True,hard_needles,80022,22
+color,indigo, indigo.,True,hard_needles,80022,22
+code,95584, 95584.,True,hard_needles,80022,22
+city,Malmo, Malmo.,True,hard_needles,80022,22
+color,mustard, mustard.,True,hard_needles,80022,22
+city,Bergen, Bergen.,True,hard_needles,80022,22

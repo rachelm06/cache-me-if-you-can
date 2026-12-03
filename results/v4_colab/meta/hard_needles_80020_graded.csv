@@ -1,0 +1,17 @@
+type,gold,pred,ok,dataset,seed,doc
+code,82751, 82751.,True,hard_needles,80020,20
+color,scarlet, scarlet.,True,hard_needles,80020,20
+city,Krakow, Krakow.,True,hard_needles,80020,20
+color,violet, violet.,True,hard_needles,80020,20
+code,25184, 25184.,True,hard_needles,80020,20
+color,violet, violet.,True,hard_needles,80020,20
+city,Dakar, Dakar.,True,hard_needles,80020,20
+city,Nairobi, Nairobi.,True,hard_needles,80020,20
+city,Ghent, Ghent.,True,hard_needles,80020,20
+city,Lima, Lima.,True,hard_needles,80020,20
+city,Dublin, Dublin.,True,hard_needles,80020,20
+city,Ghent, Ghent.,True,hard_needles,80020,20
+code,73177, 73177.,True,hard_needles,80020,20
+color,amber, amber.,True,hard_needles,80020,20
+city,Nairobi, Nairobi.,True,hard_needles,80020,20
+color,coral, amber.,False,hard_needles,80020,20

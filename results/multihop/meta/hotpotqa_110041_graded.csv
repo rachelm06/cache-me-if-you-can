@@ -1,0 +1,13 @@
+type,gold,pred,ok,dataset,seed,doc
+bridge,over 30 million, 30 million records,True,hotpotqa,110041,41
+bridge,Kentucky Music Hall of Fame, Kevin Richardson (musician),False,hotpotqa,110041,41
+comparison,John Scott Biddle, Harry Sweet,False,hotpotqa,110041,41
+comparison,Lawson, Lawson,True,hotpotqa,110041,41
+comparison,The Muppets, The Rescuers,False,hotpotqa,110041,41
+bridge,A Hard Day's Night," ""A Hard Day's Night""",True,hotpotqa,110041,41
+bridge,John M. Dowd, John M. Dowd,True,hotpotqa,110041,41
+bridge,the Congo River, Kurram River,True,hotpotqa,110041,41
+bridge,Charles L. Clifford, Jules Verne,False,hotpotqa,110041,41
+bridge,"Yubin, Yeeun"," Yubin, Yeeun",True,hotpotqa,110041,41
+bridge,1970s and 1980s, 1970s and 1980,True,hotpotqa,110041,41
+bridge,Jack Ryan, Jack Ryan,True,hotpotqa,110041,41

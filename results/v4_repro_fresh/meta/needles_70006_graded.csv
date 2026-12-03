@@ -1,0 +1,17 @@
+type,gold,pred,ok,dataset,seed,doc
+color,coral, coral.,True,needles,70006,6
+code,49583, 49583.,True,needles,70006,6
+code,37814, 37814.,True,needles,70006,6
+color,amber, amber.,True,needles,70006,6
+code,44799, 44799.,True,needles,70006,6
+city,Oslo, Oslo.,True,needles,70006,6
+city,Prague, Prague.,True,needles,70006,6
+code,90783, 90783.,True,needles,70006,6
+city,Malmo, Malmo.,True,needles,70006,6
+city,Nairobi, Nairobi.,True,needles,70006,6
+city,Perth, Perth.,True,needles,70006,6
+color,charcoal, charcoal.,True,needles,70006,6
+color,salmon, salmon.,True,needles,70006,6
+color,maroon, maroon.,True,needles,70006,6
+code,99931, 99931.,True,needles,70006,6
+code,15963, 15963.,True,needles,70006,6

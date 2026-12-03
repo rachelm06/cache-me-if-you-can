@@ -1,0 +1,13 @@
+type,gold,pred,ok,dataset,seed,doc
+bridge,Pittsburgh, University of Pittsburgh,True,hotpotqa,110027,27
+bridge,1755, Lomonosov Moscow State University was founded on January ,False,hotpotqa,110027,27
+bridge,Sebastian Lewis Shaw, Sebastian Shaw,True,hotpotqa,110027,27
+bridge,hydrogenated, hydrogenated,True,hotpotqa,110027,27
+bridge,Chengdu Aircraft Corporation, Chengdu Aircraft Corporation (CAC),True,hotpotqa,110027,27
+bridge,"Tumi Holdings, Inc.", Tumi Inc.,True,hotpotqa,110027,27
+bridge,The Dragon School in Oxford," Peterhouse, Cambridge",False,hotpotqa,110027,27
+bridge,Kongo, Afro-American religion,False,hotpotqa,110027,27
+bridge,1963, Peter Schmeichel,False,hotpotqa,110027,27
+bridge,Chimpanzees, chimpanzee,False,hotpotqa,110027,27
+bridge,Shropshire Union Canal, Shrewsbury Canal and the Newport Arm of the Sh,False,hotpotqa,110027,27
+bridge,"Maine, United States"," East Boothbay, Maine",False,hotpotqa,110027,27

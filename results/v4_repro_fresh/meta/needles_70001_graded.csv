@@ -1,0 +1,17 @@
+type,gold,pred,ok,dataset,seed,doc
+city,Lisbon, Lisbon.,True,needles,70001,1
+code,51655, 51655.,True,needles,70001,1
+city,Malmo, Malmo.,True,needles,70001,1
+city,Leeds, Leeds.,True,needles,70001,1
+code,26434, 26434.,True,needles,70001,1
+color,emerald, emerald.,True,needles,70001,1
+code,72307, 72307.,True,needles,70001,1
+color,emerald, emerald.,True,needles,70001,1
+code,18748, 18748.,True,needles,70001,1
+city,Oslo, Oslo.,True,needles,70001,1
+color,beige, beige.,True,needles,70001,1
+code,72815, 72815.,True,needles,70001,1
+color,amber, amber.,True,needles,70001,1
+color,lavender, lavender.,True,needles,70001,1
+city,Graz, Graz.,True,needles,70001,1
+code,68184, 68184.,True,needles,70001,1

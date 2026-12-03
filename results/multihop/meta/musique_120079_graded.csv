@@ -1,0 +1,6 @@
+type,gold,pred,ok,dataset,seed,doc
+4hop,University of South Carolina, University of South Carolina,True,musique,120079,79
+2hop,Jodie Comer," Catherine ""Cathy"" Gordon",False,musique,120079,79
+3hop,1 December 2010, Krystian Pearce's team beat the winner of the ,False,musique,120079,79
+3hop,1952," No successor was appointed, and the post itself was not mentioned",False,musique,120079,79
+3hop,1941, 1941,True,musique,120079,79

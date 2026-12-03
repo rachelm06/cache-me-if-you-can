@@ -1,0 +1,10 @@
+type,gold,pred,ok,dataset,seed,doc
+2hop,323–272 BC, 1536–272 BC,True,musique,120099,99
+2hop,November 5," Liang Jiahong was born in Longjiang, Sh",False,musique,120099,99
+2hop,Philip Mountbatten, Elizabeth Bowes - Lyon,False,musique,120099,99
+4hop,Mario Andretti, Mario Andretti,True,musique,120099,99
+2hop,Johan Remkes," Laren is located in the province of North Holland, Netherlands",False,musique,120099,99
+2hop,third generation, third generation,True,musique,120099,99
+2hop,1216, 1895,False,musique,120099,99
+3hop,Min Zhou, Min Zhou and Carl L. Bankston III,True,musique,120099,99
+2hop,The African Queen, Humphrey Bogart,False,musique,120099,99

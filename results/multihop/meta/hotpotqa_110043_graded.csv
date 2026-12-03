@@ -1,0 +1,13 @@
+type,gold,pred,ok,dataset,seed,doc
+bridge,the U.S. state of Kansas, Purcell is an unincorporated community in Donip,False,hotpotqa,110043,43
+bridge,100 million, 100 million copies,True,hotpotqa,110043,43
+bridge,Despicable Me 3, Despicable Me 3,True,hotpotqa,110043,43
+bridge,Apalachees, The Ais native population,False,hotpotqa,110043,43
+bridge,Kim Yoon-seok and Ha Jung-woo, Kim Yoon-seok and Ha Jung-woo,True,hotpotqa,110043,43
+bridge,Richard Poole, DI Richard Poole,True,hotpotqa,110043,43
+bridge,northern mockingbird, Northern mockingbird,True,hotpotqa,110043,43
+bridge,500-room, 44,False,hotpotqa,110043,43
+bridge,Prudential Center in Newark, The 2012 NBA draft was held on June,False,hotpotqa,110043,43
+bridge,husband and wife, Charles and Ray Eames,False,hotpotqa,110043,43
+comparison,Eric Bloom, Eric Bloom,True,hotpotqa,110043,43
+bridge,Bernard King," Bernard King, Albert",True,hotpotqa,110043,43

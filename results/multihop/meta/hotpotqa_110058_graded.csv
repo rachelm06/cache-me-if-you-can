@@ -1,0 +1,10 @@
+type,gold,pred,ok,dataset,seed,doc
+bridge,Arrested Development, Arrested Development,True,hotpotqa,110058,58
+bridge,Channel 4, The IT Crowd,False,hotpotqa,110058,58
+comparison,Vladimir Igorevich Arnold, Georg Cantor,False,hotpotqa,110058,58
+bridge,Wilmette, Fall Out Boy,False,hotpotqa,110058,58
+bridge,Sophie Charlene Akland Monk, Sophie Monk,True,hotpotqa,110058,58
+bridge,1919, 1919,True,hotpotqa,110058,58
+bridge,"located in Olathe, Kansas"," Olathe, Kansas",True,hotpotqa,110058,58
+bridge,Don Hahn, Neal Avron,False,hotpotqa,110058,58
+bridge,from 1847 until 1980, 1847 until 1980,True,hotpotqa,110058,58

@@ -1,0 +1,12 @@
+type,gold,pred,ok,dataset,seed,doc
+bridge,Ted Nugent, Ted Nugent,True,hotpotqa,110048,48
+bridge,"PPA, Pattugliatore Polivalente d'Altura"," PPA, Pattugliatore Polivalente d'",True,hotpotqa,110048,48
+bridge,18 minutes, 18 minutes,True,hotpotqa,110048,48
+bridge,"Parliamentarians (""Roundheads"") and Royalists (""Cavaliers"")", English Civil War,False,hotpotqa,110048,48
+comparison,Carleton University, Grand Valley State University,False,hotpotqa,110048,48
+bridge,represented District 65, 144th Assembly district,False,hotpotqa,110048,48
+bridge,Conservatorio Verdi, Ludovico Einaudi trained at the Conservatorio Ver,False,hotpotqa,110048,48
+bridge,Nassau County, Nassau County,True,hotpotqa,110048,48
+bridge,Sam Kinison, Pete Grannis,False,hotpotqa,110048,48
+comparison,Goodbye Mr Mackenzie, Chvrches,False,hotpotqa,110048,48
+bridge,Esperanza Spalding, Esperanza Spalding,True,hotpotqa,110048,48

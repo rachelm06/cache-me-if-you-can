@@ -1,0 +1,9 @@
+type,gold,pred,ok,dataset,seed,doc
+2hop,Lana Wood, Lana Wood,True,musique,120052,52
+2hop,Thaba Putsoa, Orange River,False,musique,120052,52
+3hop,"Sea, Air, and Land", Navy,False,musique,120052,52
+2hop,Lucy Mack Smith, Lucy Mack Smith,True,musique,120052,52
+2hop,Fiorello La Guardia, Fiorello La Guardia,True,musique,120052,52
+2hop,Matt Damon, Eric Van Lustbader,False,musique,120052,52
+4hop,Presque Isle County, Sabine County,False,musique,120052,52
+2hop,406, 409,False,musique,120052,52

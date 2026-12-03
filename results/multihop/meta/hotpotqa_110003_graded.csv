@@ -1,0 +1,11 @@
+type,gold,pred,ok,dataset,seed,doc
+bridge,Boyd Gaming, Boyd Gaming,True,hotpotqa,110003,3
+bridge,Thomas Penson De Quincey, Thomas De Quincey,True,hotpotqa,110003,3
+bridge,1430, 1951,False,hotpotqa,110003,3
+bridge,The 2018 Texas gubernatorial election," Texas gubernatorial election, 2018",True,hotpotqa,110003,3
+bridge,Diamond Rio, Diamond Rio,True,hotpotqa,110003,3
+comparison,"John Douglas ""Johnny"" Edwards", Johnny Edwards and Ian Anderson were both singers who had joined a,False,hotpotqa,110003,3
+bridge,Nicholas Barnewall, Nicholas Barnewall,True,hotpotqa,110003,3
+bridge,Tufts University, Tufts University,True,hotpotqa,110003,3
+comparison,Polvo, Polvo,True,hotpotqa,110003,3
+bridge,51st Disney animated feature film., Winnie the Pooh (2011),False,hotpotqa,110003,3

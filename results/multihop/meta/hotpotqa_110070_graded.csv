@@ -1,0 +1,10 @@
+type,gold,pred,ok,dataset,seed,doc
+comparison,Rutgers University, Rutgers University,True,hotpotqa,110070,70
+bridge,Gesellschaft mit beschränkter Haftung, Viva,False,hotpotqa,110070,70
+bridge,Martin Scorsese, Leonardo DiCaprio,False,hotpotqa,110070,70
+bridge,25 points, 25-3,False,hotpotqa,110070,70
+bridge,In a Better World, In a Better World,True,hotpotqa,110070,70
+bridge,Prince George of Cambridge, The present Duke is also a godfather of Prince George of,False,hotpotqa,110070,70
+bridge,nearly 80 years, 1953-1953,False,hotpotqa,110070,70
+bridge,heads north, south-north,False,hotpotqa,110070,70
+bridge,Silvia Navarro, Silvia Navarro,True,hotpotqa,110070,70
