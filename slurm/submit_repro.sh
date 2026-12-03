@@ -3,7 +3,7 @@
 #   B1 v4_repro_replay: v4's stored first passes, rerun compression + evaluation (tests the method/eval port)
 #   B2 v4_repro_fresh:  everything recomputed with the repo and the uploaded heads
 # Both run at --nice=10000 with at most 2 GPUs each, and start only after Job A's eval array has ended.
-#   slurm/submit_repro.sh [--after JOBID] [--smoke]
+#   slurm/submit_repro.sh [--after JOBID] [--smoke] [other submit_pipeline.sh options, e.g. --after-ok IDS]
 # Without --after, waits for the eval array recorded in runs/multihop/logs/submitted.txt if it is still queued.
 set -euo pipefail
 cd "$(dirname "$(readlink -f "$0")")/.."

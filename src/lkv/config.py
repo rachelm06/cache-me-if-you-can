@@ -102,7 +102,7 @@ def task_cfg(cfg: dict, name: str) -> dict:
     t.setdefault("spare_docs", cfg["spare_docs"])
     if cfg.get("smoke"):
         t["n_test_docs"] = int(cfg.get("smoke_docs", 1))
-        t["spare_docs"] = max(int(t["spare_docs"]), 4)
+        t["spare_docs"] = 3                     # a few candidates in case the first has no usable question
     return t
 
 
