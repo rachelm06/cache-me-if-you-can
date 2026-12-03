@@ -4,7 +4,7 @@ a) asking on the stored cache == one plain forward pass over document + question
 b) the full cache reproduces its own answers; keeping everything through compress() changes nothing
 c) the fixed recipes and the precision plan land on the budget, at every budget of every tier
 d) masking a token out == removing it, and hard_cache quantizes exactly like compress()
-e) batching questions changes nothing: ask_batch == ask, question by question
+e) batching questions changes nothing: ask_batch == ask, question by question (exactly, in fp32)
 f) global top-k with equal per-head ranks == the same budget split evenly per head
 """
 from __future__ import annotations
@@ -13,6 +13,7 @@ from contextlib import nullcontext
 
 import numpy as np
 import torch
+from transformers import AutoModelForCausalLM
 
 from ..allocation import LEVEL_BITS, compress, global_levels, hard_plan, pool
 from ..config import all_budgets
@@ -90,25 +91,43 @@ def run_sanity(rt, squad_task, log=print):
         log(f"d) {bits}-bit: masked {x['nll']:.4f} vs removed {y['nll']:.4f}")
         assert abs(x["nll"] - y["nll"]) < 0.05 * max(1.0, y["nll"]), "masked/hard cache does not match compress()"
 
-    # e) v4 required every relative NLL gap < 0.05 (on a T4, which has no native bf16). On Ampere and newer GPUs, the
-    # padded batch runs different bf16 kernels, and on heavily degraded caches (int2, a random plan) the rounding
-    # differences grow (measured on an RTX A6000: up to 0.086, with 0 exact flags changed). The bounds kept here:
-    # at most 1 exact flag changes overall, the full cache stays within v4's 0.05, and the degraded caches within 0.15.
+    # e) Batching must be exact: checked with an fp32 copy of the model, where one-at-a-time and batched asks agree to
+    # within 1e-3 (measured: 0.0000) on the full, int2 and masked caches. v4 checked this in bf16 with a 0.05 bound,
+    # which held on its T4; on Ampere and newer GPUs, bf16 kernels round differently for different padded lengths and
+    # degraded caches amplify that (scripts/diag_batching.py: up to 0.18 relative NLL on a random plan, ~1 exact flag
+    # in 14 on head-chosen plans), so the bf16 numbers are only logged here. Their effect on results is the noise
+    # floor that `prepare` measures (batch 8 vs 16) and `compare` uses.
     comp2, _ = compress(rt, cache, sc0, 0.10, [(2, 1.0)])
     gen = torch.Generator(device="cpu").manual_seed(0)
     hc, hb = hard_cache(cache, hard_plan(torch.randn(NL, KVH, N, 4, generator=gen).to(DEV), 0.10, S)[0])
-    flips, gaps = 0, {}
-    for name, (cc, bias) in {"full cache": (cache, None), "int2 top 10%": (comp2, None), "masked plan": (hc, hb)}.items():
-        with (Masked(rt, bias, N) if bias is not None else nullcontext()):
-            one = [ask(rt, cc, N, c_, a_) for c_, a_ in qs]
-            many = ask_batch(rt, cc, N, qs)
-        flips += sum(x_["exact"] != y_["exact"] for x_, y_ in zip(one, many))
-        gaps[name] = max(abs(x_["nll"] - y_["nll"]) / max(1.0, x_["nll"]) for x_, y_ in zip(one, many))
-    log(f"e) batched vs one at a time: {flips} of {3 * len(qs)} exact flags differ; largest relative NLL gap "
-        + ", ".join(f"{k} {v:.4f}" for k, v in gaps.items()))
-    assert flips <= 1, "batched questions change exact answers"
-    assert gaps["full cache"] < 0.05, "batched questions disagree with one-at-a-time on the full cache"
-    assert max(gaps.values()) < 0.15, "batched questions disagree with one-at-a-time on a degraded cache"
+    cases = {"full cache": (cache, None), "int2 top 10%": (comp2, None), "masked plan": (hc, hb)}
+
+    def batching_gap(cases_):
+        flips, gaps = 0, {}
+        for name, (cc, bias) in cases_.items():
+            with (Masked(rt, bias, N) if bias is not None else nullcontext()):
+                one = [ask(rt, cc, N, c_, a_) for c_, a_ in qs]
+                many = ask_batch(rt, cc, N, qs)
+            flips += sum(x_["exact"] != y_["exact"] for x_, y_ in zip(one, many))
+            gaps[name] = max(abs(x_["nll"] - y_["nll"]) / max(1.0, x_["nll"]) for x_, y_ in zip(one, many))
+        return flips, gaps
+
+    flips, gaps = batching_gap(cases)
+    log(f"e) bf16 (as evaluated), batched vs one at a time: {flips} of {3 * len(qs)} exact flags differ; largest "
+        "relative NLL gap " + ", ".join(f"{k} {v:.4f}" for k, v in gaps.items()) + " (numerics; logged only)")
+    bf16_model = rt.model
+    rt.model = AutoModelForCausalLM.from_pretrained(cfg["model"], dtype=torch.float32,
+                                                    attn_implementation="sdpa").to(DEV).eval()
+    try:
+        f32 = lambda c: tuple((k.float(), v.float()) for k, v in c)  # noqa: E731
+        flips32, gaps32 = batching_gap({k: (f32(cc), b_) for k, (cc, b_) in cases.items()})
+    finally:
+        del rt.model
+        rt.model = bf16_model
+        torch.cuda.empty_cache()
+    log(f"e) fp32, batched vs one at a time: {flips32} exact flags differ; largest relative NLL gap "
+        + ", ".join(f"{k} {v:.2e}" for k, v in gaps32.items()))
+    assert flips32 == 0 and max(gaps32.values()) < 1e-3, "batched questions disagree with one-at-a-time (fp32)"
 
     # f)
     order = sc0[:, :, S:].argsort(-1, descending=True)
