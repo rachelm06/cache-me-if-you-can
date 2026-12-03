@@ -21,7 +21,7 @@ import numpy as np
 import pandas as pd
 import torch
 
-from ..io import RunDir
+from ..io import RunDir, _check_writable
 from .groups import GROUPS, ORACLE, OTHER, OURS, ABLATIONS
 from .stats import Results, paired_diff, row_files
 
@@ -68,6 +68,11 @@ def _rank_corr(a, b):
 def compare(ref_root, new_root, tiers=(1,), out_dir=None, log=print, noise_floor=None):
     ref, new = RunDir(ref_root), RunDir(new_root)
     out_dir = Path(out_dir or new.root / "compare")
+    for run in (ref, new):
+        if not run.scores.is_dir():
+            raise FileNotFoundError(f"{run.root} has no scores/: compare needs both runs' first passes. A results/ "
+                                    "snapshot leaves them out; its compare/ folder holds the report from the full run.")
+    _check_writable(out_dir / "report.md")
     out_dir.mkdir(parents=True, exist_ok=True)
     Rn = Results.load([new.root], tiers=list(tiers))
     Rr = Results.load([ref.root], tiers=list(tiers), datasets=Rn.DATASETS)

@@ -10,7 +10,7 @@ GOLDEN = REPO / "tests" / "golden"
 FILES = ["summary_curves.csv", "summary_ablations.csv", "summary_auc.csv", "summary_allocation_variability.csv"]
 
 
-@pytest.mark.data
+@pytest.mark.results
 def test_summaries_identical(tmp_path):
     from lkv.analysis.export import analyze
     analyze([V4], tmp_path, tiers=[1], log=lambda *a: None)
@@ -20,7 +20,7 @@ def test_summaries_identical(tmp_path):
     assert md5(tmp_path / "all_results.csv.gz") == md5(V4 / "all_results.csv.gz")
 
 
-@pytest.mark.data
+@pytest.mark.results
 def test_refuses_to_write_into_readonly_run():
     from lkv.analysis.export import export
     from lkv.analysis.stats import Results

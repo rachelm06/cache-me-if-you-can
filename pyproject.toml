@@ -64,5 +64,6 @@ where = ["src"]
 testpaths = ["tests"]
 markers = [
     "gpu: needs a CUDA GPU and the model (run inside a GPU job)",
-    "data: needs the HF datasets and tokenizer in the local cache (run `lkv prefetch` first)",
+    "data: needs the HF datasets and tokenizer in the local cache (run `lkv prefetch` first) and runs/v4_colab/scores",
+    "results: needs v4_colab's rows, from runs/ or the committed results/ snapshot",
 ]

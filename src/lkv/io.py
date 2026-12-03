@@ -31,7 +31,7 @@ def _check_writable(path: str | os.PathLike):
     for parent in [p.parent, *p.parents]:
         if (parent / "READONLY").exists():
             raise ReadOnlyRun(f"refusing to write {path}: {parent} is a read-only reference run")
-        if parent.name == "runs":
+        if parent.name in ("runs", "results"):
             break
 
 

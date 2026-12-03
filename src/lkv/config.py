@@ -23,6 +23,15 @@ import yaml
 REPO = Path(__file__).resolve().parents[2]
 CONFIGS = REPO / "configs"
 
+
+def find_run(name: str) -> Path:
+    """A run folder by name: runs/<name> where the full runs exist, else the committed snapshot results/<name>."""
+    for base in (REPO / "runs", REPO / "results"):
+        if (base / name).is_dir():
+            return base / name
+    raise FileNotFoundError(f"no run {name!r} in runs/ or results/")
+
+
 # Keys that may differ between workers of the same run without changing results (excluded from the hash).
 _VOLATILE = {"smoke_docs", "config_path"}
 

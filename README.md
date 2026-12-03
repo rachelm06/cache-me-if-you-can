@@ -8,7 +8,7 @@ Query-agnostic KV-cache compression with a learned per-token precision allocator
 UV_PROJECT_ENVIRONMENT=/orcd/pool/007/alsalali/venvs/learned_kv-gpu uv sync --locked   # torch cu128 + dev tools
 PY=/orcd/pool/007/alsalali/venvs/learned_kv-gpu/bin/python
 $PY -m lkv prefetch            # once, on a login node: model + squad, wikitext-103, hotpot_qa, musique
-$PY -m pytest tests            # CPU: golden analysis + golden documents + multi-hop packing + units
+$PY -m pytest tests            # CPU: golden analysis (runs/ or results/) + golden documents + multi-hop packing + units
 ```
 
 The pins `transformers==4.57.6` and `kvpress==0.5.5` are deliberate: the legacy cache API and the attention pre-hook kwargs both change in transformers 5. `Helvetica.ttf` goes in `assets/fonts/`; it is licensed, so it is not in git.
@@ -24,6 +24,7 @@ The pins `transformers==4.57.6` and `kvpress==0.5.5` are deliberate: the legacy 
 | `src/lkv/` | `quant`, `passes`, `masking`, `allocation`, `grading`, `prompts`, `runtime`, `tasks/`, `heads/`, `scorers/`, `methods/`, `pipeline/`, `analysis/`, `plotting/`, `cli.py` |
 | `checkpoints/<model>/` | the trained heads (`rank_head.pt`, `alloc_head.pt`, `learning_curve.json`) |
 | `runs/` | symlink to `/orcd/pool/007/alsalali/learned_kv/runs`; `v4_colab/` and `v3_squad/` are read-only references |
+| `results/` | committed snapshot of the runs without their score tensors (`lkv snapshot`; see `results/README.md`); notebooks fall back to it when `runs/` is absent |
 | `notebooks/` | figures (paper style from `lkv.plotting.paper_style`) |
 | `slurm/` | `gpu.sbatch` / `cpu.sbatch` → `job_body.sh` (requeue on preemption and time limit), submit scripts |
 
@@ -35,7 +36,7 @@ A run folder has the same layout as v4: `scores/<ds>_<seed>.pt`, `rows/<ds>/<see
 $PY -m lkv <command> -c <experiment> [--set key=value ...] [--smoke] [--shard k/n]
 ```
 
-`sanity` · `prepare` · `score` · `eval` · `status [--strict]` · `report` · `analyze --runs R... --tiers 1` · `compare --ref runs/v4_colab --new runs/R` · `pack-stats` · `train-heads`
+`sanity` · `prepare` · `score` · `eval` · `status [--strict]` · `report` · `analyze --runs R... --tiers 1` · `compare --ref runs/v4_colab --new runs/R` · `snapshot [--runs R...]` · `pack-stats` · `train-heads`
 
 ## Cluster jobs (mit_preemptable)
 

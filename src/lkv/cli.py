@@ -129,6 +129,13 @@ def cmd_compare(args):
         sys.exit(1)
 
 
+def cmd_snapshot(args):
+    from .snapshot import snapshot
+    _, leftovers = snapshot(runs=args.runs, out=args.out, figures=not args.no_figures, log=log)
+    if leftovers:
+        sys.exit(1)
+
+
 def cmd_report(args):
     """status (exit 1 at the end if anything is missing), analyze the run's tiers, compare with reference_run."""
     from .analysis.export import analyze
@@ -216,6 +223,10 @@ def main(argv=None):
     sp.add_argument("--tiers", default="1")
     sp.add_argument("--strict", action="store_true")
     add("report", cmd_report)
+    sp = add("snapshot", cmd_snapshot, cfg=False)
+    sp.add_argument("--runs", nargs="+", help="run names under runs/ (default: every run except *_smoke)")
+    sp.add_argument("--out", help="destination (default: results/)")
+    sp.add_argument("--no-figures", action="store_true", help="do not copy figures/")
     add("run-dir", cmd_run_dir)
     sp = add("pack-stats", cmd_pack_stats)
     sp.add_argument("--docs", type=int, default=20)
