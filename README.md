@@ -37,13 +37,15 @@ $PY -m lkv <command> -c <experiment> [--set key=value ...] [--smoke] [--shard k/
 
 `sanity` · `prepare` · `score` · `eval` · `status [--strict]` · `report` · `analyze --runs R... --tiers 1` · `compare --ref runs/v4_colab --new runs/R` · `pack-stats` · `train-heads`
 
-## Cluster jobs (mit_preemptable, L40S)
+## Cluster jobs (mit_preemptable)
 
 ```bash
 slurm/sanity.sh                         # v4 sanity checks, ~10 min
 slurm/submit_multihop.sh --smoke        # then without --smoke: Job A, HotpotQA + MuSiQue (priority)
 slurm/submit_repro.sh                   # Job B: v4 replay + fresh rerun, tier 1, --nice, waits for Job A's eval
 ```
+
+The site plugin rewrites any untyped GPU request on mit_preemptable to `l40s`, so the scripts always name a type. Use `--gpu TYPE` for this; the default is `a100`, and smoke runs and sanity use `rtx_a6000`. Keep one type per run. `--after-ok IDS` starts a chain only if those jobs succeed, for example the smoke run's eval.
 
 Each run is a chain: `prepare` (GPU: sanity, shared calibration files, memory check, timing, noise floor), then `score` (array: first passes), then `eval` (array: every method at every budget, resumable per document), then `report` (CPU: status, analysis, comparison with `reference_run`). Logs go to `runs/<run>/logs/`.
 
